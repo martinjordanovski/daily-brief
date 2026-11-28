@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 28 Nov 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-11-28</link>
+    <guid isPermaLink="false">daily-brief-2026-11-28</guid>
+    <pubDate>Sat, 28 Nov 2026 15:12:31 +0100</pubDate>
+    <description>Google unveils DeepCrossAttention, matching model quality at up to 3x speed: Google's DeepCrossAttention reportedly reaches model quality comparable to existing approaches while running up to three times faster. It drew strong interest on Hacker News.
+
+Anthropic's Claude Ship agents can review, fix and approve pull requests: Anthropic has launched Claude Ship, a set of agents that review GitHub pull requests, push fixes, and approve changes that fit a team's policy. It is available on Claude Team and Enterprise plans.
+
+OpenAI countersues Apple, alleging trade secret theft via a former employee: OpenAI has filed a counterclaim against Apple, accusing it of stealing trade secrets through a former employee. The suit says Apple is trying to compete unfairly by any means available.</description>
+  </item>
+  <item>
     <title>Daily brief, 27 Nov 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-11-27</link>
     <guid isPermaLink="false">daily-brief-2026-11-27</guid>

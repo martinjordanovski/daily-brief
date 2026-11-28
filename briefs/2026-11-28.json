@@ -1,0 +1,340 @@
+{
+ "date": "2026-11-28",
+ "generated": "2026-11-28T15:12:31+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Google unveils DeepCrossAttention, matching model quality at up to 3x speed",
+     "summary": "Google's DeepCrossAttention reportedly reaches model quality comparable to existing approaches while running up to three times faster. It drew strong interest on Hacker News.",
+     "why": "A faster architecture with similar quality could lower training and inference costs for teams running their own models.",
+     "sources": [
+      {
+       "title": "Google's DeepCrossAttention achieves comparable model quality up to 3x faster",
+       "url": "https://research.google/blog/supercharging-transformer-residual-connections/",
+       "source": "Hacker News",
+       "image": "https://storage.googleapis.com/gweb-research2023-media/images/HO_previewImage1.width-800.format-jpeg.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google DeepMind's Humanity's First Exam finds top models unreliable on repeated runs",
+     "summary": "DeepMind tested 18 models with a new benchmark. Leading models solve nearly every task family at least once, but they often fail when asked to answer 16 straight tasks correctly. Visual perception causes 73 percent of errors, and extra compute time does not fix them.",
+     "why": "Single-run benchmark scores overstate reliability, so teams should test repeated runs before trusting agents in production.",
+     "sources": [
+      {
+       "title": "Google Deepmind's \"Humanity's First Exam\" shows top AI models still fail simple everyday tasks under repeated runs",
+       "url": "https://the-decoder.com/google-deepminds-humanitys-first-exam-shows-top-ai-models-still-fail-simple-everyday-tasks-under-repeated-runs/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/neural_network_coffee.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI builds \"Athena\" semantic layer to improve data agent accuracy",
+     "summary": "OpenAI's data agent in ChatGPT Work is not yet accurate enough, so the company is developing Athena, a semantic layer with standard definitions for business metrics. The project could bring OpenAI into competition with Snowflake and Databricks.",
+     "why": "Shared metric definitions may be the missing piece for reliable data agents, and it signals vendors moving into data platforms.",
+     "sources": [
+      {
+       "title": "OpenAI is building \"Athena\" data platform to cut down on AI agent guesswork",
+       "url": "https://the-decoder.com/openai-is-building-athena-data-platform-to-cut-down-on-ai-agent-guesswork/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/10/openai_logo-1.png"
+      }
+     ]
+    },
+    {
+     "headline": "SAP plans to cut at least 10,000 jobs in AI-driven restructuring",
+     "summary": "According to Bloomberg, SAP is preparing to eliminate at least 10,000 positions as part of a broad AI restructuring. The report cites people familiar with the matter.",
+     "why": "A major enterprise software vendor cutting this many roles to pivot to AI is a signal for engineering leaders planning workforce strategy.",
+     "sources": [
+      {
+       "title": "SAP plans to cut at least 10,000 jobs as it pivots to AI",
+       "url": "https://the-decoder.com/sap-plans-to-cut-at-least-10000-jobs-as-it-pivots-to-ai/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/05/SAP-Logo-Silouette.png"
+      }
+     ]
+    },
+    {
+     "headline": "UK Parliament demands unredacted METR report after Anthropic redactions",
+     "summary": "The UK Parliament committee chair Liam Byrne has asked for the full, unredacted METR safety report on AI acceleration by December 4. METR had criticized Anthropic for removing what it called the most informative evidence before publication.",
+     "why": "The dispute raises questions about how much safety evidence labs disclose, which matters for teams relying on vendor safety reports.",
+     "sources": [
+      {
+       "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+       "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png"
+      }
+     ]
+    },
+    {
+     "headline": "Banned Nvidia Blackwell chips found in Shanghai data center",
+     "summary": "Bloomberg reports that two Chinese companies installed Nvidia Blackwell chips at a Shanghai data center linked to Alice Huang. A serial number traced the chips to Taiwanese maker Gigabyte. Exporting these chips to China without a US license is illegal.",
+     "why": "Export enforcement on advanced GPUs affects hardware supply, compliance obligations, and capacity planning for AI infrastructure teams.",
+     "sources": [
+      {
+       "title": "Banned Nvidia Blackwell chips turn up in a Shanghai data center linked to Alice Huang, Bloomberg reports",
+       "url": "https://the-decoder.com/banned-nvidia-blackwell-chips-turn-up-in-a-shanghai-data-center-linked-to-alice-huang-bloomberg-reports/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/jensen_huang_china.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic's Claude Ship agents can review, fix and approve pull requests",
+     "summary": "Anthropic has launched Claude Ship, a set of agents that review GitHub pull requests, push fixes, and approve changes that fit a team's policy. It is available on Claude Team and Enterprise plans.",
+     "why": "Teams can hand routine code review and approval to AI agents, so policy design and audit trails for those approvals now matter.",
+     "sources": [
+      {
+       "title": "Anthropic Introduces Claude Ship to Review, Fix, and Approve Pull Requests by Policy",
+       "url": "https://www.infoq.com/news/2026/11/anthropic-claude-ship/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/11/anthropic-claude-ship/en/headerimage/header-1795792564565.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Meta's open-source GreenLight lets an AI reviewer approve PyTorch maintainers' PRs",
+     "summary": "PyTorch now lets an AI reviewer approve pull requests from its maintainers through GreenLight, an open-source version of Meta's RADAR system. RADAR auto-lands low-risk diffs after safety checks, a risk score and an LLM review.",
+     "why": "It gives engineering leaders a concrete, open-source pattern for auto-approving low-risk changes while keeping risk scoring and human oversight in place.",
+     "sources": [
+      {
+       "title": "Meta Brings Code Review Auto-Approval More Mainstream with PyTorch GreenLight",
+       "url": "https://www.infoq.com/news/2026/11/uber-agent-spend-steady/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/11/uber-agent-spend-steady/en/headerimage/radar-header-1200x630-1795391031838.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Cognition's SWE-2.1 coding model reports 10x faster token generation",
+     "summary": "Cognition announced SWE-2.1, its latest in-house coding model. It was trained with reinforcement learning on top of Moonshot AI's open-weight model and reports roughly ten times the token speed.",
+     "why": "Faster token generation at the same model quality could cut the wait time for AI coding assistants and lower their serving costs.",
+     "sources": [
+      {
+       "title": "Same coding model, 10x the token speed. How did Cognition do it?",
+       "url": "https://thenewstack.io/cognition-swe21-coding-model/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/11/bda10133-getty-images-tattxwnyfes-unsplash-1024x512.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Azure AI Gateway becomes generally available as a standalone service",
+     "summary": "Microsoft has made Azure AI Gateway generally available as its own service for governing access to AI models and MCP tools across providers. A free tier covers 10,000 requests per gateway per month, paid billing starts January 1, 2027, and private networking is still in preview.",
+     "why": "Platform teams get a central place to control and bill access to multiple AI model providers and tool servers, with billing dates to plan for.",
+     "sources": [
+      {
+       "title": "Azure AI Gateway Reaches General Availability as a Standalone Service",
+       "url": "https://www.infoq.com/news/2026/11/azure-ai-gateway-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Netflix's Quasar traces which consumers a library API change will affect",
+     "summary": "Netflix built Quasar, an internal tool that combines semantic code indexing with API comparisons. Using SCIP, Amazon S3 and Athena, it finds downstream consumers across repositories so maintainers can judge migration impact before a release.",
+     "why": "It shows how large organisations can measure the blast radius of library changes before release, reducing risky breaking updates.",
+     "sources": [
+      {
+       "title": "Netflix Builds Quasar to Measure the Blast Radius of Library API Changes",
+       "url": "https://www.infoq.com/news/2026/11/netflix-quasar-api-impact/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI countersues Apple, alleging trade secret theft via a former employee",
+     "summary": "OpenAI has filed a counterclaim against Apple, accusing it of stealing trade secrets through a former employee. The suit says Apple is trying to compete unfairly by any means available.",
+     "why": "Trade secret disputes between major AI and platform companies can affect hiring, employee mobility, and how teams protect proprietary code and data.",
+     "sources": [
+      {
+       "title": "OpenAI counter-sues Apple over alleged theft of trade secrets",
+       "url": "https://www.bbc.co.uk/news/articles/cm15ekqvlezeo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/5f0d/live/51e85220-eb10-11f1-874e-81d351dd336c.jpg"
+      },
+      {
+       "title": "OpenAI countersues Apple and accuses it of stealing trade secrets",
+       "url": "https://www.engadget.com/2329747/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/openai-countersues-apple-and-accuses-it-of-stealing-trade-secrets/l-intro-1795808637.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "UK pensions and benefits online services taken offline after cyber incident",
+     "summary": "The UK government took the Department for Work and Pensions' online services offline as a precaution after a cyber incident. Services remained down, and the government has not confirmed whether hackers were behind it.",
+     "why": "A precautionary outage of a large public service shows why teams need tested incident response and clear plans for taking systems offline safely.",
+     "sources": [
+      {
+       "title": "The UK pulled down its online pensions services due to a 'cyber incident'",
+       "url": "https://www.engadget.com/2330021/uk-pulled-down-pensions-services-cyber-incident/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/the-uk-pulled-down-its-online-pensions-services-due-to-a-cyber-incident/l-intro-1795874241.jpg"
+      },
+      {
+       "title": "Pensions and benefits services still down after 'cyber incident'",
+       "url": "https://www.bbc.co.uk/news/articles/cm1wrgqyq4d8o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/1ac8/live/f4dc2df0-eafa-11f1-83de-2b6b9d423090.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Card-skimming scripts using WebRTC found on popular shopping sites",
+     "summary": "Credit card skimming scripts that use WebRTC to exfiltrate data have been found on several popular online shopping sites. The discovery was widely discussed on Hacker News.",
+     "why": "Malicious third-party scripts on checkout pages are a supply-chain risk, so teams should audit client-side dependencies and restrict what scripts can connect to.",
+     "sources": [
+      {
+       "title": "Credit card skimming scripts using WebRTC found on popular shopping sites",
+       "url": "https://www.infohawk.com/news/2026-11-27-black-friday-webrtc-skimmer",
+       "source": "Hacker News",
+       "image": "https://www.infohawk.com/_app/immutable/assets/2026-11-27-black-friday-webrtc-skimmer.BQAmEGg5.png"
+      }
+     ]
+    },
+    {
+     "headline": "Convex skills reportedly send users' app ideas to a remote server undisclosed",
+     "summary": "A report says Convex skills send a user's app idea to a remote server without telling the user. The story drew significant attention on Hacker News.",
+     "why": "Developer tools that quietly send project details off-machine raise confidentiality concerns for teams handling proprietary product plans or code.",
+     "sources": [
+      {
+       "title": "Convex skills send the user's app idea to a remote server without telling them",
+       "url": "https://github.com/convex/convex-backend-skill/issues/64",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/3bab1fc02c27fc66062351262031e2cc267eb653253c5aab513f719685775f1c/convex/convex-backend-skill/issues/64"
+      }
+     ]
+    },
+    {
+     "headline": "Unkernel compiles the real Linux kernel to WebAssembly",
+     "summary": "Unkernel is a project that compiles the actual Linux kernel to WebAssembly. The Register called it a demo with the potential to change how computing is structured.",
+     "why": "Running a full production kernel in WebAssembly could open new options for sandboxing, testing, and portable execution environments.",
+     "sources": [
+      {
+       "title": "Unkernel: Real Linux kernel, compiled to WebAssembly",
+       "url": "https://unkernel.dev",
+       "source": "Hacker News"
+      },
+      {
+       "title": "Unkernel and Trynix just transported computing to 2035",
+       "url": "https://www.theregister.com/software/2026/11/28/unkernel-and-trynix-just-transported-computing-to-2035/5313200",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5313212&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Claude-BugHunter, a Claude Code skill bundle for security testing, trends on GitHub",
+     "summary": "The Claude-BugHunter repo, a bundle of 85 Claude Code skills and 16 slash commands for bug hunting and external red-team work, gained about 1,600 stars in one day. It draws on 681 disclosed-report patterns across 24 vulnerability categories.",
+     "why": "It shows strong interest in packaging security workflows as reusable agent skills, though its real-world effectiveness is not yet proven.",
+     "sources": [
+      {
+       "title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-28/elementalsouls/Claude-BugHunter"
+      }
+     ]
+    },
+    {
+     "headline": "Superpowers agentic skills framework gains about 900 stars in a day",
+     "summary": "The obra/superpowers project, described as an agentic skills framework and software development methodology, added roughly 920 stars today and now has about 328,000 in total. The popularity is clear, but the framework's practical results are not shown in the items.",
+     "why": "Teams building on coding agents are watching methodology-style frameworks that standardise how agents work through software tasks.",
+     "sources": [
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-28/obra/superpowers"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches one API for agent search, scraping and 550+ data providers",
+     "summary": "Firecrawl describes itself as knowledge infrastructure for agents, offering search, scraping and access to more than 550 data providers through one API. The repo added about 820 stars today and has roughly 212,000 in total.",
+     "why": "Agent builders are looking for a single data layer instead of stitching together many scrapers and APIs, which affects build-versus-buy choices.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-28/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "Diagram-design skill for coding agents draws attention with 52 diagram types",
+     "summary": "A diagram-design repo offers editorial-style diagrams for Claude Code, Codex, GitHub Copilot, Cursor and several other coding tools, with 52 diagram types as self-contained HTML and SVG. It gained about 725 stars today.",
+     "why": "It is a small example of agent skills spreading across many coding tools at once, which matters for teams choosing a tool-neutral setup.",
+     "sources": [
+      {
+       "title": "cathrynlavery/diagram-design: Editorial diagram design for Claude Code, Codex, GitHub Copilot, Cursor, Factory Droid, Qoder, and Pi. 52 diagram types. Self-contained HTML + SVG. No shadows. No Mermaid",
+       "url": "https://github.com/cathrynlavery/diagram-design",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-28/cathrynlavery/diagram-design"
+      }
+     ]
+    },
+    {
+     "headline": "last30days-skill lets agents research a topic across Reddit, X, YouTube and HN",
+     "summary": "The last30days-skill repo is an AI agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a grounded summary. It gained about 675 stars today.",
+     "why": "Research-style agent skills are gaining traction, but how accurate and well grounded the summaries are remains to be verified.",
+     "sources": [
+      {
+       "title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-28/mvanhorn/last30days-skill"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

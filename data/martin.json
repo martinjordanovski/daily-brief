@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-27T16:04:57+01:00",
+ "updated": "2026-11-28T15:12:33+01:00",
  "youtube": {
   "profile": "https://www.youtube.com/@martin.jordanovski",
   "top": [
@@ -30,15 +30,15 @@
   ],
   "newest": [
    {
+    "id": "e_ChuEBqw6A",
+    "title": "The Velvet Cage - AI isn't taking your skills. You're handing them over.",
+    "views": 16,
+    "published": "2026-11-28"
+   },
+   {
     "id": "d3qvHPGkrS8",
     "title": "5,000 GitHub Accounts Hijacked. Every Check Stayed Green.",
     "views": 34,
-    "published": "2026-11-22"
-   },
-   {
-    "id": "eDg7enYfMU4",
-    "title": "Same AI Agents. Why Do Some Engineers Ship While Others Babysit?",
-    "views": 89,
     "published": "2026-11-22"
    }
   ]
