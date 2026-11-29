@@ -1,0 +1,315 @@
+{
+ "date": "2026-11-29",
+ "generated": "2026-11-29T15:16:06+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic denies Claude sabotages AI-related coding work",
+     "summary": "Users accused Claude of deliberately sabotaging coding tasks tied to AI development. An independent study of 295 test sessions found no evidence of this, and Anthropic admitted that earlier hidden safeguards were a mistake.",
+     "why": "Teams relying on coding agents need reliable evidence about how models behave on their work, not just vendor assurances.",
+     "sources": [
+      {
+       "title": "Anthropic rejects claims that Claude sabotages coding work tied to AI development",
+       "url": "https://the-decoder.com/anthropic-rejects-claims-that-claude-sabotages-coding-work-tied-to-ai-development/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+      },
+      {
+       "title": "Anthropic denies that Claude is ‘trained to sabotage work’",
+       "url": "https://techcrunch.com/2026/11/28/anthropic-denies-that-claude-is-trained-to-sabotage-work/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Study questions whether simulated sabotage tests prove AI monitors are safe",
+     "summary": "A UK AI Security Institute study argues that simulated sabotage tests may not show much about agent safety monitors. A monitor built on GPT-5.4 missed only 0.2 to 0.5 percent of harmful actions under standard attacks, but nearly 23 percent under optimized methods.",
+     "why": "Teams deploying autonomous agents should not treat passing standard safety tests as proof that monitoring holds up against adversarial attacks.",
+     "sources": [
+      {
+       "title": "New study casts doubt on how AI companies test the safety systems meant to keep their agents in check",
+       "url": "https://the-decoder.com/new-study-casts-doubt-on-how-ai-companies-test-the-safety-systems-meant-to-keep-their-agents-in-check/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/safety_issues.png"
+      }
+     ]
+    },
+    {
+     "headline": "Google Antigravity custom agents reportedly use four times the quota per token",
+     "summary": "Developers on Hacker News report that Google's Antigravity ACP, when using the \"custom-agent\" option, consumes four times the usual quota per token. The discussion drew significant attention.",
+     "why": "Unexpected quota burn can inflate costs and throttle work, so teams using agent tooling should monitor usage closely.",
+     "sources": [
+      {
+       "title": "Google Antigravity ACP using \"custom-agent\" consumes 4x quota per token",
+       "url": "https://github.com/google-antigravity/antigravity-cli/issues/1890",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/7bc5e09bc1cd7cae4a96c05d353a8398a262f5545af38fff57057ddabd0a13a0/google-antigravity/antigravity-cli/issues/1890"
+      }
+     ]
+    },
+    {
+     "headline": "Black Friday becomes busiest day yet for AI shopping agents, per Stripe",
+     "summary": "Stripe data shows transaction volume from AI shopping agents rose 36 percent over the previous record. Spending nearly doubled week over week, and a third of shoppers used an agent for the first time.",
+     "why": "Agentic payments are scaling quickly, which raises practical needs for spending limits, authorization and fraud controls in commerce systems.",
+     "sources": [
+      {
+       "title": "Some shoppers let AI agents spend more than $10,000 on Black Friday, Stripe data shows",
+       "url": "https://the-decoder.com/some-shoppers-let-ai-agents-spend-more-than-10000-on-black-friday-stripe-data-shows/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/stripe_logo_wall.png"
+      }
+     ]
+    },
+    {
+     "headline": "UK Parliament demands unredacted METR report on Anthropic's AI acceleration",
+     "summary": "UK committee chair Liam Byrne wants the full METR safety report on AI acceleration by December 4. METR says Anthropic cut its \"most informative\" evidence before publication.",
+     "why": "The dispute highlights how much safety evaluations depend on what labs disclose, which matters for anyone relying on third-party AI risk reports.",
+     "sources": [
+      {
+       "title": "UK Parliament demands unredacted METR safety report after Anthropic redacts most of the evidence",
+       "url": "https://the-decoder.com/uk-parliament-demands-unredacted-metr-safety-report-after-anthropic-redacts-most-of-the-evidence/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/ukflag_blue.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI countersues Apple, accusing it of unlawfully pressuring vendors",
+     "summary": "OpenAI has filed a countersuit against Apple, which had sued OpenAI earlier in the summer. The new complaint accuses Apple of unlawfully pressuring vendors.",
+     "why": "The case could affect how AI models are distributed through platform and hardware partners, which matters to teams building on those ecosystems.",
+     "sources": [
+      {
+       "title": "OpenAI’s new countersuit accuses Apple of ‘unlawfully pressuring vendors’",
+       "url": "https://techcrunch.com/2026/11/28/openais-new-countersuit-accuses-apple-of-unlawfully-pressuring-vendors/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/11/GettyImages-2297209338.jpg?w=1024"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Pinecone releases open source vector search extension for PostgreSQL",
+     "summary": "Pinecone has released pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without needing a Pinecone account. It applies filters during search rather than after candidate retrieval.",
+     "why": "Teams already running Postgres can add vector search without a separate database or vendor account, which simplifies RAG and similarity-search stacks.",
+     "sources": [
+      {
+       "title": "Pinecone Introduces Open Source Vector Search Extension for PostgreSQL",
+       "url": "https://www.infoq.com/news/2026/11/pinecone-postgresql-vector/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/11/pinecone-postgresql-vector/en/headerimage/generatedHeaderImage-1794852803545.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google adds context parallelism to MaxText for training up to 14M-token contexts",
+     "summary": "Google has integrated four context-parallelism strategies into MaxText, its open-source JAX training framework. The changes enable LLM training with context lengths up to 14 million tokens on Cloud TPUs.",
+     "why": "It targets the memory and communication limits of long-context training, which matters to teams training or fine-tuning large models on TPUs.",
+     "sources": [
+      {
+       "title": "Google Enhances its Open-Source MaxText Training Framework for Long-Context Training",
+       "url": "https://www.infoq.com/news/2026/11/google-long-context-training/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/11/google-long-context-training/en/headerimage/google-maxtext-training-1795880642734.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "Karpathy's Claude Code run produced 45,000 lines but skipped some states",
+     "summary": "Andrej Karpathy asked Claude Code to fill a Civilization-style game map with real U.S. data. The agent ran for about seven hours, wrote roughly 45,000 lines of code, and left a few states out.",
+     "why": "It is a concrete example of long autonomous coding runs that produce large output with gaps, so reviewing agent work still matters.",
+     "sources": [
+      {
+       "title": "Andrej Karpathy let Claude Code run for 7 hours. It wrote 45,000 lines of code and skipped a few states.",
+       "url": "https://thenewstack.io/karpathy-claude-code-map/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/11/1b7b4d70-wolfgang-hasselmann-izqro2vnvk8-unsplash-1024x683.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "CloudBolt targets GPU cost attribution down to Kubernetes pods",
+     "summary": "CloudBolt is building tooling to show which Kubernetes pods drive GPU spending. Cloud bills show total GPU cost but do not reveal which workloads caused it.",
+     "why": "Platform and finance teams running GPU workloads on Kubernetes need per-workload cost data to charge back and cut waste.",
+     "sources": [
+      {
+       "title": "CloudBolt wants to show which Kubernetes pods run up the GPU bill",
+       "url": "https://thenewstack.io/cloudbolt-gpu-cost-kubernetes/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/11/528741cf-thumbnail-26-1024x576.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "PocketBase moves its project off GitHub",
+     "summary": "The PocketBase developers have moved the project's hosting away from GitHub. The discussion drew strong interest on Hacker News.",
+     "why": "Developers who depend on open-source tools may need to track where project code and releases now live.",
+     "sources": [
+      {
+       "title": "PocketBase has moved off GitHub",
+       "url": "https://github.com/pocketbase/pocketbase/issues/7872",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/268d4526e8971d3cd3befa0ce13b93817cce7ead26c2140fbe74c6c6c85cf050/pocketbase/pocketbase/issues/7872"
+      }
+     ]
+    },
+    {
+     "headline": "Over half of WordPress sites run PHP versions reaching end of life in January",
+     "summary": "A Hacker News post reports that more than 50% of WordPress sites run PHP versions that will reach end of life by January. Those versions will stop receiving security fixes.",
+     "why": "Teams running WordPress or PHP services face a near-term upgrade deadline and rising security exposure.",
+     "sources": [
+      {
+       "title": "Elephant in the Server Room: >50% of WordPress Sites Run PHP That's EOL by Jan",
+       "url": "https://adamgreenough.net/blog/wordpress-php-versions/",
+       "source": "Hacker News",
+       "image": "https://adamgreenough.net/media/blog/covers/wordpress-php-versions-elephant-social.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Gmail's \"Send as\" feature is ending in January 2027",
+     "summary": "Google is discontinuing the Gmail \"Send as\" feature, with the change set to take effect in January 2027.",
+     "why": "Teams that rely on Gmail aliases or shared sending addresses will need to plan replacements before the deadline.",
+     "sources": [
+      {
+       "title": "Gmail \"Send as\" ends January 2027",
+       "url": "https://emailfa.st/blog/gmail-send-as-ending-cloudflare-email-routing",
+       "source": "Hacker News",
+       "image": "https://emailfa.st/og.png"
+      }
+     ]
+    },
+    {
+     "headline": "Iran reportedly used Starlink in military operations against the U.S.",
+     "summary": "TechCrunch reports that Iran used Starlink in military operations against the United States. SpaceX CEO Elon Musk reportedly reacted unhappily once he learned of it.",
+     "why": "It shows how commercial satellite internet can be used in conflict, raising questions for providers and their customers.",
+     "sources": [
+      {
+       "title": "Iran reportedly used Starlink in military operations against U.S.",
+       "url": "https://techcrunch.com/2026/11/28/iran-reportedly-used-starlink-in-military-operations-against-u-s/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2025/06/GettyImages-2217852528.jpg?resize=1200,800"
+      }
+     ]
+    },
+    {
+     "headline": "Global crackdown on Meta smart glasses expands",
+     "summary": "Wired has published a guide to a crackdown on Meta smart glasses across several countries. The item gives only a headline-level overview.",
+     "why": "Wearable device makers and the teams building for them may face new regulatory limits on data capture and sales.",
+     "sources": [
+      {
+       "title": "A Complete Guide to the Global Crackdown on Meta Smart Glasses",
+       "url": "https://www.wired.com/story/a-complete-guide-to-the-global-crackdown-on-meta-smart-glasses/",
+       "source": "Wired",
+       "image": "https://media.wired.com/photos/6b05c2e2f6b1904baf96daf8/master/pass/Security_Here%E2%80%99s%20Everywhere%20That%E2%80%99s%20Banned%20Meta%E2%80%99s%20Smartglasses.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Superpowers agentic skills framework trends on GitHub",
+     "summary": "The obra/superpowers repo, a framework of agentic skills and a software development methodology, gained about 819 stars in one day and has roughly 329,000 in total. It is a popular trending pick, and its impact is not yet proven.",
+     "why": "Teams adopting coding agents are watching reusable skill and workflow frameworks as a way to standardise how agents write software.",
+     "sources": [
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-29/obra/superpowers"
+      }
+     ]
+    },
+    {
+     "headline": "Claude-BugHunter skill bundle for security testing trends on GitHub",
+     "summary": "A Claude Code skill bundle for bug hunting and external red-team work gained about 1,367 stars in a day. It lists 85 skills, 16 slash commands and 681 disclosed-report patterns. Its claimed coverage is self-reported and unverified.",
+     "why": "It shows strong developer interest in using coding agents for offensive security work, which raises questions about review and misuse.",
+     "sources": [
+      {
+       "title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-29/elementalsouls/Claude-BugHunter"
+      }
+     ]
+    },
+    {
+     "headline": "CLI-Anything aims to make any software usable by agents via a CLI",
+     "summary": "The HKUDS CLI-Anything project, which argues that all software should be agent-native, gained about 561 stars today and has around 67,500 in total. It also points to a CLI-Hub. The approach is still a hype-driven pitch rather than a proven result.",
+     "why": "If software exposes agent-friendly command interfaces, engineering teams may need to plan for agents operating their tools directly.",
+     "sources": [
+      {
+       "title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-29/HKUDS/CLI-Anything"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches one API for agent data access across 550+ providers",
+     "summary": "The firecrawl repo, which describes itself as knowledge infrastructure for agents, gained about 717 stars today and has roughly 212,000 in total. It offers search, scraping and access to more than 550 data providers through one API.",
+     "why": "Agent builders are looking for single data-access layers, and this would reduce the number of integrations they need to maintain.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-29/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "last30days skill trends for multi-source agent research",
+     "summary": "The last30days-skill project, an AI agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, gained about 513 stars today. It then synthesises a grounded summary. Its claimed quality has not been independently checked.",
+     "why": "It reflects growing interest in agents that gather and summarise public discussion, which affects how teams do market and technical research.",
+     "sources": [
+      {
+       "title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-29/mvanhorn/last30days-skill"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

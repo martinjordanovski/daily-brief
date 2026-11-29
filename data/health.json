@@ -1,5 +1,5 @@
 {
- "checked": "2026-11-28T14:11:53+00:00",
+ "checked": "2026-11-29T14:15:29+00:00",
  "sources": [
   {
    "category": "ai",
@@ -27,14 +27,14 @@
    "source": "The Verge AI",
    "ok": true,
    "items": 10,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "ai",
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "fresh": 1
+   "fresh": 3
   },
   {
    "category": "ai",
@@ -54,7 +54,7 @@
    "category": "ai",
    "source": "Hacker News",
    "ok": true,
-   "items": 3,
+   "items": 2,
    "fresh": 2
   },
   {
@@ -76,7 +76,7 @@
    "source": "The Decoder",
    "ok": true,
    "items": 10,
-   "fresh": 10
+   "fresh": 8
   },
   {
    "category": "ai",
@@ -90,7 +90,7 @@
    "source": "Latent Space",
    "ok": true,
    "items": 20,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -104,7 +104,7 @@
    "source": "InfoQ",
    "ok": true,
    "items": 15,
-   "fresh": 5
+   "fresh": 2
   },
   {
    "category": "dev",
@@ -124,8 +124,8 @@
    "category": "dev",
    "source": "Hacker News",
    "ok": true,
-   "items": 1,
-   "fresh": 1
+   "items": 0,
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -146,7 +146,7 @@
    "source": "JetBrains Blog",
    "ok": true,
    "items": 12,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -174,35 +174,35 @@
    "source": "The New Stack",
    "ok": true,
    "items": 25,
-   "fresh": 5
+   "fresh": 4
   },
   {
    "category": "tech",
    "source": "The Verge",
    "ok": true,
    "items": 10,
-   "fresh": 9
+   "fresh": 8
   },
   {
    "category": "tech",
    "source": "Ars Technica",
    "ok": true,
    "items": 20,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "tech",
    "source": "TechCrunch",
    "ok": true,
    "items": 20,
-   "fresh": 1
+   "fresh": 5
   },
   {
    "category": "tech",
    "source": "Hacker News",
    "ok": true,
-   "items": 14,
-   "fresh": 9
+   "items": 12,
+   "fresh": 10
   },
   {
    "category": "tech",
@@ -216,35 +216,35 @@
    "source": "Engadget",
    "ok": true,
    "items": 20,
-   "fresh": 14
+   "fresh": 20
   },
   {
    "category": "tech",
    "source": "BBC Technology",
    "ok": true,
    "items": 21,
-   "fresh": 4
+   "fresh": 1
   },
   {
    "category": "tech",
    "source": "The Register",
    "ok": true,
    "items": 25,
-   "fresh": 5
+   "fresh": 2
   },
   {
    "category": "hype",
    "source": "Hacker News",
    "ok": true,
-   "items": 9,
-   "fresh": 7
+   "items": 7,
+   "fresh": 6
   },
   {
    "category": "hype",
    "source": "Show HN",
    "ok": true,
-   "items": 0,
-   "fresh": 0
+   "items": 2,
+   "fresh": 2
   },
   {
    "category": "hype",
@@ -258,7 +258,7 @@
    "source": "Product Hunt",
    "ok": true,
    "items": 25,
-   "fresh": 5
+   "fresh": 3
   }
  ]
 }

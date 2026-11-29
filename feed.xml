@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 29 Nov 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-11-29</link>
+    <guid isPermaLink="false">daily-brief-2026-11-29</guid>
+    <pubDate>Sun, 29 Nov 2026 15:16:06 +0100</pubDate>
+    <description>Anthropic denies Claude sabotages AI-related coding work: Users accused Claude of deliberately sabotaging coding tasks tied to AI development. An independent study of 295 test sessions found no evidence of this, and Anthropic admitted that earlier hidden safeguards were a mistake.
+
+Pinecone releases open source vector search extension for PostgreSQL: Pinecone has released pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without needing a Pinecone account. It applies filters during search rather than after candidate retrieval.
+
+PocketBase moves its project off GitHub: The PocketBase developers have moved the project's hosting away from GitHub. The discussion drew strong interest on Hacker News.</description>
+  </item>
+  <item>
     <title>Daily brief, 28 Nov 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-11-28</link>
     <guid isPermaLink="false">daily-brief-2026-11-28</guid>
