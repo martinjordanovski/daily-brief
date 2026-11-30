@@ -1,0 +1,533 @@
+{
+ "date": "2026-11-30",
+ "generated": "2026-11-30T17:56:28+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": true,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic delays next model, moves 100+ staff to safety, and backs AI legislation",
+     "summary": "Anthropic is delaying pretraining of its next model by at least six weeks and reassigning more than 100 employees to safety teams. CEO Dario Amodei is also pushing for binding AI law that would let the government block model releases and impose a mandatory waiting period.",
+     "why": "Possible regulation of frontier model releases could change release timelines and compliance work for teams building on these models.",
+     "sources": [
+      {
+       "title": "Anthropic delays its next AI model as Amodei calls for laws to slow the frontier",
+       "url": "https://techcrunch.com/2026/11/30/anthropic-delays-its-next-ai-model-as-amodei-calls-for-laws-to-slow-the-frontier/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Anthropic’s CEO is still calling for someone to put the brakes on AI",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1046511/anthropic-ceo-dario-amodei-ai-slowdown",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STK202_DARIO_AMODEI_CVIRGINIA_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Anthropic pauses frontier model releases and shifts over 100 staff to safety as Amodei pushes for AI legislation",
+       "url": "https://the-decoder.com/anthropic-pauses-frontier-model-releases-and-shifts-over-100-staff-to-safety-as-amodei-pushes-for-ai-legislation/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "Expert cryptography panel prepares statement on AI and theoretical cryptanalysis",
+     "summary": "A cryptography review group has a forthcoming statement listed on its site, and computer scientist Scott Aaronson says AI labs will soon release a major breakthrough in theoretical cryptanalysis. The details of the claim are not yet public.",
+     "why": "A reported AI advance against cryptographic assumptions could affect how engineers judge the security of encryption they rely on.",
+     "sources": [
+      {
+       "title": "An expert cryptography panel is preparing a statement as signs mount that AI labs cracked a theoretical barrier",
+       "url": "https://the-decoder.com/a-21-member-cryptography-panel-is-preparing-a-statement-as-signs-mount-that-ai-labs-cracked-a-theoretical-barrier/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/math-crypto.png"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia pledges tighter export compliance after chip diversion reports",
+     "summary": "Jensen Huang says Nvidia will strengthen compliance, training and operations to keep its advanced AI chips from banned countries, and is creating a Chief Compliance Officer, a Chief Security Officer and a vice president role. Taiwan's Gigabyte said an Nvidia server reportedly found in China was originally shipped to…",
+     "why": "Stricter chip controls and tracking could affect GPU supply, procurement and hardware compliance for teams that run AI infrastructure.",
+     "sources": [
+      {
+       "title": "Nvidia tightens chip controls with new hires and tracking requirements",
+       "url": "https://techcrunch.com/2026/11/30/nvidia-tightens-chip-controls-with-new-hires-and-tracking-requirements/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Now Jensen Huang says Nvidia will get tough on AI export controls",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1046451/nvidia-ai-export-controls-compliance",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25835739/STKP210_JENSEN_HUANG_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Taiwan’s Gigabyte says Nvidia server reportedly in China was shipped to Malaysia",
+       "url": "https://techcrunch.com/2026/11/30/taiwans-gigabyte-says-nvidia-server-reportedly-in-china-was-shipped-to-malaysia/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Google reverses controversial AI training policy",
+     "summary": "Google has backtracked on a policy governing how it uses data to train AI. The reversal followed criticism from consumer advocates and an investigation by a law firm into Google's AI training practices.",
+     "why": "Reversals like this show how data-use terms for AI training can change quickly under public and legal pressure, which matters for product privacy designs.",
+     "sources": [
+      {
+       "title": "Google backtracks on controversial AI training policy",
+       "url": "https://techcrunch.com/2026/11/30/google-backtracks-on-controversial-ai-training-policy/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2019/10/google-search-app-ios.jpg?resize=1200,644"
+      }
+     ]
+    },
+    {
+     "headline": "Apple signs Siri AI licensing deals with news publishers",
+     "summary": "Apple has announced commercial partnerships with several news publishers so Siri AI can give answers that include current web information. The move follows similar licensing deals by Meta, Anthropic and OpenAI.",
+     "why": "Licensed news sources may become a standard input for consumer assistants, shaping how developers think about sourcing and attribution.",
+     "sources": [
+      {
+       "title": "Apple’s improving Siri AI responses through licensing deals with several news publishers",
+       "url": "https://www.theverge.com/tech/1046453/apple-siri-ai-associated-press-cnn-bbc",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/06/siri-ai.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Apple strikes deals with news publishers to make Siri AI more useful",
+       "url": "https://techcrunch.com/2026/11/30/apple-strikes-deals-with-news-publishers-to-make-siri-ai-more-useful/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Amazon launches AI-native Quick Docs, Sheets and Slides",
+     "summary": "AWS has launched Quick Docs, Quick Sheets and Quick Slides, AI-powered office apps aimed at people and AI agents. Amazon is positioning them against Microsoft 365 and Google Workspace, with a rollout set for December.",
+     "why": "Agent-friendly office suites may change how internal tools and document workflows are built and integrated.",
+     "sources": [
+      {
+       "title": "Amazon launches AI-native Docs, Sheets, and Slides to challenge Microsoft and Google",
+       "url": "https://techcrunch.com/2026/11/30/amazon-launches-ai-native-docs-sheets-and-slides-to-challenge-microsoft-and-google/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Amazon launches AI office apps to challenge Microsoft and Google",
+       "url": "https://www.theverge.com/tech/1046293/amazon-aws-quick-workspace-apps-docs-sheets-slides",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/10/STKB371_AMAZON_WEB_SERVICES_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Amazon starts rolling out AI office tools in December, betting AI will take over most document work",
+       "url": "https://the-decoder.com/amazon-starts-rolling-out-ai-office-tools-in-december-betting-ai-will-take-over-most-document-work/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/07/amazon_logo.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Nearly 2 billion credentials exposed in a publicly accessible database",
+     "summary": "A database holding close to 2 billion credentials was found publicly accessible, drawing wide attention on Hacker News. The item gives no further detail on the owner or the data involved.",
+     "why": "Exposed credentials at this scale mean teams should check for leaked secrets, rotate passwords and keys, and review how their data stores are secured.",
+     "sources": [
+      {
+       "title": "Nearly 2B credentials exposed in a publicly accessible database",
+       "url": "https://www.expressvpn.com/research/2billion-credentials-exposed",
+       "source": "Hacker News",
+       "image": "https://www.expressvpn.com/wp-ws-cache/uploads-expressvpn/2026/11/nearly_2_billion_credentials_exposed_in_a_publicly_accessible_database.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Open-source Rust Linux kernel driver for Nvidia GPUs appears",
+     "summary": "Nvdriver, a clean-room open-source Linux kernel driver for Nvidia GPUs written in Rust, was shared on Hacker News and drew substantial discussion.",
+     "why": "An independent driver for Nvidia hardware could matter to Linux and systems developers who want memory-safe kernel code and less dependence on proprietary drivers.",
+     "sources": [
+      {
+       "title": "Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs",
+       "url": "https://github.com/QuixiAI/nvdriver",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/c02c756eb7647fd059f82502c04bb640f8dee2b9fd35d3815e79146fe424f9b6/QuixiAI/nvdriver"
+      }
+     ]
+    },
+    {
+     "headline": "JetBrains raises IDE and .NET tool subscription prices from February 2027",
+     "summary": "JetBrains will increase subscription prices for its IDEs, .NET tools, dotUltimate and the All Products Pack on February 1, 2027. The company cites rising business costs and explains how users can keep their current price for longer.",
+     "why": "Teams that budget for developer tooling should plan for higher licence costs in 2027 or lock in current pricing before the change.",
+     "sources": [
+      {
+       "title": "JetBrains Subscription Prices Will Increase on February 1, 2027",
+       "url": "https://blog.jetbrains.com/blog/2026/11/30/jetbrains-subscription-prices-will-increase-on-february-1-2027/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/DSGN-27943_Blog-Social-Share_1280x720_upd.png"
+      }
+     ]
+    },
+    {
+     "headline": "JetBrains ends development and support of its R plugin",
+     "summary": "JetBrains has decided to stop developing and supporting its R plugin. The company says it made the decision for business reasons and thanked users who relied on it.",
+     "why": "Developers and teams that use R inside JetBrains IDEs will need to find another editor or plugin for future support.",
+     "sources": [
+      {
+       "title": "Sunsetting the R plugin",
+       "url": "https://blog.jetbrains.com/platform/2026/11/sunsetting-the-r-plugin/",
+       "source": "JetBrains Blog",
+       "image": "https://resources.jetbrains.com/storage/products/jetbrains/img/meta/preview.png"
+      }
+     ]
+    },
+    {
+     "headline": "Spring AI 2.1 replaces ChatMemory with the new Session API",
+     "summary": "Spring AI 2.1 deprecates the ChatMemory API, its repositories and MessageChatMemoryAdvisor in favour of the Session API, which records conversations. The deprecated types will be removed in Spring AI 3.0.0.",
+     "why": "Java teams using Spring AI for conversational features will need to plan a migration before the deprecated memory types are removed in 3.0.0.",
+     "sources": [
+      {
+       "title": "From ChatMemory to the Session API in Spring AI 2.1",
+       "url": "https://spring.io/blog/2026/11/30/spring-ai-chat-memory-to-session-api",
+       "source": "Spring Blog",
+       "image": "https://raw.githubusercontent.com/spring-io/spring-io-static/refs/heads/main/blog/tzolov/20261127/session-log-and-view.svg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "UK DWP benefits systems offline after cyber attack, possibly AI-assisted",
+     "summary": "Online pensions and benefits systems remain offline after a cyber attack that began on Thursday. Burnham says the attack was likely carried out using AI.",
+     "why": "Long outages in public systems show why teams need tested incident response, and AI-assisted attacks raise the bar for defenders.",
+     "sources": [
+      {
+       "title": "DWP cyber attack likely carried out using AI, says Burnham",
+       "url": "https://www.bbc.co.uk/news/articles/cm0evxd9x850o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/6a47/live/eb2a8410-ecd4-11f1-9bde-a990e3a760d4.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft Agent Framework stays offline after credential-stealing PyPI releases",
+     "summary": "Microsoft's Agent Framework repository remains unavailable after malicious credential-stealing releases were published to PyPI. Microsoft has given no timetable for restoring access.",
+     "why": "Malicious packages on public registries are a direct supply-chain risk, and developers relying on this framework may need to audit their dependencies.",
+     "sources": [
+      {
+       "title": "Microsoft keeps Agent Framework offline after malware mess",
+       "url": "https://www.theregister.com/cyber-crime/2026/11/30/microsoft-keeps-agent-framework-offline-after-malware-mess/5313365",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5274310&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Meta avoids large EU fine by making illegal content reporting easier",
+     "summary": "Meta has changed how users report illegal content on Facebook and Instagram to avoid a substantial EU penalty. The company has four months to complete the changes.",
+     "why": "Platform reporting and moderation changes under EU rules may require product and engineering work on content flows.",
+     "sources": [
+      {
+       "title": "Meta avoids a hefty EU fine by making it easier to report illegal content",
+       "url": "https://www.engadget.com/2330892/meta-avoids-a-hefty-eu-fine-by-making-it-easier-to-report-illegal-content/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/meta-avoids-a-hefty-eu-fine-by-making-it-easier-to-report-illegal-content/l-intro-1796054153.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google expands SMS verification to fix automated account suspensions",
+     "summary": "Google is widening SMS-based verification to resolve accounts suspended by automated systems. The company says the error was not related to AI use.",
+     "why": "Automated suspensions can lock out users and developers, so teams relying on Google accounts should watch how recovery paths change.",
+     "sources": [
+      {
+       "title": "Google to roll out SMS verification to resolve automated account locks",
+       "url": "https://techcrunch.com/2026/11/30/google-to-roll-out-sms-verification-to-resolve-automated-account-locks/",
+       "source": "TechCrunch"
+      },
+      {
+       "title": "Google is expanding SMS verification to prevent automated account bans",
+       "url": "https://www.engadget.com/2330591/google-is-expanding-sms-verification-to-prevent-automated-account-bans/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/google-is-expanding-sms-verification-to-prevent-automated-account-bans/l-intro-1796046446.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Roc 0.1.0 released after eight years of development",
+     "summary": "The functional programming language Roc has reached version 0.1.0, its first numbered release after eight years of work. It drew strong interest on Hacker News.",
+     "why": "A first stable-numbered release of a new language is worth tracking for developers evaluating emerging tools.",
+     "sources": [
+      {
+       "title": "Roc version 0.1.0, eight years in the making",
+       "url": "https://rtfeldman.com/roc-0.1.0",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Claude-BugHunter, a Claude Code bug-hunting skill bundle, tops GitHub Trending",
+     "summary": "A bundle of 85 Claude Code skills and 16 slash commands for bug hunting and external red-team work gained over 1,200 stars in a day. It draws on 681 disclosed-report patterns across 24 vulnerability classes.",
+     "why": "Security teams are testing AI coding agents for offensive work, but the daily star spike shows interest, not proven results, and the dual-use risk deserves a review.",
+     "sources": [
+      {
+       "title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-30/elementalsouls/Claude-BugHunter"
+      }
+     ]
+    },
+    {
+     "headline": "obra/superpowers, an agentic skills framework, gains 826 stars in one day",
+     "summary": "The project describes itself as a skills framework and software development methodology for AI agents. It added about 826 stars today and now has roughly 330,000 in total.",
+     "why": "Teams building with coding agents are looking for shared workflows, but popularity alone does not show the methodology works in practice.",
+     "sources": [
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-30/obra/superpowers"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches itself as knowledge infrastructure for AI agents",
+     "summary": "Firecrawl offers search and scraping through one API, with access to more than 550 data providers. It gained about 655 stars today.",
+     "why": "Agent builders often need web data pipelines, so a single API for many sources could save integration work if it holds up.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Knowledge infrastructure to make your agents smarter. Search, scrape and access 550+ data providers through one API.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-30/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "CLI-Anything aims to make all software usable by agents via a CLI hub",
+     "summary": "The project, titled 'Making ALL Software Agent-Native', comes with a CLI-Hub for discovery. It gained about 622 stars today and has roughly 68,000 in total.",
+     "why": "If it works, it would let agents drive ordinary tools through command lines, but the broad claim is ambitious and currently unproven.",
+     "sources": [
+      {
+       "title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-30/HKUDS/CLI-Anything"
+      }
+     ]
+    },
+    {
+     "headline": "last30days-skill lets an AI agent research a topic across several platforms",
+     "summary": "The agent skill searches Reddit, X, YouTube, Hacker News, Polymarket and the web for a topic, then writes a grounded summary. It gained about 552 stars today.",
+     "why": "It shows how agents are being packaged for research tasks, and teams should check how it handles sources and accuracy before relying on it.",
+     "sources": [
+      {
+       "title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-11-30/mvanhorn/last30days-skill"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "label": "Leadership & Management",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Engineering leaders struggle to prove AI is paying off",
+     "summary": "At LeadDev Berlin 2026, 165 engineering leaders said they cannot yet demonstrate a return on their AI investments.",
+     "why": "Leaders face growing pressure to justify AI spending with evidence, and teams need clear ways to measure its value.",
+     "sources": [
+      {
+       "title": "Engineering leaders can’t prove AI is paying off",
+       "url": "https://leaddev.com/leadership/engineering-leaders-cant-prove-ai-is-paying-off?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/08/Reporting3-1.png"
+      }
+     ]
+    },
+    {
+     "headline": "AI agents are getting production access without clear management",
+     "summary": "LeadDev argues that AI agents are being given production access without anyone clearly responsible for overseeing them, and suggests treating them like new hires.",
+     "why": "Teams granting agents real system access need defined ownership, oversight and onboarding to limit operational risk.",
+     "sources": [
+      {
+       "title": "AI agents have production access but no manager",
+       "url": "https://leaddev.com/management/ai-agents-have-production-access-but-no-manager?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/09/ai-head-01.png"
+      }
+     ]
+    },
+    {
+     "headline": "Code ownership erodes as less experienced developers trust AI more",
+     "summary": "LeadDev reports that code ownership is weakening, with less experienced developers placing more trust in AI-generated code.",
+     "why": "Weaker ownership can make reviews, accountability and incident response harder, which affects how engineering managers set standards.",
+     "sources": [
+      {
+       "title": "Code ownership is eroding",
+       "url": "https://leaddev.com/software-quality/code-ownership-is-eroding?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/09/statue.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psychology",
+   "label": "Psychology",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Genetic study links 1,260 DNA variants to personality traits",
+     "summary": "A study of up to 1.14 million people connects 1,260 genetic variants to the Big Five personality traits. The researchers say DNA shapes personality tendencies without fully determining who a person becomes.",
+     "why": "Large-scale genetic findings like this help set realistic limits on how much personality can be predicted or targeted in people analytics and hiring tools.",
+     "sources": [
+      {
+       "title": "How Much of Your Personality Is Written in Your DNA?",
+       "url": "https://www.psychologytoday.com/us/blog/best-practices-in-health/202610/how-much-of-your-personality-is-written-in-your-dna",
+       "source": "Psychology Today",
+       "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-10/how_much_of_your_personality_is_written_in_your_dna__-_by_bushko__large.jpeg.jpg?itok=k8DAKmNf"
+      }
+     ]
+    },
+    {
+     "headline": "Few teens use AI chatbots for mental health, and most also seek other help",
+     "summary": "A survey of more than 24,000 students in England found that only 2.7% used AI chatbots for mental health support. Nearly all of those users also sought help elsewhere, and about two-thirds still wanted more support.",
+     "why": "It shows that AI chat tools are a small part of how young people get mental health support, which matters for teams building or deploying such features.",
+     "sources": [
+      {
+       "title": "Few teens use AI chatbots for mental health support, and nearly all who do also seek help elsewhere",
+       "url": "https://www.psypost.org/few-teens-use-ai-chatbots-for-mental-health-support-and-nearly-all-who-do-also-seek-help-elsewhere/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2025/01/ai-chatbot-chatgpt-artificial-intelligence.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AI-generated influencers can affect women's body image much like real ones",
+     "summary": "Researchers showed more than 300 adult women Instagram photos of human and computer-generated influencers. The study examined whether the AI personas triggered the same appearance pressures as real people, with effects varying across adulthood.",
+     "why": "Teams building generative media or synthetic personas should account for the appearance-related harms these personas can cause.",
+     "sources": [
+      {
+       "title": "Psychology experiment compares how real and computer-generated influencers affect women across adulthood",
+       "url": "https://www.psypost.org/psychology-experiment-compares-how-real-and-computer-generated-influencers-affect-women-across-adulthood/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2025/10/tiktok.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "A single psilocybin dose may ease depression within days",
+     "summary": "A study reports that one dose of psilocybin significantly reduced depressive symptoms within days, with patients describing benefits lasting more than three months. The authors note that questions remain about its long-term effects.",
+     "why": "Fast-acting treatments could change clinical care pathways, but the open questions mean the evidence is still early for wider adoption.",
+     "sources": [
+      {
+       "title": "A single psychedelic dose may relieve depression in just 48 hours",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261126063324.htm",
+       "source": "ScienceDaily: Mind & Brain",
+       "image": "https://www.sciencedaily.com/images/1920/psychedelics-sync-neurons-consciousness-psychosis.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investing",
+   "label": "Investment",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Dangote Refinery plans IPO that could value it near $47 billion",
+     "summary": "Aliko Dangote's refinery is taking the company public in an IPO that could value it at about $47 billion. It is expected to be Africa's largest stock market listing.",
+     "why": "Large listings show where capital is flowing, which can affect funding and hiring for energy and industrial technology teams.",
+     "sources": [
+      {
+       "title": "Africa’s richest man is taking his mega-refinery public in a blockbuster IPO",
+       "url": "https://www.cnbc.com/2026/11/28/dangote-refinery-oil-ipo-nigeria-africa-energy.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108559960-1795761342779-gettyimages-2299595583-NIGERIA_DANGOTE.jpeg?v=1795761503&w=1920&h=1080"
+      }
+     ]
+    },
+    {
+     "headline": "Oil heads for first monthly drop since June as OPEC+ rifts emerge",
+     "summary": "Oil prices were on track to fall about 20% in November, ending a four-month run of gains, as rifts appeared at an OPEC+ meeting. Saudi Energy Minister said OPEC is not breaking up after reports that Iraq may leave, following the UAE's exit in May.",
+     "why": "Energy price swings and producer cohesion feed into operating costs and budgets for companies across many sectors.",
+     "sources": [
+      {
+       "title": "Saudi Energy Minister says OPEC is not breaking up after report Iraq is considering leaving",
+       "url": "https://www.cnbc.com/2026/11/30/opec-iraq-membership-saudi-energy-minister.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108560768-1796052529957-gettyimages-2299269141-AFP_D2XY89E.jpeg?v=1796052665&w=1920&h=1080"
+      },
+      {
+       "title": "Oil prices set for first monthly decline since June as rifts emerge at OPEC+ meeting",
+       "url": "https://www.cnbc.com/2026/11/30/oil-prices-brent-wti-opec-iran-war.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "headline": "Summit Therapeutics shares jump 69% on lung-cancer drug trial result",
+     "summary": "Summit Therapeutics' stock rose 69% after its experimental lung-cancer drug beat Merck's Keytruda at helping patients live longer without their cancer advancing.",
+     "why": "Sharp moves in biotech valuations can shift funding for health-tech and clinical software teams.",
+     "sources": [
+      {
+       "title": "This biotech’s stock rocketed 69% after lung-cancer drug outperforms Merck’s Keytruda",
+       "url": "https://www.marketwatch.com/story/this-biotechs-stock-rocketed-68-after-lung-cancer-drug-outperforms-mercks-keytruda-3e0823c6?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-97655222"
+      }
+     ]
+    },
+    {
+     "headline": "World Liberty pool leaves lenders with under $10 after WLFI token drop",
+     "summary": "Lenders could withdraw less than $10 from a $105 million USD1 pool run by World Liberty Financial after its WLFI token fell more than 50%.",
+     "why": "Failed withdrawals from a stablecoin-style pool highlight the importance of reserve and redemption design in crypto systems.",
+     "sources": [
+      {
+       "title": "Trump-backed World Liberty had a $105 million crypto pool that now leaves lenders with almost nothing",
+       "url": "https://www.cnbc.com/2026/11/30/world-liberty-crypto-pool-lender-withdrawal-crunch.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108350005-1786739881279-gettyimages-2265823883-bonaviri-worldlib260313_np4Y4.jpeg?v=1786739904&w=1920&h=1080"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

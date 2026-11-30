@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-29T15:16:08+01:00",
+ "updated": "2026-11-30T17:56:30+01:00",
  "youtube": {
   "profile": "https://www.youtube.com/@martin.jordanovski",
   "top": [
@@ -32,14 +32,14 @@
    {
     "id": "W6mG4cGez1g",
     "title": "Which AI Codebase Map Should You Use? 4 Open-Source Tools",
-    "views": 28,
+    "views": 55,
     "published": "2026-11-29"
    },
    {
-    "id": "d3qvHPGkrS8",
-    "title": "5,000 GitHub Accounts Hijacked. Every Check Stayed Green.",
-    "views": 35,
-    "published": "2026-11-22"
+    "id": "S_Lq3yMaw4Y",
+    "title": "AI Metrics - Are We Optimizing What We Can Count?",
+    "views": 558,
+    "published": "2026-11-15"
    }
   ]
  },
