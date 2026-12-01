@@ -1,5 +1,5 @@
 {
- "updated": "2026-11-30T17:56:30+01:00",
+ "updated": "2026-12-02T00:53:36+01:00",
  "youtube": {
   "profile": "https://www.youtube.com/@martin.jordanovski",
   "top": [
@@ -32,7 +32,7 @@
    {
     "id": "W6mG4cGez1g",
     "title": "Which AI Codebase Map Should You Use? 4 Open-Source Tools",
-    "views": 55,
+    "views": 82,
     "published": "2026-11-29"
    },
    {
@@ -70,16 +70,16 @@
   ],
   "newest": [
    {
-    "url": "https://medium.com/@martin.jordanovski/build-an-audit-trail-for-ai-coding-agents-in-a-day-b2366336c28a",
-    "title": "Build an Audit Trail for AI Coding Agents in a Day",
-    "published": "2026-11-20",
-    "image": "https://cdn-images-1.medium.com/max/1024/1*O7QnY75WrR0PUF6MqeDTRw.png"
-   },
-   {
     "url": "https://medium.com/@martin.jordanovski/archify-vs-graphify-vs-understand-anything-vs-codebase-memory-mcp-four-bets-on-understanding-code-88703e8ad3f5",
     "title": "Archify vs Graphify vs Understand-Anything vs codebase-memory-mcp: Four Bets on Understanding Code…",
     "published": "2026-11-19",
     "image": "https://cdn-images-1.medium.com/max/1024/1*mExBv6MEMLUf-wsQs8pjag.png"
+   },
+   {
+    "url": "https://medium.com/@martin.jordanovski/ai-measurement-are-we-optimizing-what-we-can-count-instead-of-what-we-deliver-5174db36aae2",
+    "title": "AI Measurement: Are We Optimizing What We Can Count Instead of What We Deliver?",
+    "published": "2026-11-15",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*aeorPQaSaJPQDqe3bIkTmg.png"
    }
   ],
   "top_label": "Most read"

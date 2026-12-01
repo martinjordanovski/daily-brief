@@ -1,0 +1,279 @@
+{
+ "date": "2026-12-02",
+ "generated": "2026-12-02T00:53:34+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  },
+  {
+   "section": "hype",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": []
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Optimizely JavaScript compromise spreads malware to major brands' websites",
+     "summary": "Attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform, and large organisations unknowingly served malware to their website visitors.",
+     "why": "A compromised third-party script can turn your own site into a malware source, so teams need to audit and tightly control external JavaScript.",
+     "sources": [
+      {
+       "title": "Optimizely Supply-Chain Attack Delivers Malware Through Websites of Major Global Brands",
+       "url": "https://www.infoq.com/news/2026/12/optimizely-malware-attack/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/optimizely-malware-attack/en/headerimage/generatedHeaderImage-1795532567991.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google revises Antigravity terms after developer pushback on agent limits",
+     "summary": "Google changed the Antigravity terms of service after developers objected to restrictions on orchestrating third-party agents within its coding agent.",
+     "why": "Platform rules on agent orchestration decide which tools and workflows teams can combine with their coding agents.",
+     "sources": [
+      {
+       "title": "Google tried to wall off its coding agent, Antigravity. Developers had other plans.",
+       "url": "https://thenewstack.io/google-antigravity-orchestration-terms/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/7caa9234-ubaid-e-alyafizi-f1n95dhtrpg-unsplash-1024x768.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "SpaceX merges Cursor into Grok Build, leaving OpenAI's role unclear",
+     "summary": "SpaceX is folding the Cursor AI coding product into Grok Build, promoting speed and model choice. How OpenAI fits into the arrangement remains unclear.",
+     "why": "Consolidation among AI coding tool vendors affects tool choice, model options and vendor lock-in for engineering teams.",
+     "sources": [
+      {
+       "title": "SpaceX folds Cursor into Grok Build, touting speed and model choice. Where OpenAI fits remains unclear.",
+       "url": "https://thenewstack.io/spacex-cursor-grok-build/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/41803776-greg-daines-rgax9iqpwmy-unsplash-1024x725.png"
+      }
+     ]
+    },
+    {
+     "headline": "Ty 1.0 release: fast Python type checker and language server",
+     "summary": "Ty, a Python type checker and language server, has reached version 1.0. It drew strong interest on Hacker News.",
+     "why": "A stable, fast type checker with editor integration could change which Python static analysis tools teams adopt.",
+     "sources": [
+      {
+       "title": "Ty 1.0: Fast Python type checker and language server",
+       "url": "https://astral.sh/blog/ty-1.0",
+       "source": "Hacker News",
+       "image": "https://astral.sh/static/OpenGraph/ty.png"
+      }
+     ]
+    },
+    {
+     "headline": "GitHub reports 1.4 million AGENTS.md files as agents edit their own rules",
+     "summary": "GitHub now hosts about 1.4 million AGENTS.md files, and coding agents are increasingly rewriting the repository instructions that govern their behaviour.",
+     "why": "When agents change their own instructions, teams need clear review and enforcement practices for those files.",
+     "sources": [
+      {
+       "title": "GitHub now has 1.4 million AGENTS.md files — and AI agents are rewriting their own rules",
+       "url": "https://thenewstack.io/agents-md-instruction-files/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/935c3563-silverfork-studio-eruptagfepi-unsplash-1024x745.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "AI-enabled attackers hit government systems in Canada, UK, EU and US",
+     "summary": "Canada disclosed a breach of its import/export permit system for military goods and tech, and warned that some public websites may go offline. The UK, the European Commission and US CISA have issued similar warnings about AI-enabled attacks on government and critical infrastructure.",
+     "why": "AI tools are now being used against public-sector systems, which raises the stakes for access controls, patching and monitoring.",
+     "sources": [
+      {
+       "title": "Hackers breached a Canadian government permit system",
+       "url": "https://www.engadget.com/2332757/hackers-breached-a-canadian-government-permit-system/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/hackers-breached-a-canadian-government-permit-system/l-intro-1796154795.jpg"
+      },
+      {
+       "title": "Canada warns some public websites may go offline after AI cyber threats",
+       "url": "https://www.bbc.co.uk/news/articles/cqpv9dyxm4e3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/e21c/live/83c668c0-ed79-11f1-b51d-fbf7c298adc7.jpg"
+      },
+      {
+       "title": "CISA warns of 'numerous' AI attacks on US government, critical infrastructure systems",
+       "url": "https://www.theregister.com/security/2026/12/01/cisa-warns-of-numerous-ai-attacks-on-us-government-critical-infrastructure-systems/5313752",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=256660&width=800"
+      },
+      {
+       "title": "Canada joins UK, European Commission, 'fesses up to being pwned by AI-enabled attackers",
+       "url": "https://www.theregister.com/security/2026/12/01/canada-joins-uk-european-commission-fesses-up-to-being-pwned-by-ai-enabled-attackers/5313677",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=256977&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+     "summary": "L3Harris says it has identified the cause of the FAA systems failure that grounded flights. Ars Technica reports that the FAA head flagged a technology issue but did not commit to a better review process.",
+     "why": "Outages in critical systems highlight the need for clear root-cause analysis and follow-through, not just a fix.",
+     "sources": [
+      {
+       "title": "Cause of FAA systems failure that grounded flights identified, L3Harris says",
+       "url": "https://www.local3news.com/regional-national/cause-of-faa-systems-failure-that-grounded-flights-nationwide-identified-contractor-says/article_194bc6e5-67cd-57e0-9cf9-ee66f381e067.html",
+       "source": "Hacker News"
+      },
+      {
+       "title": "FAA's root cause analysis of nationwide ground stop may neglect bigger problem",
+       "url": "https://arstechnica.com/gadgets/2026/12/us-plan-to-fix-root-cause-of-air-traffic-ground-stop-misses-need-for-oversight/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Bryan-Bedford-FAA-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AWS adopts DuckDB as its universal analytics SQL engine",
+     "summary": "AWS has picked DuckDB as the SQL engine it will use across its analytics services. The Register frames the move as a response to an AI agent mishap.",
+     "why": "A major cloud provider standardising on DuckDB could shift how teams choose analytics engines and where they run SQL workloads.",
+     "sources": [
+      {
+       "title": "Faced with AI agent quack-up, AWS embraces Duck",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/01/faced-with-ai-agent-quack-up-aws-embraces-duck/5313745",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5313749&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Jensen Huang questioned by Congress over chip export controls and spy claim",
+     "summary": "Nvidia CEO Jensen Huang faced questions from two congressional committees about compliance with AI chip export controls and an alleged China spy. He told lawmakers he does not believe he gave the alleged spy sensitive information.",
+     "why": "Export rules on AI chips affect GPU availability and compliance obligations for teams building and deploying AI systems.",
+     "sources": [
+      {
+       "title": "Jensen Huang’s congressional gauntlet is just getting started",
+       "url": "https://www.theverge.com/policy/1048479/nvidia-ceo-jensen-huang-capitol-hill",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307194825.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Jensen Huang tells US Congress he doesn't believe he gave sensitive information to alleged China spy",
+       "url": "https://www.bbc.co.uk/news/articles/cj5y12ge4rd3o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7abe/live/8f4db840-eda8-11f1-99b6-a35a62fa4264.png"
+      },
+      {
+       "title": "Jensen Huang: \"I do not believe that I ever provided\" secret info to Alice Huang",
+       "url": "https://arstechnica.com/tech-policy/2026/12/jensen-huang-doesnt-think-he-gave-secret-info-to-chinese-spy-he-tells-congress/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/jensen-huang-1152x648-1796147272.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Amazon says its open-weight Ergo AI model is its most capable yet",
+     "summary": "Amazon has described its open-weight Ergo AI model as the most capable it has released so far.",
+     "why": "A new open-weight model from a major cloud provider adds an option for teams evaluating self-hosted AI.",
+     "sources": [
+      {
+       "title": "Amazon Says Its Open-Weight Ergo AI Model Is the ‘Most Capable’ to Date",
+       "url": "https://www.wired.com/story/amazon-says-its-open-weight-ergo-ai-model-is-the-most-capable-to-date/",
+       "source": "Wired",
+       "image": "https://media.wired.com/photos/6b0f028f18a8cf8c7ea0605b/master/pass/image%20(1).png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Claude-BugHunter gains 1,500+ stars in a day as a Claude Code security skill bundle",
+     "summary": "A Claude Code skill bundle for bug hunting and external red-team work topped GitHub Trending with about 1,516 stars added today. It includes 85 skills, 16 slash commands, and 681 disclosed-report patterns across 24 vulnerability areas.",
+     "why": "Security teams and developers are looking at agent skill packs for vulnerability research, which raises questions about authorised use and review.",
+     "sources": [
+      {
+       "title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-01/elementalsouls/Claude-BugHunter"
+      }
+     ]
+    },
+    {
+     "headline": "obra/superpowers, an agentic skills framework, keeps climbing GitHub Trending",
+     "summary": "The superpowers repository, which describes itself as an agentic skills framework and software development methodology, added about 911 stars today and has over 331,000 in total. Its popularity suggests strong interest in structured workflows for coding agents.",
+     "why": "Engineering leaders evaluating coding agents may see reusable skill frameworks as a way to standardise how AI tools work in their teams.",
+     "sources": [
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-01/obra/superpowers"
+      }
+     ]
+    },
+    {
+     "headline": "CLI-Anything pitches agent-native interfaces for all software",
+     "summary": "The HKUDS CLI-Anything project, which aims to make all software agent-native and links to a CLI-Hub, added about 723 stars today. The project is gaining attention, but its claims are still ambitious and not yet proven at scale.",
+     "why": "If tools expose command-line interfaces built for agents, teams may need to rethink how they design and secure internal tooling.",
+     "sources": [
+      {
+       "title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-01/HKUDS/CLI-Anything"
+      }
+     ]
+    },
+    {
+     "headline": "last30days skill synthesises recent discussion across Reddit, X, HN and more",
+     "summary": "An AI agent skill that researches a topic across Reddit, X, YouTube, Hacker News, Polymarket and the web, then writes a grounded summary, added about 763 stars today. Its value depends on the quality of its sources and synthesis, which has not been independently tested here.",
+     "why": "Research agents like this could change how engineers gather market and tooling signals, but they also raise questions about source reliability.",
+     "sources": [
+      {
+       "title": "mvanhorn/last30days-skill: AI agent skill that researches any topic across Reddit, X, YouTube, HN, Polymarket, and the web - then synthesizes a grounded summary",
+       "url": "https://github.com/mvanhorn/last30days-skill",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-01/mvanhorn/last30days-skill"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches itself as knowledge infrastructure for AI agents",
+     "summary": "Firecrawl describes itself as a way to connect agents to the web and to a library it calls Alexandria, and it added about 794 stars today with over 214,000 in total. The popularity reflects demand for web data pipelines, though the claims are the project's own.",
+     "why": "Teams building agents often need reliable web data, so tools in this space affect architecture and build-versus-buy decisions.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-01/firecrawl/firecrawl"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

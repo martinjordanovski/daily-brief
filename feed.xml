@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 2 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-02</link>
+    <guid isPermaLink="false">daily-brief-2026-12-02</guid>
+    <pubDate>Wed, 02 Dec 2026 00:53:34 +0100</pubDate>
+    <description>Optimizely JavaScript compromise spreads malware to major brands' websites: Attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform, and large organisations unknowingly served malware to their website visitors.
+
+AI-enabled attackers hit government systems in Canada, UK, EU and US: Canada disclosed a breach of its import/export permit system for military goods and tech, and warned that some public websites may go offline. The UK, the European Commission and US CISA have issued similar warnings about AI-enabled attacks on government and critical infrastructure.
+
+Claude-BugHunter gains 1,500+ stars in a day as a Claude Code security skill bundle: A Claude Code skill bundle for bug hunting and external red-team work topped GitHub Trending with about 1,516 stars added today. It includes 85 skills, 16 slash commands, and 681 disclosed-report patterns across 24 vulnerability areas.</description>
+  </item>
+  <item>
     <title>Daily brief, 30 Nov 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-11-30</link>
     <guid isPermaLink="false">daily-brief-2026-11-30</guid>
