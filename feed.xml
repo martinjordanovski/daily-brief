@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 3 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-03</link>
+    <guid isPermaLink="false">daily-brief-2026-12-03</guid>
+    <pubDate>Thu, 03 Dec 2026 06:01:27 +0100</pubDate>
+    <description>Google launches Gemini 4 Live voice models with faster responses: Google released Gemini 4 Live and Gemini 4 Live Translate, real-time audio models. Google says Gemini 4 Live responds about three times faster than its predecessor and can speak unprompted when a camera view changes.
+
+Critical TeamCity On-Premises flaw lets attackers impersonate build agents: JetBrains warned of a critical vulnerability in TeamCity On-Premises that lets an unauthenticated attacker reachable over HTTP(S) impersonate an authorized build agent. The attacker could reach build secrets and tamper with results and artifacts. Fixed builds are 2026.1.7, 2026.2.3 and 2026.3, and JetBrains urges…
+
+NSA urges immediate move to post-quantum cryptography: The NSA has advised organisations to start moving to post-quantum cryptography now. Coverage notes that the push is not driven by quantum computers already being built, and that AI-assisted cryptanalysis is an added reason for concern.</description>
+  </item>
+  <item>
     <title>Daily brief, 2 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-02</link>
     <guid isPermaLink="false">daily-brief-2026-12-02</guid>

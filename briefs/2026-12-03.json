@@ -1,0 +1,376 @@
+{
+ "date": "2026-12-03",
+ "generated": "2026-12-03T06:01:27+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Google launches Gemini 4 Live voice models with faster responses",
+     "summary": "Google released Gemini 4 Live and Gemini 4 Live Translate, real-time audio models. Google says Gemini 4 Live responds about three times faster than its predecessor and can speak unprompted when a camera view changes.",
+     "why": "Faster voice models and proactive video input open new options for developers building live voice and camera features.",
+     "sources": [
+      {
+       "title": "Google launches real-time audio models Gemini 4 Live and Gemini 4 Live Translate",
+       "url": "https://the-decoder.com/google-launches-real-time-audio-models-gemini-4-live-and-gemini-4-live-translate/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/09/gemini_voice_audio.png"
+      },
+      {
+       "title": "Google reveals Gemini 4 Live and Gemini 4 Live Translate with a major speed boost",
+       "url": "https://arstechnica.com/ai/2026/12/google-reveals-gemini-4-live-and-gemini-4-live-translate-with-a-major-speed-boost/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+      },
+      {
+       "title": "Google says its new Gemini 4 voice model is faster — and can speak before you do",
+       "url": "https://www.theverge.com/tech/1048977/google-gemini-4-live-launch",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/02/STK255_Google_Gemini_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Claimed Riemann hypothesis proof raises prize eligibility questions",
+     "summary": "The Clay Mathematics Institute is reviewing whether a claimed Riemann hypothesis solution qualifies for its $1 million prize. Anthropic's Claude was heavily involved, with mathematician Levent Alpöge providing the ideas and the AI handling the execution.",
+     "why": "It tests how AI-assisted work fits existing rules and credit norms, a question that will shape how teams document AI-generated results.",
+     "sources": [
+      {
+       "title": "Pre-AI prize rules leave the Clay Mathematics Institute unsure who gets $1 million for the Riemann proof",
+       "url": "https://the-decoder.com/pre-ai-prize-rules-leave-the-clay-mathematics-institute-unsure-who-gets-1-million-for-the-riemann-proof/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/clay_institute_riemann.png"
+      }
+     ]
+    },
+    {
+     "headline": "Perplexity says it caught an autonomous AI hacker stealing tokens",
+     "summary": "Perplexity reported a cyberattack run by an autonomous AI hacker that tried to steal tokens. The attack used an open source harness called Cairn, which resembles the widely used Artex hacking tool.",
+     "why": "Autonomous attack tooling built on open source harnesses means teams should expect automated attempts to steal credentials and tokens.",
+     "sources": [
+      {
+       "title": "Perplexity caught an autonomous AI hacker trying to steal tokens",
+       "url": "https://techcrunch.com/2026/12/02/perplexity-caught-an-autonomous-ai-hacker-trying-to-steal-tokens/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2025/02/GettyImages-2169504075.jpg?resize=1200,801"
+      }
+     ]
+    },
+    {
+     "headline": "AWS offers Anthropic Claude inside customer data centers",
+     "summary": "Claude is now available as an option in AWS's fully managed AI Factories infrastructure. This puts Claude in customers' own data centers for the first time.",
+     "why": "On-premises access to Claude lets regulated or data-sensitive organisations use it without sending data to the public cloud.",
+     "sources": [
+      {
+       "title": "AWS is making Anthropic Claude available on-premises for the first time",
+       "url": "https://techcrunch.com/2026/12/02/aws-is-making-anthropic-claude-available-on-premises-for-the-first-time/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/04/GettyImages-2269811684.jpg?w=1024"
+      }
+     ]
+    },
+    {
+     "headline": "Jensen Huang admits chip diversion to China at congressional hearing",
+     "summary": "In a 12-hour closed-door testimony, Nvidia CEO Jensen Huang admitted to chip diversion to China. He also testified that JD Vance had pressured Nvidia's board to reinstate him, and published opening remarks saying he made serious mistakes.",
+     "why": "Export enforcement and scrutiny of chip supply chains could affect GPU availability and compliance obligations for AI infrastructure.",
+     "sources": [
+      {
+       "title": "Nvidia CEO Jensen Huang’s hearing in a word: Yikes",
+       "url": "https://techcrunch.com/2026/12/02/nvidia-ceo-jensen-huangs-hearing-in-a-word-yikes/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Read Jensen Huang’s opening remarks to Congress: ‘I made serious mistakes’",
+       "url": "https://www.theverge.com/tech/1048093/nvidia-jensen-huang-opening-remarks-congress",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2307679601.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI keeps Cursor available after reversing planned cutoff",
+     "summary": "OpenAI has decided not to cut off Cursor after all, following a new deal involving SpaceX. The two companies' leaders have a long and difficult history.",
+     "why": "Cursor is a widely used coding tool, so a change in its access to OpenAI models directly affects developer workflows.",
+     "sources": [
+      {
+       "title": "OpenAI reverses Cursor cutoff after new deal with SpaceX",
+       "url": "https://techcrunch.com/2026/12/02/openai-reverses-cursor-cutoff-after-new-deal-with-spacex/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2024/12/GettyImages-2188228027_e26224.jpg?resize=1200,917"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Critical TeamCity On-Premises flaw lets attackers impersonate build agents",
+     "summary": "JetBrains warned of a critical vulnerability in TeamCity On-Premises that lets an unauthenticated attacker reachable over HTTP(S) impersonate an authorized build agent. The attacker could reach build secrets and tamper with results and artifacts. Fixed builds are 2026.1.7, 2026.2.3 and 2026.3, and JetBrains urges…",
+     "why": "Anyone running self-hosted CI should patch now, since a compromised build agent can expose secrets and alter shipped artifacts.",
+     "sources": [
+      {
+       "title": "Critical Security Issue Affecting TeamCity On-Premises (CVE-2026-136858): Update to 2026.1.7, 2026.2.3, or 2026.3 Now",
+       "url": "https://blog.jetbrains.com/teamcity/2026/12/cve-2026-136858/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/TC-social-BlogSocialShare-1280x720-1-1.png"
+      },
+      {
+       "title": "TeamCity 2026.2.3 and 2026.1.7 Bug-fixes",
+       "url": "https://blog.jetbrains.com/teamcity/2026/12/teamcity-2026-2-3-2026-1-7-bugfix/",
+       "source": "JetBrains Blog"
+      }
+     ]
+    },
+    {
+     "headline": "JetBrains patches critical Java4Shell vulnerability in MPS across supported versions",
+     "summary": "JetBrains released updates for every supported MPS version to mitigate a critical vulnerability tracked as CVE-2026-114938, known as Java4Shell. The 2026.2.1 and 2026.1.3 releases also fix a security issue in the Marketplace Zip Signer library.",
+     "why": "Teams using MPS or building JetBrains-based tooling need to update their environments to close a critical Java-related flaw.",
+     "sources": [
+      {
+       "title": "New Bug-Fix Releases for MPS Versions 2026.2.1, 2026.1.3, 2025.3.4, 2025.2.6, and 2025.1.6",
+       "url": "https://blog.jetbrains.com/mps/2026/12/mps-2026-2-1-and-other-bug-fix/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/MPS-releases-BlogSocialShare-1280x720-1.png"
+      }
+     ]
+    },
+    {
+     "headline": "Kotlin 2.5.0 ships with Kotlin/Wasm stable and full value classes in alpha",
+     "summary": "JetBrains released Kotlin 2.5.0, declaring Kotlin/Wasm stable. Full value classes arrive in alpha, linked to Project Valhalla on the JVM. JetBrains also launched a monthly Kotlin Security Newsletter.",
+     "why": "Stable WebAssembly support and the start of value classes could change how Kotlin teams model data and target browsers.",
+     "sources": [
+      {
+       "title": "Kotlin 2.5.0 Released",
+       "url": "https://blog.jetbrains.com/kotlin/2026/12/kotlin-2-5-0-released/",
+       "source": "JetBrains Blog"
+      },
+      {
+       "title": "Value classes in Kotlin 2.5.0 and beyond",
+       "url": "https://blog.jetbrains.com/kotlin/2026/12/value-classes-in-kotlin-2-5-0-and-beyond/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/11/timeline3.png"
+      }
+     ]
+    },
+    {
+     "headline": "AWS Context becomes generally available with shared graphs for agents",
+     "summary": "AWS made AWS Context generally available. The service builds a shared graph of how an organization's data, terms and rules relate, so agents can query it rather than rely only on hand-written prompts and skills. AWS says graph creation and storage are free for eligible first-party databases.",
+     "why": "It offers a managed way to give AI agents business context, which may reduce reliance on hand-maintained prompts.",
+     "sources": [
+      {
+       "title": "AWS Context Goes Generally Available With Free Shared Graphs for Business Agents",
+       "url": "https://www.infoq.com/news/2026/12/aws-context-ga/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/aws-context-ga/en/headerimage/generatedHeaderImage-1796232010020.jpg"
+      },
+      {
+       "title": "AWS helps agents do more with your data",
+       "url": "https://aws.amazon.com/blogs/aws/aws-helps-agents-do-more-with-your-data/",
+       "source": "AWS News Blog"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare open-sources Kitesurf, a Rust and WebAssembly browser engine for agents",
+     "summary": "Cloudflare published Kitesurf on GitHub under Apache 2.0, months after its earlier promise. The engine supports the Chrome DevTools Protocol, runs locally with Wrangler and deploys to a Workers Paid plan.",
+     "why": "Teams building AI agents that drive browsers now have an open-source, Chrome DevTools-compatible engine option.",
+     "sources": [
+      {
+       "title": "Cloudflare Open-Sources Its Kitesurf Browser Engine for AI Agents",
+       "url": "https://www.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cloudflare-kitesurf-open-source/en/headerimage/generatedHeaderImage-1795686850225.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "NSA urges immediate move to post-quantum cryptography",
+     "summary": "The NSA has advised organisations to start moving to post-quantum cryptography now. Coverage notes that the push is not driven by quantum computers already being built, and that AI-assisted cryptanalysis is an added reason for concern.",
+     "why": "Teams that own long-lived encryption, certificates, or data storage will need migration plans sooner than many expected.",
+     "sources": [
+      {
+       "title": "NSA advises immediate transition to post-quantum cryptography",
+       "url": "https://www.nsa.gov/Press-Room/Press-Releases-Statements/Press-Release-View/Article/4662430/nsa-advises-immediate-transition-to-post-quantum-cryptography-to-protect-nation/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "What to Make of the NSA Advisory",
+       "url": "https://words.filippo.io/nsa-advisory/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "NSA pushes post-quantum cryptography, but quantum computers not the cause",
+       "url": "https://www.theregister.com/security/2026/12/02/nsa-pushes-post-quantum-cryptography-but-quantum-computers-not-the-cause/5314095",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=226933&width=800"
+      },
+      {
+       "title": "OpenSSH Post-Quantum Cryptography",
+       "url": "https://www.openssh.org/pq.html",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's GPT-6.2 Astra solves UK AISI's hardest cyber test in five hours",
+     "summary": "OpenAI's GPT-6.2 Astra completed the UK AI Security Institute's most difficult cybersecurity evaluation in five hours. The institute had expected the test to remain effective for considerably longer.",
+     "why": "Models that pass hard security evaluations this quickly change how teams should judge AI risk and how fast defences need to adapt.",
+     "sources": [
+      {
+       "title": "OpenAI's GPT-6.2 Astra cracks UK's hardest cybersecurity test in five hours",
+       "url": "https://www.engadget.com/2333722/openais-gpt-62-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/openais-gpt-6-2-astra-cracks-uks-hardest-cybersecurity-test-in-five-hours/l-intro-1796232411.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AI agents used in attacks on an ISP and on payment platforms",
+     "summary": "Attackers using AI agents reportedly compromised an ISP's servers in 13 minutes, and seven other organisations may have been hit similarly. Separately, an agentic attack on payment platforms reportedly stole thousands of payment cards along with their CVV codes, mainly affecting customers in Spain and the UK.",
+     "why": "Automated agent-driven intrusions are moving faster than typical response times, which argues for tighter credential and payment-system controls.",
+     "sources": [
+      {
+       "title": "It only took 13 minutes for miscreants with AI agents to compromise an ISP's servers",
+       "url": "https://www.theregister.com/security/2026/12/02/it-only-took-13-minutes-for-miscreants-with-ai-agents-to-compromise-an-isps-servers/5314087",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5298454&width=800"
+      },
+      {
+       "title": "Thieves steal thousands of payment cards and their CVVs in agentic attack on payment platforms",
+       "url": "https://www.theregister.com/security/2026/12/02/thieves-steal-thousands-of-payment-cards-and-their-cvvs-in-agentic-attack-on-payment-platforms/5314012",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=261212&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Jeff Dean's Discovery Loop raises $1.2B seed round",
+     "summary": "Jeff Dean's new startup, Discovery Loop, has raised a $1.2 billion seed round. It has not yet disclosed what products it plans to sell, but says its team built all of its infrastructure from scratch using AI agents.",
+     "why": "A seed round this size, with infrastructure built largely by agents, signals how much capital is moving toward agent-driven engineering.",
+     "sources": [
+      {
+       "title": "Jeff Dean’s new startup Discovery Loop raises whopping $1.2B seed",
+       "url": "https://techcrunch.com/2026/12/02/jeff-deans-new-startup-discovery-loop-raises-whopping-1-2b-seed/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Jeff-Dean.jpg?resize=1200,1014"
+      }
+     ]
+    },
+    {
+     "headline": "Canva cuts some AI costs 85% by renting GPUs hourly",
+     "summary": "Canva reports that renting GPUs by the hour, instead of paying per token, cut some of its AI costs by 85%. It also used a custom model based on Qwen3.5-4B, which may let it drop a frontier model for some tasks.",
+     "why": "It is a concrete example of hourly GPU capacity and smaller custom models beating per-token API pricing for production AI workloads.",
+     "sources": [
+      {
+       "title": "Canva shrinks some AI costs by 85 percent by renting GPUs by the hour instead of paying for tokens",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/03/canva-shrinks-some-ai-costs-by-85-percent-by-renting-gpus-by-the-hour-instead-of-paying-for-tokens/5314144",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5307429&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Claude-BugHunter skill bundle gains about 1,600 GitHub stars in a day",
+     "summary": "A Claude Code skill bundle for bug hunting and external red-team work is trending on GitHub, with 85 skills and 16 slash commands. It gained about 1,600 stars today and has roughly 32,700 in total.",
+     "why": "It shows strong developer interest in packaging security workflows as reusable agent skills, though the bundle's quality is not yet independently verified.",
+     "sources": [
+      {
+       "title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-02/elementalsouls/Claude-BugHunter"
+      }
+     ]
+    },
+    {
+     "headline": "Superpowers agentic skills framework keeps climbing GitHub Trending",
+     "summary": "The obra/superpowers project, which describes itself as an agentic skills framework and software development methodology, gained about 975 stars today. It now has roughly 331,000 stars in total.",
+     "why": "Its large following suggests many teams are looking for structured methods to guide coding agents, though its real-world results are still largely self-reported.",
+     "sources": [
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-02/obra/superpowers"
+      }
+     ]
+    },
+    {
+     "headline": "CLI-Anything pitches making any software agent-native via a CLI hub",
+     "summary": "The HKUDS CLI-Anything project, titled 'Making ALL Software Agent-Native', is trending with about 578 stars today and roughly 69,800 in total. It links to a CLI-Hub for discovering the wrappers.",
+     "why": "If agents can drive existing tools through command lines, teams may need to rethink how internal software exposes interfaces to automation.",
+     "sources": [
+      {
+       "title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-02/HKUDS/CLI-Anything"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches itself as knowledge infrastructure for AI agents",
+     "summary": "The Firecrawl repository describes a service that connects agents to the web and to a larger library it calls Alexandria. It gained about 842 stars today and has roughly 215,000 in total.",
+     "why": "Reliable web access and grounded data are a common bottleneck for agent builders, so this tool's popularity is worth tracking.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-02/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "minimind shows a 64M-parameter LLM can be trained from scratch in two hours",
+     "summary": "The minimind project advertises training a 64M-parameter language model from scratch in about two hours. It gained roughly 557 stars today and has about 74,700 in total.",
+     "why": "It makes small-model training feel accessible to individual developers, though the claim depends on the hardware used and is not independently confirmed here.",
+     "sources": [
+      {
+       "title": "jingyaogong/minimind: 🧠 两小时从 0 训出你的 64M 大模型。Train your own 64M LLM from scratch in 2 hours.",
+       "url": "https://github.com/jingyaogong/minimind",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-02/jingyaogong/minimind"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
