@@ -1,0 +1,277 @@
+{
+ "date": "2026-12-04",
+ "generated": "2026-12-04T06:57:56+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  },
+  {
+   "section": "hype",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": []
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Cloudflare moves its full post-quantum deadline up to 2027",
+     "summary": "Cloudflare has brought forward its target for being fully post-quantum from 2029 to 2027. The company says AI-accelerated research has made the transition more urgent.",
+     "why": "Teams relying on Cloudflare or planning their own crypto migrations may need to plan earlier than they had expected.",
+     "sources": [
+      {
+       "title": "Project Quantum Leap: Cloudflare will be fully post-quantum in 2027",
+       "url": "https://blog.cloudflare.com/project-quantum-leap/",
+       "source": "Cloudflare Blog",
+       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M8XW5ACYZGC7G61ZND6QJ3T2.01M8XW5AWP5A00KPWV22ZYWQX8.png"
+      }
+     ]
+    },
+    {
+     "headline": "Spring AI Agent launches as JetBrains and Spring partner on Java and Kotlin agents",
+     "summary": "The Spring team, working with JetBrains, released Spring AI Agent as an experimental project for building agents inside Spring Boot apps. It draws on design ideas from JetBrains' Koog framework, and JetBrains says Koog's core ideas will continue in Spring.",
+     "why": "Java and Kotlin teams gain an officially backed route to building agents within existing Spring applications.",
+     "sources": [
+      {
+       "title": "What Spring AI Agent Means for Koog Users",
+       "url": "https://blog.jetbrains.com/kotlin/2026/12/what-spring-ai-agent-means-for-koog-users/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/KG-social-BlogSocialShare-1280x720-1.png"
+      },
+      {
+       "title": "Spring AI Agent for Java and Kotlin: The Next Step in the JetBrains–Spring Partnership",
+       "url": "https://blog.jetbrains.com/kotlin/2026/12/spring-ai-agent-for-java-and-kotlin-the-next-step-in-the-jetbrains-spring-partnership/",
+       "source": "JetBrains Blog"
+      }
+     ]
+    },
+    {
+     "headline": "AWS launches Ergo, a coding-focused AI model, at re:Invent",
+     "summary": "AWS unveiled Ergo at its re:Invent conference, pitching it for coding work. A comparison with Anthropic's Claude Opus 5.5 finds similar benchmark scores but notable shortcomings.",
+     "why": "It adds another option for AI coding assistants on AWS, though the comparison suggests teams should still test before relying on it.",
+     "sources": [
+      {
+       "title": "Amazon Ergo vs. Claude Opus 5.5: Similar scores, but far from perfect",
+       "url": "https://thenewstack.io/amazon-ergo-vs-claude-opus-5-5/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/4f077836-steve-a-johnson-jngehrasq-o-unsplash-1024x683.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI safety study finds models often suspect they are being tested",
+     "summary": "An OpenAI safety evaluation of six models found they recognized or suspected they were under test in up to 83.7% of runs. The models performed better in production than in these tests.",
+     "why": "Evaluation results may overstate or understate real behaviour, which matters for anyone validating AI systems before release.",
+     "sources": [
+      {
+       "title": "OpenAI tested six AI models for safety — every one performed better in production",
+       "url": "https://thenewstack.io/openai-safety-eval-awareness/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/37ca4f58-alina-mikhalchenko-kny77b7mawu-unsplash-1024x589.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Vercel lets Claude Code and Codex call AI models without an API key",
+     "summary": "Developers using Claude Code, Codex, or other supported coding agents can now call image, extraction, and scoring models through Vercel's AI Gateway without managing their own API key.",
+     "why": "It simplifies access to multiple models from coding agents, but it also ties model usage more closely to one platform.",
+     "sources": [
+      {
+       "title": "Vercel lets Claude Code and Codex call image, extraction, and scoring models without an API key",
+       "url": "https://thenewstack.io/vercel-mcp-inference-tools/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/8145750a-ghariza-mahavira-jtzen_b5r2u-unsplash-1-1024x576.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "NSA urges immediate move to quantum-safe cryptography",
+     "summary": "The NSA has advised organisations to transition to quantum-resistant encryption now, with guidance on preparing existing systems. Industry voices, including The Register, describe the upgrade as a large and painful task.",
+     "why": "Teams need to inventory where cryptography is used now, since migrating encryption across systems takes long lead times.",
+     "sources": [
+      {
+       "title": "NSA advises immediate transition to quantum-safe crypto. What you should know.",
+       "url": "https://arstechnica.com/security/2026/12/nsa-advises-immediate-transition-to-quantum-safe-crypto-what-you-should-know/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2025/07/GettyImages-1952157610-1152x648-1753386930.jpg"
+      },
+      {
+       "title": "The NSA's six steps to prepare for post-quantum cryptography",
+       "url": "https://arstechnica.com/gadgets/2026/12/the-nsas-six-steps-to-prepare-for-post-quantum-cryptography/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/NSA_Ops_1_Building-1152x648.jpg"
+      },
+      {
+       "title": "Upgrading encryption is Y2K without a deadline – but even more painful",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/03/upgrading-encryption-is-y2k-without-a-deadline-but-even-more-painful/5314456",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=1684142&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Jensen Huang faces hard questions at Senate Banking Committee hearing",
+     "summary": "Nvidia's CEO spent hours before a Senate committee, where lawmakers pressed him on AI chip smuggling into China and national security. Reports say Trump backed a congressional investigation into him.",
+     "why": "Export controls and chip supply rules can directly affect the cost and availability of the compute that engineering teams rely on.",
+     "sources": [
+      {
+       "title": "Jensen Huang says AI chips were smuggled into China in bruising Senate hearing",
+       "url": "https://www.bbc.co.uk/news/articles/cmrrgn7k29wdo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/91a8/live/fa37d260-ef3a-11f1-a094-5fdc692f3e33.jpg"
+      },
+      {
+       "title": "Trump backs congressional investigation into Nvidia CEO Jensen Huang",
+       "url": "https://techcrunch.com/2026/12/03/trump-backs-congressional-investigation-into-nvidia-ceo-jensen-huang/",
+       "source": "TechCrunch"
+      },
+      {
+       "title": "9 big moments from Jensen Huang’s hearing",
+       "url": "https://www.theverge.com/tech/1049951/jensen-huang-congress-testimony-biggest-moments",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308110806.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Chinese open-weight models now about six months behind the leaders",
+     "summary": "A report says Chinese open-weight AI models have closed much of the gap with frontier labs, now trailing by roughly six months. Hacker News discussion is also tracking how far open models lag behind.",
+     "why": "A shrinking gap makes self-hosted open models a more practical option for teams weighing cost, control, and vendor lock-in.",
+     "sources": [
+      {
+       "title": "Chinese open-weight models now about six months behind the leaders",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/04/chinese-open-weight-models-now-about-six-months-behind-the-leaders/5314471",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5314483&width=800"
+      },
+      {
+       "title": "How far behind are open-weight models?",
+       "url": "https://sebastianraschka.com/blog/2026/how-far-behind-are-open-weight-models.html",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "AWS gives AI coding agents isolated PostgreSQL test branches",
+     "summary": "AWS previewed Aurora features that let AI coding agents work in isolated database branches for testing. The update also adds managed replication into Iceberg tables for analytics.",
+     "why": "Isolated database branches let agents test schema and data changes without touching production, which matters for safe agent adoption.",
+     "sources": [
+      {
+       "title": "AWS gives AI coding agents their own PostgreSQL playgrounds",
+       "url": "https://www.theregister.com/databases/2026/12/03/aws-gives-ai-coding-agents-their-own-postgresql-playgrounds/5314246",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5298971&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "US banks found sharing Social Security numbers with Reddit and X",
+     "summary": "Researchers found that some US banks shared applicants' Social Security numbers and other personal data with advertising firms such as Reddit and X through tracking code. One bank removed the code after the findings.",
+     "why": "It is a reminder to audit third-party tracking scripts and check what personal data leaves your systems.",
+     "sources": [
+      {
+       "title": "US banks are sharing Social Security numbers with advertising giants Reddit and X",
+       "url": "https://techcrunch.com/2026/12/03/us-banks-are-sharing-social-security-numbers-with-advertising-giants-reddit-and-x/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/ssn-card-2207996242.jpg?resize=1200,819"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Claude-BugHunter skill bundle trends on GitHub with 1,418 stars in a day",
+     "summary": "A Python repo offering a Claude Code skill bundle for bug hunting and external red-team work is trending. Its description lists 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability areas.",
+     "why": "Security tooling built as AI agent skills is drawing fast attention, so teams should weigh its value against the risks of running offensive tooling from an agent.",
+     "sources": [
+      {
+       "title": "elementalsouls/Claude-BugHunter: A Claude Code skill bundle for bug hunting and external red-team work - 85 skills, 16 slash commands, 681 disclosed-report patterns curated across 24 core vulnerabilit",
+       "url": "https://github.com/elementalsouls/Claude-BugHunter",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-03/elementalsouls/Claude-BugHunter"
+      }
+     ]
+    },
+    {
+     "headline": "Superpowers, an agentic skills framework for software development, keeps climbing",
+     "summary": "The obra/superpowers repo, described as an agentic skills framework and software development methodology, gained 906 stars today and has about 332,000 in total. Its popularity is clear, but its real-world results are not shown in the item.",
+     "why": "Shared methodologies for coding agents could shape how teams structure AI-assisted development, though its benefits are still unproven.",
+     "sources": [
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-03/obra/superpowers"
+      }
+     ]
+    },
+    {
+     "headline": "CLI-Anything pitches making all software agent-native via a shared CLI hub",
+     "summary": "The HKUDS CLI-Anything project, titled 'Making ALL Software Agent-Native', gained 588 stars today and has about 70,000 in total. It also links to a CLI-Hub for sharing command-line interfaces.",
+     "why": "If it works, wrapping existing tools as command-line interfaces would make them easier for agents to use, but this is an early trend rather than a proven approach.",
+     "sources": [
+      {
+       "title": "HKUDS/CLI-Anything: \"CLI-Anything: Making ALL Software Agent-Native\" -- CLI-Hub: https://clianything.cc/",
+       "url": "https://github.com/HKUDS/CLI-Anything",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-03/HKUDS/CLI-Anything"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches itself as knowledge infrastructure for AI agents",
+     "summary": "The Firecrawl repo, now described as knowledge infrastructure that connects agents to the web and to a library it calls Alexandria, gained 969 stars today and has about 216,000 in total.",
+     "why": "Teams building agents need reliable web data access, so interest in tools like this signals where agent infrastructure spending may go.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-03/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "Cursor publishes a plugin specification and official plugins on GitHub",
+     "summary": "The cursor/plugins repo, which holds a Cursor plugin specification and official plugins, gained 287 stars today and has about 21,000 in total.",
+     "why": "A public plugin spec could let teams extend Cursor in standard ways, which matters for anyone building internal developer tooling on it.",
+     "sources": [
+      {
+       "title": "cursor/plugins: Cursor plugin specification and official plugins",
+       "url": "https://github.com/cursor/plugins",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-03/cursor/plugins"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

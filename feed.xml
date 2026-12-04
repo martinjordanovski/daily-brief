@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 4 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-04</link>
+    <guid isPermaLink="false">daily-brief-2026-12-04</guid>
+    <pubDate>Fri, 04 Dec 2026 06:57:56 +0100</pubDate>
+    <description>Cloudflare moves its full post-quantum deadline up to 2027: Cloudflare has brought forward its target for being fully post-quantum from 2029 to 2027. The company says AI-accelerated research has made the transition more urgent.
+
+NSA urges immediate move to quantum-safe cryptography: The NSA has advised organisations to transition to quantum-resistant encryption now, with guidance on preparing existing systems. Industry voices, including The Register, describe the upgrade as a large and painful task.
+
+Claude-BugHunter skill bundle trends on GitHub with 1,418 stars in a day: A Python repo offering a Claude Code skill bundle for bug hunting and external red-team work is trending. Its description lists 85 skills, 16 slash commands and 681 disclosed-report patterns across 24 vulnerability areas.</description>
+  </item>
+  <item>
     <title>Daily brief, 3 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-03</link>
     <guid isPermaLink="false">daily-brief-2026-12-03</guid>
