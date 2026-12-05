@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 5 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-05</link>
+    <guid isPermaLink="false">daily-brief-2026-12-05</guid>
+    <pubDate>Sat, 05 Dec 2026 15:22:39 +0100</pubDate>
+    <description>OpenAI claims disproof of smooth four-dimensional Poincaré conjecture: OpenAI published a PDF saying it has disproved the smooth four-dimensional Poincaré conjecture, a long-open problem in topology. A separate item reports an OpenAI matrix multiplication paper that tackled a harder computer science problem. The claims are new and have drawn wide attention in the developer community.
+
+Uber's AutoClean removes over 1M lines of stale code and 16,000 feature flags: Uber's AutoClean system has cleared more than 16,000 stale feature flags and over a million lines of code from its monorepos. It chains AI agents, structural code transformations, CI repair, and a separate validation step before human teams review the changes.
+
+Chrome to stop trusting popular HTTPS certificates in March: Google is speeding up its move to post-quantum HTTPS, and Chrome will stop trusting some widely used HTTPS certificates starting in March.</description>
+  </item>
+  <item>
     <title>Daily brief, 4 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-04</link>
     <guid isPermaLink="false">daily-brief-2026-12-04</guid>

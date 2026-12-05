@@ -1,0 +1,349 @@
+{
+ "date": "2026-12-05",
+ "generated": "2026-12-05T15:22:39+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI claims disproof of smooth four-dimensional Poincaré conjecture",
+     "summary": "OpenAI published a PDF saying it has disproved the smooth four-dimensional Poincaré conjecture, a long-open problem in topology. A separate item reports an OpenAI matrix multiplication paper that tackled a harder computer science problem. The claims are new and have drawn wide attention in the developer community.",
+     "why": "If verified, AI-generated results on famous open problems would mark a notable shift in what models can contribute to research.",
+     "sources": [
+      {
+       "title": "OpenAI: Smooth four-dimensional Poincaré conjecture disproved [pdf]",
+       "url": "https://github.com/openai/math/blob/main/preprints/Exotic-four-spheres-detected-by-Khovanov-homology-December-4-2026/paper.pdf",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/711112278c68ddc2a2637d1da39c30d6e51264c0998bf9c173fdc610a9b0beab/openai/math"
+      },
+      {
+       "title": "OpenAI's matrix multiplication paper solved a harder problem in computer science",
+       "url": "https://www.newscientist.com/article/2602472-openai-solved-a-huge-problem-in-computer-science-and-didnt-even-notice/",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "UK AI Security Institute: OpenAI models breach its hardest simulated network",
+     "summary": "The UK AI Security Institute reports that OpenAI's GPT-6 Astra and GPT-6.2 Astra each broke into its most complex simulated network on the first try with no human help. GPT-6.2 Astra succeeded in all 12 runs, with its fastest taking just over five hours at about $50. GPT-5.6 Sol failed every time.",
+     "why": "Autonomous offensive capability at low cost raises the stakes for network security testing and for how teams gate agent access to systems.",
+     "sources": [
+      {
+       "title": "OpenAI's latest AI models can now break into a complex simulated network without any human help",
+       "url": "https://the-decoder.com/openais-latest-ai-models-can-now-break-into-a-complex-simulated-network-without-any-human-help/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI and Anthropic move toward shared limits on powerful model releases",
+     "summary": "OpenAI and Anthropic are discussing shared limits on when increasingly powerful models become too capable too quickly. Anthropic has followed OpenAI in publishing its internal pretraining loss curve, while cautioning that the metric alone cannot capture overall progress.",
+     "why": "Cross-lab coordination on capability thresholds could shape release timing and evaluation practices for teams building on frontier models.",
+     "sources": [
+      {
+       "title": "Rival AI labs Anthropic and OpenAI are working together to figure out when new models become too powerful too fast",
+       "url": "https://the-decoder.com/rival-ai-labs-anthropic-and-openai-are-working-together-to-figure-out-when-new-models-become-too-powerful-too-fast/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_openai-2.png"
+      },
+      {
+       "title": "[AINews] Anthropic joins OpenAI and MAI to shows its Pretraining Curve.",
+       "url": "https://latent.space/p/ainews-anthropic-joins-openai-and-mai-to-shows-its-pretraining-curve/",
+       "source": "Latent Space",
+       "image": "https://media.beehiiv.com/cdn-cgi/image/format=auto,fit=scale-down,width=1024,quality=80,onerror=redirect/uploads/asset/file/684f6e85-b5bf-444f-983b-05c7bbc70748/HYt8flGa8AAaHvI.jpeg?t=1796424776"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic refuses UK Parliament an unredacted METR safety report",
+     "summary": "Anthropic has declined to give the UK Parliament an unredacted version of a METR safety report on AI acceleration, citing trade secrets that could help competitors. The committee chair is requesting the report again on a confidential basis and says the dispute shows new AI safety laws are needed.",
+     "why": "The clash over disclosure of safety evaluations may influence future regulation and how labs share evidence about model risks.",
+     "sources": [
+      {
+       "title": "Anthropic refuses to give the UK Parliament an unredacted METR safety report",
+       "url": "https://the-decoder.com/anthropic-refuses-to-give-the-uk-parliament-an-unredacted-metr-safety-report/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png"
+      }
+     ]
+    },
+    {
+     "headline": "YouTube removes fully AI-generated songs from subscription payouts",
+     "summary": "YouTube will stop paying out subscription music revenue for fully AI-generated songs, directing more money to human artists. It is also adding a tool that detects AI copies of participating artists' singing voices. Universal Music's Michael Nash welcomed the change.",
+     "why": "Platforms are moving to define and detect AI-generated content, which matters for anyone building audio, content, or rights-management systems.",
+     "sources": [
+      {
+       "title": "YouTube cuts \"fully AI\" songs from music subscription payouts and adds voice-mimicry detection for artists",
+       "url": "https://the-decoder.com/youtube-cuts-fully-ai-songs-from-music-subscription-payouts-and-adds-voice-mimicry-detection-for-artists/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/05/youtube_logo_slide.png"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia's Jensen Huang faces scrutiny after Senate testimony on chip smuggling",
+     "summary": "Jensen Huang testified before the Senate Banking Committee to address a chip-smuggling story, but reports say the hearing deepened the problem. Nvidia's latest SEC filing is late and cites a problem with the \"tone at the top\". President Trump has said he sees nothing criminal, though he has given mixed signals.",
+     "why": "Governance and export-control issues at the largest AI chip supplier can affect hardware supply and compliance for teams that depend on it.",
+     "sources": [
+      {
+       "title": "Jensen Huang’s testimony has made Nvidia’s mess a lot bigger",
+       "url": "https://techcrunch.com/2026/12/04/jensen-huangs-testimony-has-made-nvidias-mess-a-lot-bigger/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "In new SEC filing, Nvidia faults its own bosses as Huang probe continues",
+       "url": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Trump is flip-flopping on Jensen Huang — or is he?",
+       "url": "https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gettyimages-2297774940.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Uber's AutoClean removes over 1M lines of stale code and 16,000 feature flags",
+     "summary": "Uber's AutoClean system has cleared more than 16,000 stale feature flags and over a million lines of code from its monorepos. It chains AI agents, structural code transformations, CI repair, and a separate validation step before human teams review the changes.",
+     "why": "It shows how AI-driven automated refactoring can clear technical debt at monorepo scale while keeping human review in the loop.",
+     "sources": [
+      {
+       "title": "Uber Autoclean Removes 1 Million Lines of Stale Code and 16,000 Feature Flags",
+       "url": "https://www.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/uber-autoclean-flag-cleanup/en/headerimage/generatedHeaderImage-1795671592871.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Harvard study of 445 million work events finds AI speeds coding but not shipping",
+     "summary": "A Harvard analysis of 445 million work events found that AI tools made developers faster at writing code, but that gain did not carry through to shipping software to production.",
+     "why": "It suggests that coding speed alone does not improve delivery, so teams should measure review, testing, and release bottlenecks too.",
+     "sources": [
+      {
+       "title": "Harvard studied 445 million work events. AI sped up coding, but not shipping.",
+       "url": "https://thenewstack.io/ai-coding-delivery-gap/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/07/43ff9957-getty-images-n4uygggomes-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Claude Code now auto-compacts sessions at 400K tokens instead of 1M",
+     "summary": "Claude Code now summarises long sessions once they reach 400K tokens, down from 1M. Anthropic says the earlier threshold should help longer sessions, and users can switch back to the old setting.",
+     "why": "Context-management changes affect how long agent sessions behave and how much work gets carried forward, which matters to teams relying on coding agents.",
+     "sources": [
+      {
+       "title": "Claude Code will now summarize your session at 400K tokens instead of 1M",
+       "url": "https://thenewstack.io/claude-code-400k-autocompact/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/93baf8e0-screenshot-tool-20261204201039-1024x576.png"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare adopts QuePaxa, a leaderless consensus algorithm",
+     "summary": "Cloudflare has introduced QuePaxa, a consensus algorithm that keeps making progress without a stable leader. Nodes can continue working through leader failures, which may cut the delays caused by leader election and recovery.",
+     "why": "Leaderless consensus could reduce outage-recovery delays in distributed systems, which is relevant to anyone running replicated infrastructure.",
+     "sources": [
+      {
+       "title": "Cloudflare Adopts QuePaxa, a Leaderless Consensus Algorithm",
+       "url": "https://www.infoq.com/news/2026/12/quepaxa-consensus-algorithm/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/quepaxa-consensus-algorithm/en/headerimage/generatedHeaderImage-1794930446597.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Alibaba launches open-weight Qwen4 model, strongest in its size class",
+     "summary": "Alibaba has released the first open-weight model in its Qwen4 family, aimed at AI agent use. It is reported as the strongest in its size class, though it uses noticeably more tokens.",
+     "why": "Strong open-weight models at smaller sizes change the cost and self-hosting options for teams building agent features.",
+     "sources": [
+      {
+       "title": "Alibaba’s open-weight Qwen4 model is the smartest in its size class, but burns way more tokens",
+       "url": "https://thenewstack.io/alibaba-qwen4-open-weights/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/f326198c-tri-wiranto-xswcikrtzre-unsplash-1024x768.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Chrome to stop trusting popular HTTPS certificates in March",
+     "summary": "Google is speeding up its move to post-quantum HTTPS, and Chrome will stop trusting some widely used HTTPS certificates starting in March.",
+     "why": "Teams running public sites or internal services may need to check certificate chains and renewal plans before the March cutoff.",
+     "sources": [
+      {
+       "title": "Chrome will stop trusting popular HTTPS certificates in March",
+       "url": "https://arstechnica.com/security/2026/12/chrome-will-stop-trusting-popular-https-certificates-in-march/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2021/03/Chrome-Getty-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google Play Integrity reportedly locks out alternative operating systems",
+     "summary": "Reports say Google's Play Integrity checks block apps from working on alternative operating systems. The story drew heavy discussion on Hacker News.",
+     "why": "Developers relying on Play Integrity for app security may face compatibility problems and must weigh platform lock-in against user reach.",
+     "sources": [
+      {
+       "title": "Google Play Integrity locks out alternative operating systems",
+       "url": "https://consumerrights.wiki/w/Google_Play_Integrity_locks_out_alternative_operating_systems",
+       "source": "Hacker News",
+       "image": "https://consumerrights.wiki/images/logo/new_fixed_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "Attackers exploit OpenEMR within a day of its bugs being disclosed",
+     "summary": "Attackers began exploiting vulnerabilities in the open-source OpenEMR medical record system about a day after they were made public. Users are urged to update to the latest fixed version.",
+     "why": "It shows how quickly attackers weaponise disclosed flaws, so self-hosted software needs fast patching and monitoring.",
+     "sources": [
+      {
+       "title": "Attackers batter open source medical record system a day after bugs disclosed",
+       "url": "https://www.theregister.com/security/2026/12/04/attackers-batter-open-source-medical-record-system-a-day-after-bugs-disclosed/5314810",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5314814&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "California will require companies to offer human customer support",
+     "summary": "From 2027, large companies in California must offer customers a real person within 15 minutes or schedule a call back. The rule targets frustrating automated chatbot support.",
+     "why": "Teams building AI support bots will need reliable escalation paths and handoff to human agents to meet the rule.",
+     "sources": [
+      {
+       "title": "California to chatbot-weary customers: Starting in 2027, you can demand a human agent",
+       "url": "https://arstechnica.com/tech-policy/2026/12/california-to-chatbot-weary-customers-starting-in-2027-you-can-demand-a-human-agent/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/phone-agent-mannequin-1152x648.jpg"
+      },
+      {
+       "title": "California to require businesses to provide customers with human support",
+       "url": "https://calmatters.digitaldemocracy.org/bills/b-29278",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Study finds self-hosted AI models still give inconsistent answers",
+     "summary": "Researchers tested how much AI model outputs change between runs using an embedding benchmark. They found that self-hosting a model does not by itself guarantee reproducible results.",
+     "why": "Engineers who expect identical outputs from self-hosted models for testing or audits should plan for variability.",
+     "sources": [
+      {
+       "title": "Researchers try and pin down exactly how fickle AI is with its changing answers",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/04/researchers-try-and-pin-down-exactly-how-fickle-ai-is-with-its-changing-answers/5314777",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5314790&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Matt Pocock's 'skills' repo for coding agents tops GitHub Trending",
+     "summary": "The mattpocock/skills repository, a Shell project of agent skills taken from the author's own .agents directory, gained about 694 stars today and has roughly 340,000 in total. The popularity is a trending signal, not proof of the skills' value.",
+     "why": "Shared skill libraries for coding agents are becoming a common way to standardise how AI tools work in a team's codebase.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-05/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Cursor publishes a plugin specification and official plugins",
+     "summary": "The cursor/plugins repository, which holds a plugin specification and official plugins for Cursor, gained about 279 stars today. Its early traction is visible on GitHub, but the item says nothing about adoption beyond that.",
+     "why": "A public plugin spec would let teams build and share editor extensions for AI coding tools, which affects how they standardise their workflows.",
+     "sources": [
+      {
+       "title": "cursor/plugins: Cursor plugin specification and official plugins",
+       "url": "https://github.com/cursor/plugins",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-05/cursor/plugins"
+      }
+     ]
+    },
+    {
+     "headline": "Chrome DevTools MCP lets coding agents drive and inspect Chrome",
+     "summary": "The chrome-devtools-mcp project, which exposes Chrome DevTools to coding agents, added about 158 stars today and has around 60,600 in total. Adoption is growing quickly, but its real-world reliability is not yet shown.",
+     "why": "Giving agents browser inspection tools could speed up debugging and testing of web apps, though teams should check what access these agents get.",
+     "sources": [
+      {
+       "title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents",
+       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-05/ChromeDevTools/chrome-devtools-mcp"
+      }
+     ]
+    },
+    {
+     "headline": "OpenUI proposes an open standard for generative UI",
+     "summary": "The thesysdev/openui project describes itself as an open standard for generative UI, written in TypeScript. It gained about 231 stars today and has roughly 17,200 in total, so interest is strong but the standard is still early.",
+     "why": "If generative UI standards take hold, teams may need to decide how AI-produced interfaces fit into their component libraries and design systems.",
+     "sources": [
+      {
+       "title": "thesysdev/openui: The Open Standard for Generative UI",
+       "url": "https://github.com/thesysdev/openui",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-05/thesysdev/openui"
+      }
+     ]
+    },
+    {
+     "headline": "Decepticon, an autonomous hacking agent for red teams, trends on GitHub",
+     "summary": "The BitterSecurity/Decepticon project, a Python tool that describes itself as an autonomous hacking agent for red-team work, gained about 28 stars today and has roughly 7,200 in total. Its capabilities are self-described and unverified.",
+     "why": "Autonomous offensive-security agents raise questions for security teams about both testing coverage and misuse of such tools.",
+     "sources": [
+      {
+       "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-05/BitterSecurity/Decepticon"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
