@@ -1,12 +1,12 @@
 {
- "checked": "2026-12-05T14:21:56+00:00",
+ "checked": "2026-12-06T14:25:05+00:00",
  "sources": [
   {
    "category": "ai",
    "source": "OpenAI",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "ai",
@@ -20,21 +20,21 @@
    "source": "Hugging Face",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "ai",
    "source": "The Verge AI",
    "ok": true,
    "items": 10,
-   "fresh": 6
+   "fresh": 3
   },
   {
    "category": "ai",
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "fresh": 6
+   "fresh": 3
   },
   {
    "category": "ai",
@@ -48,7 +48,7 @@
    "source": "Simon Willison",
    "ok": true,
    "items": 25,
-   "fresh": 4
+   "fresh": 3
   },
   {
    "category": "ai",
@@ -69,7 +69,7 @@
    "source": "Ars Technica AI",
    "ok": true,
    "items": 20,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "ai",
@@ -90,7 +90,7 @@
    "source": "Latent Space",
    "ok": true,
    "items": 20,
-   "fresh": 3
+   "fresh": 1
   },
   {
    "category": "dev",
@@ -104,7 +104,7 @@
    "source": "InfoQ",
    "ok": true,
    "items": 15,
-   "fresh": 4
+   "fresh": 1
   },
   {
    "category": "dev",
@@ -118,13 +118,13 @@
    "source": "Martin Fowler",
    "ok": true,
    "items": 25,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "dev",
    "source": "Hacker News",
    "ok": true,
-   "items": 0,
+   "items": 1,
    "fresh": 0
   },
   {
@@ -146,7 +146,7 @@
    "source": "JetBrains Blog",
    "ok": true,
    "items": 12,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -174,70 +174,70 @@
    "source": "The New Stack",
    "ok": true,
    "items": 25,
-   "fresh": 7
+   "fresh": 5
   },
   {
    "category": "tech",
    "source": "The Verge",
    "ok": true,
    "items": 10,
-   "fresh": 10
+   "fresh": 7
   },
   {
    "category": "tech",
    "source": "Ars Technica",
    "ok": true,
    "items": 20,
-   "fresh": 13
+   "fresh": 2
   },
   {
    "category": "tech",
    "source": "TechCrunch",
    "ok": true,
    "items": 20,
-   "fresh": 10
+   "fresh": 6
   },
   {
    "category": "tech",
    "source": "Hacker News",
    "ok": true,
-   "items": 18,
-   "fresh": 17
+   "items": 15,
+   "fresh": 14
   },
   {
    "category": "tech",
    "source": "Wired",
    "ok": true,
    "items": 25,
-   "fresh": 9
+   "fresh": 6
   },
   {
    "category": "tech",
    "source": "Engadget",
    "ok": true,
    "items": 20,
-   "fresh": 13
+   "fresh": 20
   },
   {
    "category": "tech",
    "source": "BBC Technology",
    "ok": true,
    "items": 21,
-   "fresh": 8
+   "fresh": 2
   },
   {
    "category": "tech",
    "source": "The Register",
    "ok": true,
    "items": 25,
-   "fresh": 15
+   "fresh": 3
   },
   {
    "category": "hype",
    "source": "Hacker News",
    "ok": true,
-   "items": 9,
-   "fresh": 8
+   "items": 7,
+   "fresh": 7
   },
   {
    "category": "hype",
@@ -258,7 +258,7 @@
    "source": "Product Hunt",
    "ok": true,
    "items": 25,
-   "fresh": 2
+   "fresh": 1
   }
  ]
 }

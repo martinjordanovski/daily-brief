@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-06",
+ "generated": "2026-12-06T15:25:56+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI and Anthropic report weaknesses in internet cryptography, set mid-2027 PQC deadline",
+     "summary": "OpenAI and Anthropic said their researchers separately found weaknesses in parts of the mathematics behind internet encryption while testing unreleased models. Both plan to move their own systems to NIST post-quantum standards by mid-2027.",
+     "why": "Teams running long-lived systems should check their own crypto dependencies and plan migration to post-quantum algorithms.",
+     "sources": [
+      {
+       "title": "Joint statement from Anthropic and OpenAI on recent advances in cryptography",
+       "url": "https://www.anthropic.com/news/joint-statement-cryptography",
+       "source": "Hacker News"
+      },
+      {
+       "title": "OpenAI and Anthropic say newfound cryptography vulnerabilities ‘aren’t an immediate threat’",
+       "url": "https://techcrunch.com/2026/12/05/openai-and-anthropic-say-newfound-cryptography-vulnerabilities-arent-an-immediate-threat/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "OpenAI and Anthropic confirm unreleased AI models found weak spots in internet encryption, prompting a mid-2027 upgrade",
+       "url": "https://the-decoder.com/openai-and-anthropic-confirm-unreleased-ai-models-found-weak-spots-in-internet-encryption-prompting-a-mid-2027-upgrade/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_anthropic-2.png"
+      },
+      {
+       "title": "OpenAI and Anthropic found ‘weaknesses’ in internet cryptography",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK453_PRIVACY_E_CVirginia.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "AI-linked claims on Riemann and Poincaré conjectures draw attention from mathematicians",
+     "summary": "An Anthropic researcher's formally verified proof of the Riemann hypothesis has drawn praise, but the Clay Mathematics Institute is withholding the $1 million prize until humans review it. An OpenAI model reportedly disproved the generalized Poincaré conjecture, with one approach checked in Lean.",
+     "why": "Formal verification of AI-generated proofs is a useful test case for trusting machine-produced results in engineering work.",
+     "sources": [
+      {
+       "title": "Clay Mathematics Institute calls the Riemann proof \"a moment of enormous historic significance\" but won't pay until humans understand it",
+       "url": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave.png"
+      },
+      {
+       "title": "An OpenAI model could close a chapter in mathematics spanning more than a century if its claimed proof holds up",
+       "url": "https://the-decoder.com/an-openai-model-could-close-a-chapter-in-mathematics-spanning-more-than-a-century-if-its-claimed-proof-holds-up/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/poincare_proof.png"
+      }
+     ]
+    },
+    {
+     "headline": "Freehand lets models run a Bash shell and manage their own memory",
+     "summary": "Freehand gives language models a Bash shell and control over their memory. In tests with top models from OpenAI, Anthropic and Google, it beat the developers' own harnesses in all 11 comparisons at about half the average cost per task.",
+     "why": "A simpler agent setup with shell access and self-managed memory may cut cost while matching or beating custom harnesses.",
+     "sources": [
+      {
+       "title": "The bitter lesson for agent memory",
+       "url": "https://hatchery.build/blog/the-bitter-lesson-for-agent-memory",
+       "source": "Hacker News"
+      },
+      {
+       "title": "The \"Bitter Lesson\" lesson now applies to the software that runs AI agents",
+       "url": "https://the-decoder.com/the-bitter-lesson-lesson-now-applies-to-the-software-that-runs-ai-agents/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/harness-bitter-lesson-generated-image-gpt-image-2-6-sunburst.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "DoorDash says hackers used AI tools to access customer data in four countries",
+     "summary": "DoorDash disclosed a breach in which attackers used AI tools to reach user data in the US, Canada, Australia and New Zealand. Names, email addresses and delivery addresses were exposed, but payment data was not, and DoorDash plans to expand its own AI-driven vulnerability hunting.",
+     "why": "AI-assisted attacks are reaching production consumer systems, so teams should review their exposure and detection capabilities.",
+     "sources": [
+      {
+       "title": "Doordash confirms hackers used AI tools to breach customer data across four countries",
+       "url": "https://the-decoder.com/doordash-confirms-hackers-used-ai-tools-to-breach-customer-data-across-four-countries/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/doordash.png"
+      }
+     ]
+    },
+    {
+     "headline": "Chinese developers target Gemini 4 models for distillation",
+     "summary": "Chinese AI developers are increasingly distilling Google's new Gemini 4 Carbon and Neon models, according to The Information. The shift follows OpenAI and Anthropic tightening safeguards on their latest models.",
+     "why": "Tightened access controls on frontier models are pushing distillation toward competitors' models, which matters for anyone relying on model terms or IP protection.",
+     "sources": [
+      {
+       "title": "Chinese AI developers target Google's Gemini 4 for distillation after Anthropic and OpenAI lock down their models",
+       "url": "https://the-decoder.com/chinese-ai-developers-target-googles-gemini-4-for-distillation-after-anthropic-and-openai-lock-down-their-models/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anti_china_destillation_firewall.png"
+      }
+     ]
+    },
+    {
+     "headline": "Stanford study finds 12 language models share internal representations",
+     "summary": "Stanford researchers moved internal signals between 12 language models from eight families without retraining them. A simple mathematical transformation let one model use another's lookup keys and regain access to facts it had stored, supporting the idea that the models share a common factual structure.",
+     "why": "If models share representations, it could make it easier to transfer or recover knowledge between systems without retraining.",
+     "sources": [
+      {
+       "title": "AI models may be building Plato's vision of one shared factual world",
+       "url": "https://the-decoder.com/ai-models-may-be-building-platos-vision-of-one-shared-factual-world/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/platos_key.png"
+      },
+      {
+       "title": "Plato's Key-a rotation and a global scale let an LLM use other's representations",
+       "url": "https://hazyresearch.stanford.edu/blog/2026-11-25-platos-key",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Microsoft makes Foundry Local and GitHub Enterprise Local generally available on Azure Local",
+     "summary": "At Ignite 2026, Microsoft made Foundry Local, confidential VMs and GitHub Enterprise Local generally available on Azure Local, its on-premises platform under the Sovereign Private Cloud. An agent service and several other components moved into preview.",
+     "why": "Teams running regulated or on-premises workloads can now use these tools in production on Azure Local.",
+     "sources": [
+      {
+       "title": "Microsoft Makes Foundry Local and GitHub Enterprise Local Generally Available on Azure Local",
+       "url": "https://www.infoq.com/news/2026/12/azure-local-sovereign-ignite/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/azure-local-sovereign-ignite/en/headerimage/generatedHeaderImage-1795966675814.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AWS unveils Ergo, a coding-focused AI model, at re:Invent",
+     "summary": "AWS debuted Ergo, an AI model built for coding work, at its re:Invent conference. A comparison published alongside the launch puts its performance close to OpenAI's GPT-6.2 Astra, but at about twice the cost and noticeably slower.",
+     "why": "Engineering leaders evaluating coding assistants now have another option to benchmark on both cost and speed.",
+     "sources": [
+      {
+       "title": "Amazon Ergo vs. GPT-6.2 Astra: Nearly identical performance at 2x the cost and 280% slower",
+       "url": "https://thenewstack.io/amazon-ergo-vs-chatgpt-astra/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/0eb729fd-steve-a-johnson-wj_lplw2rns-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic introduces Claude Ship to automate pull requests from open to approval",
+     "summary": "Anthropic has launched Claude Ship, a set of agents that take a pull request from being opened through to approval. The launch frames verification as the part teams still need to build themselves.",
+     "why": "It moves agent-driven code review and merging closer to standard workflows, raising questions about verification and oversight.",
+     "sources": [
+      {
+       "title": "Anthropic packaged the software factory. Verification is the piece you need to build.",
+       "url": "https://thenewstack.io/claude-ship-verification-bottleneck/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/88b86a62-paul-campbell-43yip_d_woa-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic explains how idle time raises Claude API costs in long sessions",
+     "summary": "Anthropic explains that a short break during a long Claude Opus 5.5 coding session, with about 210,000 tokens of context, can noticeably increase API charges. The cost comes from how the large existing context is handled when the session resumes.",
+     "why": "Teams running long agent or coding sessions should factor context size and pauses into their API budgets.",
+     "sources": [
+      {
+       "title": "Your coffee breaks could be driving up your Claude API bill — Anthropic explains why",
+       "url": "https://thenewstack.io/claude-prompt-cache-costs/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/bb6610ae-gustopo-dak95kknony-unsplash-1-1024x576.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Intel confirms Hyper-Threading flaw affecting several CPU models",
+     "summary": "Intel has confirmed a security flaw in Hyper-Threading that affects several of its processors. Discussion on Hacker News was active, with many comments.",
+     "why": "Teams running affected hardware in data centres or cloud fleets will need to check patch status and assess their exposure.",
+     "sources": [
+      {
+       "title": "Intel confirms Hyper-Threading flaw in several CPUs",
+       "url": "https://tldrdailynews.com/news/technology/technology/intel-confirms-unfixable-hyper-threading-flaw-in-alder-raptor-and-meteor-lake-cpus-blwieqih1m",
+       "source": "Hacker News",
+       "image": "https://tldrdailynews.com/og/6fbTyuuPmzy4uwogD.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenSSH adds composite ML-DSA 87 and ECDSA P-384 signature support",
+     "summary": "OpenSSH now supports composite signatures that combine ML-DSA 87, a post-quantum algorithm, with ECDSA P-384. The change is an early step toward quantum-resistant SSH authentication.",
+     "why": "Engineering teams that manage SSH keys should start planning hybrid post-quantum migrations.",
+     "sources": [
+      {
+       "title": "OpenSSH adds support for composite ML-DSA 87 / ECDSA p384",
+       "url": "https://github.com/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/86c7547bd948f2cb48bb98652a42f0a022d83b914a3492fc361060a1d9d50c54/openssh/openssh-portable/commit/fc6f265302adcbf88c5b4273e9cc9f4e5f81ab94"
+      }
+     ]
+    },
+    {
+     "headline": "MAI Transcribe 2.5 speech recognition model announced",
+     "summary": "A new speech recognition model, MAI Transcribe 2.5, has been announced and is presented as a new frontier in transcription accuracy. It drew a lot of attention on Hacker News.",
+     "why": "A new transcription model may change build-or-buy decisions for teams adding voice features.",
+     "sources": [
+      {
+       "title": "MAI Transcribe 2.5: The new frontier of speech recognition",
+       "url": "https://microsoft.ai/news/mai-transcribe-2-5/",
+       "source": "Hacker News",
+       "image": "https://microsoft.ai/wp-content/uploads/2026/12/Transcribe_2.5_Header_2.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Canceled Steam Next Fest leaves indie developers scrambling",
+     "summary": "Valve's cancellation of Steam Next Fest has hit indie developers hard. Some say they cannot wait four more months for another showcase and are close to insolvency.",
+     "why": "It shows how dependent small studios are on platform marketing events, which matters for anyone building for app stores or storefronts.",
+     "sources": [
+      {
+       "title": "Steam's canceled Next Fest leaves indie developers scrambling to survive",
+       "url": "https://arstechnica.com/gaming/2026/12/steams-canceled-next-fest-leaves-indie-developers-scrambling-to-survive/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/steam.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "Genera Lisp machine development resumes alongside AI-assisted emulators",
+     "summary": "Development of Genera, the operating system for Symbolics Lisp machines, is resuming. AI-assisted emulators are also giving vintage Symbolics software a new life.",
+     "why": "It shows how AI tools are making legacy software and emulators easier to revive and maintain.",
+     "sources": [
+      {
+       "title": "Lisp machines refuse to stay consigned to the parentheses of history",
+       "url": "https://www.theregister.com/os-platforms/2026/12/06/lisp-machines-refuse-to-stay-consigned-to-the-parentheses-of-history/5314377",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5314393&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Mattpocock's 'skills' repo gains over 1,100 stars in a day",
+     "summary": "A GitHub repo of agent skills, shared from the author's own .agents directory, drew about 1,125 stars today and has roughly 340,500 in total. The repo's popularity is the main signal so far.",
+     "why": "Reusable instruction sets for coding agents are becoming a shared habit, which may shape how teams set up their AI tools.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-06/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Strata project pitches one-click local install of large AI models on consumer PCs",
+     "summary": "The Strata inference engine, a C++ project, claims to run large AI models on consumer hardware from Intel, AMD, Nvidia and Apple, with one-click installers. It added about 800 stars today. These are the project's own claims and have not been independently verified.",
+     "why": "If local inference of large models works on ordinary hardware, it could change where teams run AI workloads and what they spend on them.",
+     "sources": [
+      {
+       "title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+       "url": "https://github.com/Niko1221/Strata",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-06/Niko1221/Strata"
+      }
+     ]
+    },
+    {
+     "headline": "OpenUI pushes a proposed open standard for generative UI",
+     "summary": "The OpenUI project describes itself as an open standard for generative UI, where interfaces are produced dynamically. It gained about 960 stars today, which signals interest rather than proven adoption.",
+     "why": "A shared format for AI-generated interfaces could affect how frontend teams integrate model output into products.",
+     "sources": [
+      {
+       "title": "thesysdev/openui: The Open Standard for Generative UI",
+       "url": "https://github.com/thesysdev/openui",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-06/thesysdev/openui"
+      }
+     ]
+    },
+    {
+     "headline": "Free-claude-code repo promises free access to coding agents through many tools",
+     "summary": "A Python project called free-claude-code says it lets users run Claude Code, Codex and several other coding harnesses for free from a terminal, app, IDE or phone. It added about 400 stars today. The free-usage claims are not verified, and such access may conflict with provider terms.",
+     "why": "Teams weighing AI coding tool costs and vendor terms will want to know how widely these workarounds are spreading.",
+     "sources": [
+      {
+       "title": "Alishahryar1/free-claude-code: Use Claude Code, Codex, Antigravity, VSCode, Pi, and OpenCode (and 6 other harnesses) for free (1.3B+ free tokens) from your terminal, app, IDE, or phone, and now from t",
+       "url": "https://github.com/Alishahryar1/free-claude-code",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-06/Alishahryar1/free-claude-code"
+      }
+     ]
+    },
+    {
+     "headline": "Cursor publishes a plugin specification and official plugins on GitHub",
+     "summary": "Cursor released a public repo containing its plugin specification and official plugins, which gained about 270 stars today. It is an early, developer-facing release.",
+     "why": "A published plugin spec for an AI code editor could make it easier for third parties to extend developer tooling.",
+     "sources": [
+      {
+       "title": "cursor/plugins: Cursor plugin specification and official plugins",
+       "url": "https://github.com/cursor/plugins",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-06/cursor/plugins"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

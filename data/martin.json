@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-05T15:22:41+01:00",
+ "updated": "2026-12-06T15:25:57+01:00",
  "youtube": {
   "profile": "https://www.youtube.com/@martin.jordanovski",
   "top": [
@@ -18,28 +18,28 @@
    {
     "id": "J7snn5Br4vI",
     "title": "AI Agent Leaked Every Email (via MCP), and How to Fix It.",
-    "views": 818,
+    "views": 819,
     "published": "2026-11-06"
    },
    {
     "id": "z0ID3Ntx1Z0",
     "title": "The $6.3B Binance Hack: Bitcoin Did Exactly What It Was Built to Do.",
-    "views": 639,
+    "views": 640,
     "published": "2026-11-01"
    }
   ],
   "newest": [
    {
+    "id": "fIws0lbpHKI",
+    "title": "The most useful sentence at work right now",
+    "views": 128,
+    "published": "2026-12-06"
+   },
+   {
     "id": "W6mG4cGez1g",
     "title": "Which AI Codebase Map Should You Use? 4 Open-Source Tools",
     "views": 92,
     "published": "2026-11-29"
-   },
-   {
-    "id": "S_Lq3yMaw4Y",
-    "title": "AI Metrics - Are We Optimizing What We Can Count?",
-    "views": 558,
-    "published": "2026-11-15"
    }
   ]
  },
