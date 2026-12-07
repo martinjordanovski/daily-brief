@@ -1,0 +1,544 @@
+{
+ "date": "2026-12-07",
+ "generated": "2026-12-07T18:00:10+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": true,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "NSA considers limits on AI-assisted cryptography research",
+     "summary": "The NSA is reportedly weighing restrictions on AI-assisted cryptography work after Anthropic, OpenAI, and Google reported unexpectedly fast progress on mathematical methods that could weaken encryption. OpenAI and Anthropic said in a joint statement that there is no immediate threat.",
+     "why": "Teams doing security or cryptographic research with AI tools may face new government rules on what they can build or publish.",
+     "sources": [
+      {
+       "title": "NSA weighing restrictions on AI-powered cryptography work",
+       "url": "https://www.reuters.com/world/us-nsa-weighing-restrictions-ai-powered-cryptography-work-2026-12-06/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "US intelligence wants new limits on AI research that could one day help crack the internet's encryption",
+       "url": "https://the-decoder.com/us-intelligence-wants-new-limits-on-ai-research-that-could-one-day-help-crack-the-internets-encryption/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/krypto_synthwave.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI seeks dismissal of Tumbler Ridge school shooting lawsuits",
+     "summary": "OpenAI has asked a court to dismiss lawsuits over the Tumbler Ridge school shooting, denying legal responsibility. The request came days after a federal judge refused to keep excerpts of ChatGPT conversations sealed.",
+     "why": "The case tests whether AI providers can be held liable for harms linked to chatbot conversations, and it may shape how logs are handled in litigation.",
+     "sources": [
+      {
+       "title": "OpenAI moves to dismiss school shooting lawsuits after judge rejects bid to seal ChatGPT conversations",
+       "url": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/11/openai-chatgpt.jpg?resize=1200,800"
+      }
+     ]
+    },
+    {
+     "headline": "Tidal removes AI songs as YouTube demonetizes AI-generated music",
+     "summary": "Tidal is removing about 29 million AI-generated tracks, which it says are rarely played. YouTube is demonetizing AI-generated music and launching a likeness detection tool to flag AI imitations of artists' voices.",
+     "why": "Platforms are tightening rules on generated content, and detection and labeling tools are becoming part of content pipelines.",
+     "sources": [
+      {
+       "title": "Tidal is getting rid of 29 million AI songs nobody asked for",
+       "url": "https://arstechnica.com/gadgets/2026/12/tidal-is-kicking-ai-music-off-its-streaming-service/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/tidal-1152x648.jpg"
+      },
+      {
+       "title": "YouTube is demonetizing AI music",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051064/youtube-demonetizing-ai-music",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/05/STK467_AI_Music.webp?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Vibe-coding startup Anything shuts down its AI app builder",
+     "summary": "Anything, which reached a $100M valuation about a year ago, is shutting down its AI app builder. It is advising customers to migrate their apps to rival Replit.",
+     "why": "Teams that depend on vibe-coding platforms face real vendor risk and need export and exit plans.",
+     "sources": [
+      {
+       "title": "Vibe-coding startup Anything shuts down its AI app builder a year after reaching $100M valuation",
+       "url": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866"
+      }
+     ]
+    },
+    {
+     "headline": "Apple may build an App Store for AI agents",
+     "summary": "Bloomberg's Mark Gurman reports Apple could go beyond a planned section for third-party Siri extensions and create a separate store for AI agents. Apple is reportedly turning Siri into an agentic chatbot that integrates with outside services.",
+     "why": "A dedicated agent marketplace could set distribution and review rules for developers building AI agents for Apple platforms.",
+     "sources": [
+      {
+       "title": "Apple could build an App Store for AI agents",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051081/apple-ai-agent-app-store",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/Siri-AI-Being-invoked-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Maxwell reports faster DeepSeek inference on B200 than GB300",
+     "summary": "Maxwell says it ran DeepSeek-v4.1-Flash on Nvidia B200 GPUs faster than comparable GB300 systems. The result was discussed on Hacker News.",
+     "why": "Inference benchmarks like this affect hardware choices and cost planning for teams serving large models.",
+     "sources": [
+      {
+       "title": "Maxwell made DeepSeek-v4.1-Flash on B200s faster than comparable GB300s",
+       "url": "https://www.doubleai.com/research/gb300-speed-on-b200-hardware",
+       "source": "Hacker News",
+       "image": "https://www.doubleai.com/api/media/file/gb300-on-b200-share.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "AWS relaunches Amplify as a full-stack platform with managed Postgres",
+     "summary": "AWS has relaunched Amplify as a single service that bundles web hosting, managed PostgreSQL, authentication and a PostgREST-compatible data API on flat monthly plans. It targets developers and coding agents, adding per-branch databases, local backends, and rollback to any of the last 50 deployments.",
+     "why": "Consolidating hosting, databases and auth into one platform could simplify full-stack setups, and per-branch databases suit agent-driven workflows.",
+     "sources": [
+      {
+       "title": "AWS Relaunches Amplify as a Full-Stack Platform with Postgres and Agent-Driven Deploys",
+       "url": "https://www.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/aws-amplify-relaunch-postgres/en/headerimage/generatedHeaderImage-1796558753343.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google releases A2UI 1.0 for agent-driven interfaces",
+     "summary": "Google has released version 1.0 of A2UI, an open protocol that lets AI agents return interactive interfaces rather than plain text. It adds bidirectional function calls, mixed component catalogs and built-in accessibility features, with renderers for React, Angular, Lit, Flutter and SwiftUI. Some critics have raised…",
+     "why": "Teams building agent features now have a standard way to deliver interactive UI, but the security questions need review before adoption.",
+     "sources": [
+      {
+       "title": "Google Releases A2UI 1.0 with Bidirectional Function Calls for Agent-Driven Interfaces",
+       "url": "https://www.infoq.com/news/2026/12/google-a2ui-1/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/google-a2ui-1/en/headerimage/generatedHeaderImage-1796402454925.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Chrome 154 adds native responsive iframes via a frame-sizing CSS property",
+     "summary": "Chrome and Edge 154 now support a frame-sizing CSS property and an opt-in meta tag in embedded pages, enabling responsive iframes without postMessage workarounds. Reviewers raised concerns about the unscoped opt-in and XSS risk, and Firefox and Safari have not shipped support.",
+     "why": "Developers can drop some postMessage scripts in Chromium browsers, but cross-browser code will still need fallbacks until Firefox and Safari ship support.",
+     "sources": [
+      {
+       "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+       "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/chrome-154-iframe/en/headerimage/generatedHeaderImage-1796657350516.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "JEP 546 adds adaptive heap sizing to ZGC in JDK 28",
+     "summary": "JEP 546 adds opt-in adaptive heap sizing to the ZGC garbage collector in JDK 28. With the -XX:+ZAdaptiveHeapSizing flag, the collector sizes the heap itself within nearly all physical memory, tunable with -XX:ZGCIntensity. It works alongside JEP 545's smaller 2 MB initial heap to speed up startup.",
+     "why": "Java teams can test automatic heap management to reduce manual tuning, and the smaller initial heap may help startup times for services.",
+     "sources": [
+      {
+       "title": "JEP 546 Lets ZGC Size Its Own Heap in JDK 28, Behind an Opt-In Flag",
+       "url": "https://www.infoq.com/news/2026/12/jep-546-jdk-28/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/jep-546-jdk-28/en/headerimage/generatedHeaderImage-1796589673429.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Datadog open-sources PG Proxy for PostgreSQL pooling and routing",
+     "summary": "Datadog has open-sourced PG Proxy, a Go-based PostgreSQL proxy that also acts as a transaction-level connection pooler. It lets platform teams handle pooling, routing and destinations in one tool instead of several separate ones. Datadog says it runs in front of thousands of PostgreSQL hosts.",
+     "why": "Platform teams running many Postgres instances can consolidate pooling and routing into one open-source component.",
+     "sources": [
+      {
+       "title": "Datadog Open-Sources PG Proxy to Unify PostgreSQL Pooling and Routing",
+       "url": "https://www.infoq.com/news/2026/12/datadog-pg-proxy/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/datadog-pg-proxy/en/headerimage/generatedHeaderImage-1796577278394.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "HashiCorp source code allegedly taken in GitHub intrusion; Terraform and Vault upgrades urged on…",
+     "summary": "Researchers say HashiCorp's signing keys were stolen in a GitHub intrusion. They advise Terraform and Vault users to pause upgrades while supply-chain concerns are assessed.",
+     "why": "If signing keys are compromised, anyone pulling HashiCorp releases could be affected, so teams relying on Terraform or Vault should check their upgrade and verification plans.",
+     "sources": [
+      {
+       "title": "HashiCorp's keys to the kingdom allegedly nicked in GitHub raid",
+       "url": "https://www.theregister.com/security/2026/12/07/hashicorps-keys-to-the-kingdom-allegedly-nicked-in-github-raid/5314969",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=1681829&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "LG Energy Solution restarts part of battery output after cyberattack halts plants worldwide",
+     "summary": "LG Energy Solution has restarted seven of its 15 manufacturing sites after a cyberattack forced a worldwide production shutdown. The wider LG Group is investigating a suspected intrusion.",
+     "why": "It is a concrete example of an attack that stopped production across a global supply chain, which is relevant to teams planning incident response and supplier risk.",
+     "sources": [
+      {
+       "title": "LG’s battery business resumes partial production after cyberattack",
+       "url": "https://techcrunch.com/2026/12/07/lgs-battery-business-resumes-partial-production-after-cyberattack/",
+       "source": "TechCrunch"
+      },
+      {
+       "title": "LG battery biz pulls plug on factories worldwide after cyberattack",
+       "url": "https://www.theregister.com/cyber-crime/2026/12/07/lg-battery-biz-pulls-plug-on-factories-worldwide-after-cyberattack/5314932",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5314935&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "DoorDash breach exposes data of about 273 million users",
+     "summary": "Have I Been Pwned received a copy of stolen DoorDash data that reportedly includes names, home and email addresses, and phone numbers. Users are asking whether they were notified.",
+     "why": "The scale of exposed personal data makes this a reminder for engineering leaders to review customer data storage, access controls, and breach response.",
+     "sources": [
+      {
+       "title": "Ask HN: Were you notified by DoorDash about its 274M-account data breach?",
+       "url": "https://news.ycombinator.com/item?id=50795410",
+       "source": "Hacker News"
+      },
+      {
+       "title": "DoorDash data breach leaks over 273M users’ addresses",
+       "url": "https://techcrunch.com/2026/12/07/doordash-data-breach-leaks-over-273m-users-addresses/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/doordash-2297313981.jpg?resize=1200,912"
+      }
+     ]
+    },
+    {
+     "headline": "Google doubles API prices for Gemini coding models as launch discounts end",
+     "summary": "Launch discounts for Google's Carbon and Argon Gemini coding models are expiring, roughly doubling their API prices. Flash users face the same increase in January.",
+     "why": "Teams building on Gemini coding models will see higher costs soon and should revisit budgets and model choices.",
+     "sources": [
+      {
+       "title": "Google doubles API prices for Gemini coding models",
+       "url": "https://www.theregister.com/ai-and-ml/2026/12/07/google-doubles-api-prices-for-gemini-coding-models/5315004",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=248218&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Ethereum Foundation calls BN254 insecure and urges Tornado Cash withdrawals",
+     "summary": "The Ethereum Foundation warns that the BN254 curve is insecure because forged proofs could unlock fraudulent payments. Ordinary wallets are not affected, but it urges users to withdraw from Tornado Cash.",
+     "why": "Developers who use BN254 in zero-knowledge proof systems may need to assess their cryptographic dependencies and migration options.",
+     "sources": [
+      {
+       "title": "Ethereum Foundation flags BN254 as insecure and urges Tornado Cash withdrawals",
+       "url": "https://www.theregister.com/security/2026/12/07/ethereum-foundation-flags-bn254-as-insecure-and-urges-tornado-cash-withdrawals/5314941",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=239887&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "ICM Architect agent skill gains rapid GitHub attention",
+     "summary": "A Python agent skill called icm-architect turns an idea or process into an ICM workspace, using folder structure as the agent's architecture, or restructures an existing folder into one. It gained about 2,700 stars today, reaching roughly 7,300 in total.",
+     "why": "It shows developers experimenting with folder layout as a way to organise AI agent work, a pattern teams can test without new infrastructure.",
+     "sources": [
+      {
+       "title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+       "url": "https://github.com/RinDig/icm-architect",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-07/RinDig/icm-architect"
+      }
+     ]
+    },
+    {
+     "headline": "Strata promises large AI models on consumer hardware across major chip vendors",
+     "summary": "The Strata C++ inference engine offers one-click installs on Windows, Linux and Mac and claims to support Intel, AMD, Nvidia and Apple hardware. It gained about 1,170 stars today, around 54,000 in total. The performance and compatibility claims are not independently verified.",
+     "why": "If the claims hold, local inference could reach more machines, but teams should treat the hardware-support promises as unproven until benchmarked.",
+     "sources": [
+      {
+       "title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+       "url": "https://github.com/Niko1221/Strata",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-07/Niko1221/Strata"
+      }
+     ]
+    },
+    {
+     "headline": "Open Standard for Generative UI draws strong developer interest",
+     "summary": "The openui project, described as an open standard for generative UI, gained about 1,056 stars today and has roughly 19,300 in total. It is a TypeScript project aimed at letting software generate user interfaces.",
+     "why": "Standards for agent-generated interfaces could affect how frontend teams design and review UI that models produce.",
+     "sources": [
+      {
+       "title": "thesysdev/openui: The Open Standard for Generative UI",
+       "url": "https://github.com/thesysdev/openui",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-07/thesysdev/openui"
+      }
+     ]
+    },
+    {
+     "headline": "Infisical trends as an open-source secrets platform extended to AI agents",
+     "summary": "Infisical, an open-source platform for managing secrets, certificates and access, now also covers AI agents. It gained about 700 stars today, bringing its total to roughly 32,600.",
+     "why": "Credentials used by autonomous agents are a growing security concern, so teams may look at tools that manage agent access alongside secrets.",
+     "sources": [
+      {
+       "title": "Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+       "url": "https://github.com/Infisical/infisical",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-07/Infisical/infisical"
+      }
+     ]
+    },
+    {
+     "headline": "Chrome DevTools MCP trends as a debugging bridge for coding agents",
+     "summary": "The chrome-devtools-mcp project brings Chrome DevTools to coding agents. It gained about 400 stars today and has roughly 61,400 in total.",
+     "why": "Giving coding agents browser inspection tools could change how teams debug front-end issues, though its real-world reliability is still hard to judge.",
+     "sources": [
+      {
+       "title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents",
+       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-07/ChromeDevTools/chrome-devtools-mcp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "label": "Leadership & Management",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Forward deployed engineering is named tech's fastest-growing role",
+     "summary": "A Lenny's Newsletter podcast episode features a founding forward deployed engineer discussing why companies are hiring for this role and why it is growing quickly.",
+     "why": "Teams are reshaping hiring and customer-facing engineering roles around embedded, on-site engineers, which affects how leaders plan staffing.",
+     "sources": [
+      {
+       "title": "Inside tech’s fastest-growing role: Why everyone is hiring forward deployed engineers | Jack Gaul (Founding Deployed SWE @ Serval)",
+       "url": "https://www.lennysnewsletter.com/p/inside-techs-fastest-growing-role",
+       "source": "Lenny's Newsletter",
+       "image": "https://substackcdn.com/image/fetch/$s_!rsRR!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Fb8be0dc5-8675-4225-b4bf-da5626ce70ee_1920x1080.png"
+      }
+     ]
+    },
+    {
+     "headline": "Only 6% of organisations can prove a return on AI investment",
+     "summary": "A LeadDev article reports that just 6% of companies can demonstrate the return on their AI spending, and argues that faster AI output does not guarantee useful direction.",
+     "why": "Leaders face pressure to justify AI spending, so measuring real outcomes matters more than adoption speed.",
+     "sources": [
+      {
+       "title": "Your AI speed has no direction",
+       "url": "https://leaddev.com/technical-direction/your-ai-speed-has-no-direction?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/08/clock-wheel-fin.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AWS Kiro team shows one engineer coordinating dozens of AI agents",
+     "summary": "LeadDev profiles the AWS Kiro team and how engineering work is changing as a single engineer oversees around 50 agents.",
+     "why": "If one engineer can supervise many agents, roles, review processes, and team sizes may need to change.",
+     "sources": [
+      {
+       "title": "One engineer, 50 agents: Inside AWS’s Kiro team",
+       "url": "https://leaddev.com/ai/one-engineer-50-agents-inside-awss-kiro-team?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/09/hiring-ai-04.png"
+      }
+     ]
+    },
+    {
+     "headline": "New DX research says agents still lack good context and clear definitions of done",
+     "summary": "A Refactoring newsletter piece summarises new DX research on how coding agents are supplied with context, how tokens are used, and how completion is defined.",
+     "why": "Weak context and vague completion criteria lead to poor agent output, so leaders need clear standards for agent-assisted work.",
+     "sources": [
+      {
+       "title": "We are (still) not giving agents good context",
+       "url": "https://refactoring.fm/p/we-are-still-not-giving-agents-good",
+       "source": "Refactoring (Luca Rossi)",
+       "image": "https://substackcdn.com/image/fetch/$s_!FeLx!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F8b7b7bc2-578c-4642-abb5-f74e0cd3a2c5_1524x1070.png"
+      }
+     ]
+    },
+    {
+     "headline": "Faster shipping is not the same as business value, LeadDev argues",
+     "summary": "A LeadDev article argues that delivery speed is the wrong measure of engineering performance and that teams should track business value instead.",
+     "why": "Leaders who reward raw shipping speed risk optimising for output rather than outcomes, especially as AI tools speed up coding.",
+     "sources": [
+      {
+       "title": "You’re measuring the wrong velocity",
+       "url": "https://leaddev.com/velocity/youre-measuring-the-wrong-velocity?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2026/10/Metrics_still_dont_earn_trust_shifted_v2.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psychology",
+   "label": "Psychology",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Compulsive social media use and teen depression feed each other, study finds",
+     "summary": "A five-year study of over 11,000 U.S. adolescents in Pediatrics found that compulsive social media habits and depressive symptoms reinforced each other in mid-adolescence, especially among girls. Anxiety showed no similar reinforcing cycle.",
+     "why": "Gives product and platform teams evidence that compulsive use patterns, not just time spent, may drive mental health harms in young users.",
+     "sources": [
+      {
+       "title": "Scientists expected social media to link to teen depression and anxiety alike. It didn’t.",
+       "url": "https://www.psypost.org/scientists-expected-social-media-to-link-to-teen-depression-and-anxiety-alike-it-didnt/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2026/12/teen-phone-social-media.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic study links deliberate AI use to better well-being",
+     "summary": "A new Anthropic study, as described in a Psychology Today piece, found that people who chose deliberately when and why to use AI reported better well-being. The finding centres on intentionality rather than amount of use.",
+     "why": "Suggests that how teams frame and roll out AI tools, with deliberate rather than habitual use, may shape how people feel about their work.",
+     "sources": [
+      {
+       "title": "Growing Up Intelligent, Feeling Less Capable",
+       "url": "https://www.psychologytoday.com/us/blog/harnessing-hybrid-intelligence/202612/growing-up-intelligent-feeling-less-capable",
+       "source": "Psychology Today",
+       "image": "https://cdn2.psychologytoday.com/assets/styles/manual_crop_1_91_1_1528x800/public/teaser_image/blog_entry/2026-12/bordedom_buddies.png.jpg?itok=8pgSfgim"
+      }
+     ]
+    },
+    {
+     "headline": "Large arm movements speed visual learning in VR, study finds",
+     "summary": "Research in Science Advances found that big arm movements, such as swinging a virtual lightsaber or punching, sped up visual learning. The gains appeared only when people had to combine several subtle visual cues.",
+     "why": "Offers VR and interaction designers a concrete finding that physical motion can improve learning, which matters for training and simulation products.",
+     "sources": [
+      {
+       "title": "New VR research finds a surprising link between arm movement and visual learning",
+       "url": "https://www.psypost.org/new-vr-research-finds-a-surprising-link-between-arm-movement-and-visual-learning/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2024/07/man-virtual-reality-vr-headset.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Two weeks of ultra-processed food changes young adults' brain reward response",
+     "summary": "Researchers reported that two weeks of eating ultra-processed foods altered how 18- to 21-year-olds' brains responded in a region tied to reward and self-control. Those participants also ate more when not hungry, and the effect was not seen in slightly older adults.",
+     "why": "Adds to evidence that food environments shape behaviour in young people, relevant to teams building health, food, or habit-forming consumer apps.",
+     "sources": [
+      {
+       "title": "Ultra-processed foods may change your brain in just two weeks",
+       "url": "https://www.sciencedaily.com/releases/2026/11/261128193123.htm",
+       "source": "ScienceDaily: Mind & Brain",
+       "image": "https://www.sciencedaily.com/images/1920/junk-food-table.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investing",
+   "label": "Investment",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Nvidia shares fall as its 10-Q filing is delayed; DOJ probe continues",
+     "summary": "Nvidia's stock dropped after its quarterly filing was pushed to an extended deadline, which raised new questions for investors. Attorney General Todd Blanche said there is no evidence that Jensen Huang or Nvidia committed a crime, but prosecutors are still investigating.",
+     "why": "Disclosure delays and legal scrutiny at the largest AI chip supplier add uncertainty to the hardware that many engineering teams depend on.",
+     "sources": [
+      {
+       "title": "Nvidia’s stock drops as 10-Q delay raises fresh questions for investors",
+       "url": "https://www.marketwatch.com/story/nvidias-stock-drops-as-10-q-delay-raises-fresh-questions-for-investors-8c674d36?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-31454712"
+      },
+      {
+       "title": "No evidence Huang, Nvidia committed a crime but investigation continues, Attorney General Todd Blanche says",
+       "url": "https://www.cnbc.com/2026/12/06/no-evidence-huang-nvidia-committed-crime-but-probe-continues-blanche.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "headline": "Micron stock falls as AI trade faces pressure before earnings",
+     "summary": "Micron shares fell on Monday as the AI trade came under pressure and analysts issued cautious commentary ahead of the company's earnings next week. Some commentators describe Micron as an early indicator for the AI sector.",
+     "why": "Memory chip demand is a key input for AI infrastructure costs and capacity planning, so swings in its outlook affect teams that run large compute workloads.",
+     "sources": [
+      {
+       "title": "Micron is ‘the canary in the AI coal mine,’ raising the stakes for next week’s earnings",
+       "url": "https://www.marketwatch.com/story/micron-is-the-canary-in-the-ai-coal-mine-raising-the-stakes-for-next-weeks-earnings-3c619dd3?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-35358971"
+      }
+     ]
+    },
+    {
+     "headline": "SpaceX and Tesla end merger talks over valuation",
+     "summary": "SpaceX and Tesla called off potential merger talks after their special committees could not agree on terms, including valuation. Tesla's stock slid on the news.",
+     "why": "The collapse of a deal between two major tech-driven companies shows how valuation disputes can stop large strategic combinations.",
+     "sources": [
+      {
+       "title": "SpaceX and Tesla terminate merger talks after valuation clash",
+       "url": "https://www.cnbc.com/2026/12/07/spacex-and-tesla-terminate-merger-talks.html",
+       "source": "CNBC"
+      },
+      {
+       "title": "Tesla’s stock slides as SpaceX merger talks are called off, but one analyst sees a ‘silver lining’",
+       "url": "https://www.marketwatch.com/story/teslas-stock-slides-as-spacex-merger-talks-are-called-off-f67d7d6a?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-99203827"
+      }
+     ]
+    },
+    {
+     "headline": "Retail stock trading moves closer to 24/7 availability",
+     "summary": "Retail traders who want to trade around the clock are a step closer to that becoming possible, according to CNBC. The report also outlines the risks for individual investors.",
+     "why": "Round-the-clock trading would require trading platforms to keep reliable service, settlement and risk controls running outside traditional market hours.",
+     "sources": [
+      {
+       "title": "Stock trading is moving toward 24/7. Here are the risks for retail investors",
+       "url": "https://www.cnbc.com/2026/12/07/23-5-stock-trading-risks-retail-investors.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108558840-1795556250856-gettyimages-2306211633-US_STOCKS.jpeg?v=1795556330&w=1920&h=1080"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
