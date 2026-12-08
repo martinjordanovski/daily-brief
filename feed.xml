@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 8 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-08</link>
+    <guid isPermaLink="false">daily-brief-2026-12-08</guid>
+    <pubDate>Tue, 08 Dec 2026 17:43:25 +0100</pubDate>
+    <description>Anthropic advises checking whether simple code suffices before building AI agents: Anthropic published a practical guide to running AI agents in production, based on its customer work. It says prototypes take days, while most effort goes to system access, security reviews, and approvals, and it recommends a five-phase process that starts by asking whether simpler code would do.
+
+Amazon releases Ergo, a 1.1T-parameter open-weight agentic model: Amazon has unveiled Ergo, an open-weight agentic reasoning model using a 1.1 trillion parameter mixture-of-experts design. It reportedly beats other U.S. open-weight models on seven coding benchmarks and all open-weight models on four.
+
+TeamViewer urges immediate update after bug allows device takeover: TeamViewer says a newly found bug could let hackers take control of users' devices. It has applied server-side fixes but is asking all users to update their software now.</description>
+  </item>
+  <item>
     <title>Daily brief, 7 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-07</link>
     <guid isPermaLink="false">daily-brief-2026-12-07</guid>

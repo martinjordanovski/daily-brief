@@ -1,0 +1,345 @@
+{
+ "date": "2026-12-08",
+ "generated": "2026-12-08T17:43:25+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic advises checking whether simple code suffices before building AI agents",
+     "summary": "Anthropic published a practical guide to running AI agents in production, based on its customer work. It says prototypes take days, while most effort goes to system access, security reviews, and approvals, and it recommends a five-phase process that starts by asking whether simpler code would do.",
+     "why": "It gives engineering leaders a concrete checklist for scoping agent projects and budgeting for the non-model work that usually dominates.",
+     "sources": [
+      {
+       "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+       "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI, Nvidia, Microsoft and Notion back shared standards for connecting agents",
+     "summary": "The four companies are backing an initiative to link AI agents across platforms. They committed to adopting \"Interoperable Context\" standards for sharing skills, plugins, and instructions, according to an announcement on Monday.",
+     "why": "Shared standards for agent interoperability could reduce vendor lock-in and affect how teams design tool integrations.",
+     "sources": [
+      {
+       "title": "Nvidia, Microsoft, and OpenAI team up to connect AI agents",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051371/nvidia-microsoft-openai-ai-agents-connect",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/11/STK414_AI_CVIRGINIA_2_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "New York Times sues SpaceX, alleging Grok was trained on its copyrighted articles",
+     "summary": "The New York Times filed suit in a San Francisco federal court, claiming SpaceX used its articles to train and run the Grok chatbot and that Grok reproduces them. It is the paper's latest suit over AI training, following similar actions against OpenAI, Microsoft, and Perplexity.",
+     "why": "The case adds to litigation over training data and output reproduction that could shape compliance obligations for teams shipping AI products.",
+     "sources": [
+      {
+       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+       "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "New York Times sues SpaceX over Grok copyright infringement",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "DeepSeek says it used tech covered by a secret Nvidia–Beijing arrangement",
+     "summary": "DeepSeek said it used technology subject to a secret deal between Nvidia and the Chinese government while training a frontier LLM in 2024. TechCrunch reports the arrangement helped Chinese AI labs catch up.",
+     "why": "It highlights the difficulty of enforcing chip export controls and the compliance risk for companies relying on restricted hardware.",
+     "sources": [
+      {
+       "title": "Nvidia’s secret deal with Beijing regulators helped Chinese AI labs catch up",
+       "url": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2025/01/GettyImages-2192215566.jpg?resize=1200,800"
+      }
+     ]
+    },
+    {
+     "headline": "US employers attribute more planned job cuts to AI, though economics still lead",
+     "summary": "Challenger, Gray & Christmas counted nearly 21,000 planned US job cuts attributed to AI in November, up from 1,265 in October. A late 2025 survey found 59 percent of HR leaders had deliberately overstated AI's role in layoffs.",
+     "why": "Engineering leaders should treat AI-attributed layoff figures with caution, since they may reflect messaging choices rather than actual automation.",
+     "sources": [
+      {
+       "title": "More US companies are blaming AI for layoffs, though economic conditions remain the top driver",
+       "url": "https://the-decoder.com/more-us-companies-are-blaming-ai-for-layoffs-though-economic-conditions-remain-the-top-driver/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_workers-1-scaled.png"
+      }
+     ]
+    },
+    {
+     "headline": "Cohere releases open-weight Transcribe 2 speech models under Apache 2.0",
+     "summary": "Cohere released Transcribe 2 and a smaller Nano variant as open-weight speech-to-text models under the Apache 2.0 license. The Decoder reports they top open-weight speech recognition benchmarks, and a developer built a live transcription demo using them.",
+     "why": "Permissively licensed, strong open speech models give developers a self-hostable option for transcription features.",
+     "sources": [
+      {
+       "title": "Cohere's Transcribe 2 tops open-weight speech recognition benchmarks",
+       "url": "https://the-decoder.com/coheres-transcribe-2-tops-open-weight-speech-recognition-benchmarks/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2024/06/cohere_logo.png"
+      },
+      {
+       "title": "A web app for running live transcription through Cohere Transcribe 2",
+       "url": "https://simonwillison.net/2026/Dec/7/transcribe-2/",
+       "source": "Simon Willison",
+       "image": "https://static.simonwillison.net/static/2026/cohere-transcribe-basic.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Amazon releases Ergo, a 1.1T-parameter open-weight agentic model",
+     "summary": "Amazon has unveiled Ergo, an open-weight agentic reasoning model using a 1.1 trillion parameter mixture-of-experts design. It reportedly beats other U.S. open-weight models on seven coding benchmarks and all open-weight models on four.",
+     "why": "A large open-weight model tuned for agentic coding gives teams another self-hostable option to benchmark against proprietary coding agents.",
+     "sources": [
+      {
+       "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+       "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/amazon-ergo/en/headerimage/generatedHeaderImage-1796485003466.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "GitHub's Copilot Fusion ranks first among coding agents at one-third the cost",
+     "summary": "GitHub's Copilot Fusion picks the model, workflow, and reasoning effort for each turn of an agentic coding task. It ranked first on the Artificial Analysis Coding Agent Index, and GitHub says it costs about a third as much.",
+     "why": "Per-turn model routing could shift the cost and quality trade-offs for teams choosing or budgeting AI coding tools.",
+     "sources": [
+      {
+       "title": "Copilot Fusion: #1 among coding agents, at one-third the cost",
+       "url": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/",
+       "source": "GitHub Blog",
+       "image": "https://blog.github.com/media/blog/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/diagram.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic removes over 80% of Claude Code's system prompt with no measured drop",
+     "summary": "Anthropic cut more than 80% of the system prompt for Claude Code and reported no measurable loss on coding tests. The company is encouraging developers to re-test the workarounds they have built around Claude.",
+     "why": "Wrappers and prompt scaffolding around models can become obsolete as models improve, so teams should re-check them regularly.",
+     "sources": [
+      {
+       "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+       "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Chrome 154 adds native responsive iframes via a frame-sizing CSS property",
+     "summary": "Chrome 154 and Edge 154 add a frame-sizing CSS property and an opt-in meta tag that let embedded pages size responsive iframes natively. Firefox and Safari have not shipped support, so postMessage-based scripts are still needed.",
+     "why": "Native iframe sizing could replace fragile postMessage code, but cross-browser gaps mean front-end teams must keep the workaround for now.",
+     "sources": [
+      {
+       "title": "Chrome 154 Introduces frame-sizing CSS Property, Replacing postMessage Hacks for Responsive Iframes",
+       "url": "https://www.infoq.com/news/2026/12/chrome-154-iframe/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/chrome-154-iframe/en/headerimage/generatedHeaderImage-1796657350516.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Velox moves to the Linux Foundation as a vendor-neutral project",
+     "summary": "Meta is handing Velox, its data processing acceleration library, to the Linux Foundation. Google, Microsoft, and Nvidia already use Velox, and the move aims to create a vendor-neutral home for it.",
+     "why": "Neutral governance of a shared query engine library lowers the risk of relying on one company's roadmap for data platform work.",
+     "sources": [
+      {
+       "title": "Google, Microsoft, and Nvidia already use Velox to speed up data processing. Now, Meta’s handing it to the Linux Foundation.",
+       "url": "https://thenewstack.io/meta-velox-linux-foundation/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/b822f422-tri-wiranto-dlfzo0l9r74-unsplash-1024x731.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "TeamViewer urges immediate update after bug allows device takeover",
+     "summary": "TeamViewer says a newly found bug could let hackers take control of users' devices. It has applied server-side fixes but is asking all users to update their software now.",
+     "why": "Remote access tools are high-value targets, so teams using TeamViewer should patch quickly and review exposure.",
+     "sources": [
+      {
+       "title": "TeamViewer urges immediate software update after new bug allows hackers to take control of users’ devices",
+       "url": "https://techcrunch.com/2026/12/08/teamviewer-urges-immediate-software-update-after-new-bug-allows-hackers-to-take-control-of-users-devices/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2024/06/teamviewer-cyberattack-breach-remote.jpg?resize=1200,802"
+      }
+     ]
+    },
+    {
+     "headline": "Woolworths and Australia Post hit by suspected cyber-attacks",
+     "summary": "Woolworths took its Australian e-commerce offline after finding criminal activity across more systems, following a loyalty scheme data breach. Australia Post separately reported a cyber-attack that compromised data of over five million people.",
+     "why": "Two major breaches in one period show how quickly attacks can spread across connected retail and logistics systems.",
+     "sources": [
+      {
+       "title": "Retail giant Woolworths and Australia Post hit by suspected cyber-attacks",
+       "url": "https://www.bbc.co.uk/news/articles/ckn90q9y3geyo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7679/live/184bad30-f2d3-11f1-ab99-9f04c3706548.jpg"
+      },
+      {
+       "title": "Supermarket chain takes itself offline after seeing criminal activity ‘across additional systems’",
+       "url": "https://www.theregister.com/security/2026/12/08/supermarket-chain-takes-itself-offline-after-seeing-criminal-activity-across-additional-systems/5315202",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=250177&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "EU designates AWS and Azure as cloud gatekeepers under the DMA",
+     "summary": "Brussels has given Amazon Web Services and Microsoft Azure gatekeeper status under the Digital Markets Act. The two hyperscalers have six months to comply, as the EU targets vendor lock-in.",
+     "why": "Cloud providers will face new obligations that could change how teams architect for portability and switching.",
+     "sources": [
+      {
+       "title": "Brussels slaps AWS and Azure with cloud gatekeeper status",
+       "url": "https://www.theregister.com/paas-and-iaas/2026/12/08/brussels-slaps-aws-and-azure-with-cloud-gatekeeper-status/5315268",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5315283&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Two Linux kernel flaws allow firewall bypass and unprivileged port hijacking",
+     "summary": "A 21-year-old Linux kernel flaw can be exploited with crafted IPv6 packets to bypass a firewall. A separate report says unprivileged users can hijack TCP ports on kernels dating back to 4.11.",
+     "why": "Both flaws affect core networking and security boundaries, so server and container operators should check kernel versions and patches.",
+     "sources": [
+      {
+       "title": "21-year-old Linux kernel flaw enables firewall bypass via crafted IPv6 packets",
+       "url": "https://orca.security/resources/blog/21-year-old-linux-kernel-flaw-enables-firewall-bypass-via-crafted-ipv6-packets/",
+       "source": "Hacker News",
+       "image": "https://orca.security/wp-content/uploads/2026/05/orca-blog-rapid-response-linux-kernel-etc-shadow.jpg?resize=808,480"
+      },
+      {
+       "title": "Unprivileged users can hijack TCP ports on Linux kernels since 4.11",
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/07/3",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Alpine Linux opens contributions to AI-assisted code with conditions",
+     "summary": "Alpine Linux's new contribution policy allows AI-assisted code but bars chatbot credits in commit messages. Downstream distribution Nura is keeping its own ban on such code.",
+     "why": "Open-source projects are setting divergent AI contribution rules, which matters for teams that depend on or upstream to them.",
+     "sources": [
+      {
+       "title": "Alpine Linux lets AI-assisted code climb aboard",
+       "url": "https://www.theregister.com/os-platforms/2026/12/08/alpine-linux-lets-ai-assisted-code-climb-aboard/5315100",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5306598&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Strata claims one-click local inference for large models on consumer hardware",
+     "summary": "Strata, a C++ inference project, says it can run big AI models on ordinary Windows, Linux and Mac machines across Intel, AMD, Nvidia and Apple hardware. It gained about 2,850 GitHub stars today, with roughly 56,700 in total. The performance claims come from the project itself and are not independently verified.",
+     "why": "Interest in running large models locally is rising, which could change hardware and deployment choices for teams, but the claims are still unproven.",
+     "sources": [
+      {
+       "title": "Niko1221/Strata: Big AI models on any consumer hardware: one-click install for Windows / Linux / Mac. Strata inference engine supports all Intel, AMD, Nvidia and Apple hardware.",
+       "url": "https://github.com/Niko1221/Strata",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-08/Niko1221/Strata"
+      }
+     ]
+    },
+    {
+     "headline": "Magnitude spreads model weights across GPU, RAM and SSD for everyday PCs",
+     "summary": "The open-source Rust engine magnitude splits models across GPU, RAM and SSD so they can run on Macs and PCs, including CPU-only machines. It added about 1,000 GitHub stars today. Real-world speed with this kind of offloading is not established.",
+     "why": "Offloading to disk could let developers test larger models on existing machines, though slower performance would limit production use.",
+     "sources": [
+      {
+       "title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+       "url": "https://github.com/magnitudedev/magnitude",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-08/magnitudedev/magnitude"
+      }
+     ]
+    },
+    {
+     "headline": "Unsloth's local UI covers running and training LLMs and diffusion models",
+     "summary": "Unsloth's local UI can run and train LLMs and diffusion models, with support for GGUF and MLX formats and a list of recent model families. The project gained about 480 GitHub stars today.",
+     "why": "A single local tool for both inference and training lowers the setup effort for teams experimenting with open models.",
+     "sources": [
+      {
+       "title": "unslothai/unsloth: Local UI to run and train LLMs and diffusion models. Supports GGUF, MLX, Qwen4, DeepSeek-V4.1, MiniMax-H3, Gemma 4, FLUX and more.",
+       "url": "https://github.com/unslothai/unsloth",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-08/unslothai/unsloth"
+      }
+     ]
+    },
+    {
+     "headline": "OpenUI pitches an open standard for generative UI",
+     "summary": "The openui project presents itself as an open standard for generative UI, the approach where AI produces interface components. It gained about 1,300 GitHub stars today, with around 20,900 in total. Adoption is still early.",
+     "why": "A shared format for AI-generated interfaces could reduce bespoke integration work, if other tools adopt it.",
+     "sources": [
+      {
+       "title": "thesysdev/openui: The Open Standard for Generative UI",
+       "url": "https://github.com/thesysdev/openui",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-08/thesysdev/openui"
+      }
+     ]
+    },
+    {
+     "headline": "Infisical positions its secrets platform as a way to secure AI agents",
+     "summary": "The open-source Infisical project describes itself as a platform for managing secrets, certificates and access, and now also for AI agents. It gained about 580 GitHub stars today.",
+     "why": "Agents need credentials and permissions, so tools that govern agent access are drawing attention from teams shipping them.",
+     "sources": [
+      {
+       "title": "Infisical/infisical: Infisical is the open-source platform for securing secrets, certificates, access, and AI Agents.",
+       "url": "https://github.com/Infisical/infisical",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-08/Infisical/infisical"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

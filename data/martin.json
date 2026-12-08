@@ -1,12 +1,12 @@
 {
- "updated": "2026-12-07T18:00:12+01:00",
+ "updated": "2026-12-08T17:43:27+01:00",
  "youtube": {
   "profile": "https://www.youtube.com/@martin.jordanovski",
   "top": [
    {
     "id": "eivWsr4TEP0",
     "title": "Building with AI got cheaper. Outcomes didn't. Maintaining didn't.",
-    "views": 1009,
+    "views": 1010,
     "published": "2026-11-21"
    },
    {
@@ -18,7 +18,7 @@
    {
     "id": "J7snn5Br4vI",
     "title": "AI Agent Leaked Every Email (via MCP), and How to Fix It.",
-    "views": 820,
+    "views": 821,
     "published": "2026-11-06"
    },
    {
@@ -30,16 +30,16 @@
   ],
   "newest": [
    {
-    "id": "fIws0lbpHKI",
-    "title": "The most useful sentence at work right now",
-    "views": 154,
-    "published": "2026-12-06"
+    "id": "hO8WE8zghU0",
+    "title": "\"Significant Threat\" or \"Not Yet\"? The NSA Said Both. | Hype Hope Nope",
+    "views": 17,
+    "published": "2026-12-07"
    },
    {
-    "id": "W6mG4cGez1g",
-    "title": "Which AI Codebase Map Should You Use? 4 Open-Source Tools",
-    "views": 94,
-    "published": "2026-11-29"
+    "id": "fIws0lbpHKI",
+    "title": "The most useful sentence at work right now",
+    "views": 144,
+    "published": "2026-12-06"
    }
   ]
  },
