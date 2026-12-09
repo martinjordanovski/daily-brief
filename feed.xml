@@ -9,12 +9,12 @@
     <title>Daily brief, 9 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-09</link>
     <guid isPermaLink="false">daily-brief-2026-12-09</guid>
-    <pubDate>Wed, 09 Dec 2026 08:00:06 +0100</pubDate>
-    <description>Anthropic bars Claude from developing new ways to break cryptography: Anthropic's usage policy now prohibits using Claude to create novel or improved methods for breaking widely used cryptography or solving the math problems its security relies on. The change follows reports that AI models found weaknesses in internet encryption. Anthropic has also warned that its filters could block…
+    <pubDate>Wed, 09 Dec 2026 19:58:04 +0100</pubDate>
+    <description>Anthropic bars Claude from developing new ways to break widely used cryptography: Anthropic has updated its usage policy to prohibit using Claude to develop novel or improved methods for breaking widely used cryptography or solving the math problems its security relies on. The change follows reports that AI models had found weaknesses in common internet encryption, and Anthropic warns its filters…
 
-Anthropic proposes giving AI agents their own identities instead of shared API keys: Anthropic argues that shared API keys are risky for AI agents, since revoking one compromised key can take a whole fleet offline. It is pushing for each agent to have its own identity.
+Anthropic proposes giving AI agents their own identities instead of shared API keys: Anthropic is pushing to replace shared API keys with individual identities for AI agents. Shared keys mean that revoking one compromised credential can take a whole fleet of agents offline.
 
-Microsoft's final Patch Tuesday of 2026 lists 1,329 CVEs and two zero-days: Microsoft's last Patch Tuesday of 2026 fixed 1,329 CVEs, including two zero-day flaws, making it a record year for the company's disclosed security vulnerabilities.</description>
+Microsoft issues hotpatch for a hotpatch after a Windows Server 2025 update gap: The UK NCSC told businesses to patch a Microsoft flaw that could let attackers run code remotely. Separately, an October certificate update left some Windows Server 2025 systems without December's remote code execution fix, so Microsoft released a hotpatch the same day.</description>
   </item>
   <item>
     <title>Daily brief, 8 Dec 2026</title>
