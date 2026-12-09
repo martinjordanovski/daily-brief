@@ -45,6 +45,20 @@ def good_url(u):
     return urllib.parse.urlunparse(p._replace(fragment=""))
 
 
+def site(host):
+    """Registrable part of a host name, roughly: news.bbc.co.uk -> bbc.co.uk, blog.google -> blog.google."""
+    parts = (host or "").lower().rstrip(".").split(".")
+    n = 3 if len(parts) > 2 and parts[-2] in ("co", "com", "org", "net", "ac", "gov") and len(parts[-1]) == 2 else 2
+    return ".".join(parts[-n:])
+
+
+def on_site(url, src):
+    """A feed's article links must stay on the feed's own site, or on hosts listed in its "link_hosts".
+    A hijacked or spoofed feed then can't point readers at an unrelated domain."""
+    allowed = {site(urllib.parse.urlparse(src["url"]).hostname)} | {site(h) for h in src.get("link_hosts", [])}
+    return site(urllib.parse.urlparse(url).hostname) in allowed
+
+
 def parse_date(s):
     if not s:
         return None
@@ -103,9 +117,13 @@ def find_image(el):
     return None
 
 
+OFF_SITE = {}   # feed url -> number of items dropped because their link left the feed's site
+
+
 def rss(src):
     root = ET.fromstring(get(src["url"]))   # expat in current Python refuses external entities and entity bombs
     out = []
+    OFF_SITE[src["url"]] = 0
     for el in root.iter():
         kind = local(el.tag)
         if kind not in ("item", "entry"):
@@ -117,7 +135,11 @@ def rss(src):
                     link = c.get("href"); break
         else:
             link = text_of(el, "link") or (child(el, "guid").text if child(el, "guid") is not None else "")
-        out.append(dict(title=clean(text_of(el, "title"), 200), url=good_url(link),
+        url = good_url(link)
+        if url and not on_site(url, src):
+            OFF_SITE[src["url"]] += 1
+            continue
+        out.append(dict(title=clean(text_of(el, "title"), 200), url=url,
                         published=parse_date(text_of(el, "pubdate", "published", "updated", "date")),
                         snippet=clean(text_of(el, "description", "summary", "content", "encoded"), 320),
                         image=find_image(el)))
@@ -188,7 +210,8 @@ def main():
                     cache[key] = FETCHERS[src["type"]](src)
                 got = cache[key]
                 fresh = [i for i in got if i["url"] and i["title"] and (i["published"] is None or NOW - i["published"] <= window)]
-                health.append(dict(category=cat["id"], source=src["name"], ok=True, items=len(got), fresh=len(fresh)))
+                health.append(dict(category=cat["id"], source=src["name"], ok=True, items=len(got), fresh=len(fresh),
+                                   **({"off_site": OFF_SITE[src["url"]]} if OFF_SITE.get(src.get("url")) else {})))
                 for i in fresh:
                     items.append(dict(i, source=src["name"]))
             except Exception as e:  # noqa: BLE001 - any failure just skips the source
@@ -218,7 +241,8 @@ def main():
     print(f"{ok}/{len(health)} sources OK; weekly={weekly_today}")
     for h in health:
         print(("  ok   " if h["ok"] else "  FAIL ") + f"{h['category']:<11} {h['source']:<28} " +
-              (f"{h['fresh']} fresh of {h['items']}" if h["ok"] else h["error"]))
+              (f"{h['fresh']} fresh of {h['items']}" + (f", {h['off_site']} off-site links dropped" if h.get("off_site") else "")
+               if h["ok"] else h["error"]))
     for c in cats:
         print(f"{c['id']}: {len(c['items'])} items")
     if ok == 0:

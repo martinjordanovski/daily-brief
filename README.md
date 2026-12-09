@@ -19,9 +19,16 @@ Shown at **https://martinjordanovski.com/daily-brief/**. The page reads `data/in
 
 - No third-party GitHub Actions: the job clones the repo with plain `git` and runs Python standard library only.
 - No API key is stored. The Claude Console federation rule only accepts identity tokens from this repo's `main` branch, and maps them to a dedicated workspace with a $10 monthly limit. The rule, organization and workspace IDs are repository variables (not secrets).
-- News text is untrusted. The model has no tools, must answer in a fixed JSON format, and returns item ids instead of links; links come only from the fetched feeds. All text is cut to fixed lengths and stripped of markup and URLs, and the page shows it as plain text under a strict Content Security Policy.
+- News text is untrusted, and prompt injection is handled in layers:
+  - The model has no tools and must answer in a fixed JSON format. Anything that doesn't validate is dropped, story by story.
+  - News text reaches the model as JSON with `<` and `>` encoded, so it can't break out of its block. Items that address an AI ("ignore previous instructions", "system prompt:") are sent with their title only.
+  - The model returns item ids instead of links. Ids must exist in today's items and can back one story only. Links come only from the fetched feeds, and a feed's links must stay on its own site (or the hosts in its `link_hosts`).
+  - A story must share words with the items it cites. Stories with meta-talk, promotion or "visit this site" are dropped and logged.
+  - All text is cut to fixed lengths and stripped of markup, angle brackets and URLs. The page shows it as plain text under a strict Content Security Policy, and `feed.xml` escapes it so feed readers show it as text too.
+  - Preview images are fetched over https only, redirects included, and never from IP addresses or local hosts.
+  - What's left: injected text can still slant the wording of a summary. The rules above keep that rare, logged and link-free.
 - Force-pushes to `main` are blocked by a ruleset, so a malicious commit can't be erased from history.
 
 ## Editing sources
 
-Add or remove entries in `sources.json`. Types: `rss` (any RSS/Atom feed, `https` only), `hn` (Hacker News front page, optional `min_points` and `keywords`), `github_radar`. Each section has a `stories` limit and a `cadence` of `daily` or `weekly`.
+Add or remove entries in `sources.json`. Types: `rss` (any RSS/Atom feed, `https` only; article links must be on the feed's own site, so list other hosts in `link_hosts`, e.g. `["bbc.co.uk", "bbc.com"]`), `hn` (Hacker News front page, optional `min_points` and `keywords`), `github_radar`. Each section has a `stories` limit and a `cadence` of `daily` or `weekly`.

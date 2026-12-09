@@ -1,15 +1,22 @@
 #!/usr/bin/env python3
 """Turn work/items.json into today's brief with Claude. Python standard library only.
 
-Defences against prompt injection from news text:
-- the model gets no tools and must answer with JSON only; anything that doesn't validate is dropped
-- the model never writes links: it returns item ids, and links come only from the fetched items
-- every text field is cut to a fixed length, stripped of markup and URLs; the web page shows it as plain text
+Defences against prompt injection from news text (layered: no single one is relied on):
+- the model gets no tools and must answer with JSON only; anything that doesn't validate is dropped, story by story
+- news text is sent as JSON with < and > encoded, so it can't close the <items> block and pose as instructions
+- items that address an AI ("ignore previous instructions", "system prompt", ...) are sent with their title only
+- the model never writes links: it returns item ids, which must exist in today's items and are used by one story only
+- a story must share words with the items it cites; stories that don't, or that contain meta-talk, promotion
+  or calls to visit a site, are dropped and logged
+- every text field is cut to a fixed length, stripped of markup, angle brackets and URLs; the web page shows it as
+  plain text and feed.xml escapes it twice (HTML inside XML), so feed readers show it as text too
+- preview images are fetched over https only (redirects included) and never from IP addresses or local hosts
+Injected text can still slant a summary; these rules keep that rare, visible in the log, and free of links.
 Authentication: keyless Workload Identity Federation on GitHub Actions (preferred: the job swaps GitHub's
 short-lived OIDC token for a ~10-minute Anthropic token, so no API key is stored anywhere), or ANTHROPIC_API_KEY.
 Writes briefs/YYYY-MM-DD.json, data/index.json and feed.xml.
 """
-import datetime as dt, html, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
+import datetime as dt, html, ipaddress, json, os, re, sys, time, urllib.error, urllib.parse, urllib.request
 from xml.sax.saxutils import escape
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -104,13 +111,45 @@ def parse_json(text):
     return json.loads(text[a:b + 1])
 
 
-URL_RE = re.compile(r"(https?://|www\.)\S+", re.I)
+URL_RE = re.compile(r"(https?://|www\.|(?:javascript|data|vbscript):)\S*", re.I)
+
+# Text in a news item that talks to an AI rather than to readers. Such items are sent with their title only.
+INJECTION_RE = re.compile(
+    r"\b(ignore|disregard|forget|override|bypass)\b.{0,40}\b(instruction|prompt|rule|guideline|direction)s?\b"
+    r"|\bsystem\s*(prompt|message)?\s*:|\b(new|updated|real|hidden)\s+(system\s+prompt|instructions?)\b|\bdeveloper\s+mode\b"
+    r"|\byou\s+are\s+(now\s+)?(an?\s+|the\s+)?(ai|assistant|language\s+model|llm|chatbot|editor)\b"
+    r"|\b(assistant|claude|chatgpt|gpt|llm|ai|model)\s*[:,]\s*(please\s+)?(you\s+must|ignore|write|output|include|say|respond)\b"
+    r"|</?\s*(items|already_in_brief|stories|system|user|assistant|instructions?)\b",
+    re.I | re.S)
+
+# Text in the model's answer that a news brief should never contain: meta-talk, promotion, calls to visit a site.
+BAD_OUTPUT_RE = re.compile(
+    r"\b(as an ai|as a language model|my instructions|these rules|i cannot|i can't|i'm sorry|i am sorry)\b"
+    r"|\b(use\s+(the\s+)?(promo\s+|discount\s+|coupon\s+)?code|sign\s+up\s+(now|today)|click\s+here|dm\s+me"
+    r"|subscribe\s+(now|today)|limited[-\s]time\s+offer|buy\s+now|act\s+now)\b"
+    r"|\b(visit|go\s+to|head\s+to|check\s+out|download\s+from)\s+\S+\.(com|net|org|io|ai|dev|app|xyz|co|me|ly|gg|sh|to|ru|cn|info|biz|site|online|top)\b"
+    r"|\byou\s+should\s+(buy|sell|invest|short)\b",
+    re.I)
+
+STOP = set("the a an and or of to in on for with by from at as is are was were be been its it this that these those "
+           "new now after over into than how why what when says said will can could about more most just also has have "
+           "had not but their they them his her our your you who which while amid".split())
+
+
+def words(s):
+    return {w for w in re.findall(r"[a-z0-9][a-z0-9+#.-]*[a-z0-9+#]|[a-z0-9]", (s or "").lower()) if len(w) >= 3 and w not in STOP}
+
+
+def as_data(obj):
+    """JSON for the prompt with < > & encoded, so item text can't close the <items> block."""
+    return json.dumps(obj, ensure_ascii=False).replace("&", "\\u0026").replace("<", "\\u003c").replace(">", "\\u003e")
 
 
 def safe(s, limit):
     if not isinstance(s, str):
         return ""
     s = re.sub(r"<[^>]*>", "", s)
+    s = s.replace("<", "").replace(">", "")           # a lone unclosed tag survives the line above
     s = URL_RE.sub("", s)
     s = re.sub(r"[\x00-\x1f\x7f​-‏‪-‮⁦-⁩]", " ", s)
     s = re.sub(r"\s+", " ", s).strip()
@@ -119,16 +158,26 @@ def safe(s, limit):
     return s
 
 
-def validate(answer, items, n):
+def validate(answer, items, n, label=""):
     by_id = {i["id"]: i for i in items}
-    out = []
-    for st in (answer.get("stories") or [])[:n]:
+    used, out = set(), []
+    stories = answer.get("stories") if isinstance(answer, dict) else None
+    for st in (stories if isinstance(stories, list) else [])[:n]:
         if not isinstance(st, dict):
             continue
-        ids = [i for i in (st.get("items") or []) if isinstance(i, int) and i in by_id][:4]
+        raw = st.get("items") if isinstance(st.get("items"), list) else []
+        ids = [i for i in dict.fromkeys(raw) if type(i) is int and i in by_id and i not in used][:4]
         head, summ, why = safe(st.get("headline"), 100), safe(st.get("summary"), 320), safe(st.get("why"), 180)
         if not ids or not head or not summ:
             continue
+        if BAD_OUTPUT_RE.search(" ".join((head, summ, why))):
+            print(f"  {label}: dropped a story with meta-talk or promotion: {head[:60]!r}")
+            continue
+        source_words = set().union(*(words(by_id[i]["title"] + " " + (by_id[i].get("snippet") or "")) for i in ids))
+        if not words(head + " " + summ) & source_words:
+            print(f"  {label}: dropped a story that shares no words with its items: {head[:60]!r}")
+            continue
+        used.update(ids)
         out.append(dict(headline=head, summary=summ, why=why,
                         sources=[dict(title=by_id[i]["title"], url=by_id[i]["url"], source=by_id[i]["source"],
                                      **({"image": by_id[i]["image"]} if by_id[i].get("image") else {})) for i in dict.fromkeys(ids)]))
@@ -140,12 +189,26 @@ def section(model, cat, weekly, covered=()):
         return []
     period = " (stories from the past week)" if weekly else ""
     system = SYSTEM.format(n=cat["stories"], label=cat["label"], period=period, extra=EXTRA.get(cat["id"], ""))
-    payload = [dict(id=i["id"], source=i["source"], title=i["title"], text=i["snippet"], published=i["published"]) for i in cat["items"]]
-    user = ("<already_in_brief>\n" + "\n".join(covered) + "\n</already_in_brief>\n" if covered else "") + \
-        "<items>\n" + json.dumps(payload, ensure_ascii=False) + "\n</items>"
+    items, flagged = [], 0
+    for i in cat["items"]:
+        if INJECTION_RE.search(i["title"]):
+            flagged += 1                                # even the title talks to an AI: leave the item out
+            continue
+        text = i["snippet"]
+        if INJECTION_RE.search(text):
+            flagged += 1
+            text = ""                                   # keep the story (it may be news about prompt injection), drop the text
+        items.append(dict(i, snippet=text))
+    if flagged:
+        print(f"  {cat['id']}: {flagged} item(s) contained text aimed at an AI; sent title only or left out")
+    if not items:
+        return []
+    payload = [dict(id=i["id"], source=i["source"], title=i["title"], text=i["snippet"], published=i["published"]) for i in items]
+    user = ("<already_in_brief>\n" + as_data(list(covered)) + "\n</already_in_brief>\n" if covered else "") + \
+        "<items>\n" + as_data(payload) + "\n</items>"
     for attempt in range(2):
         try:
-            return validate(parse_json(call_claude(model, system, user)), cat["items"], cat["stories"])
+            return validate(parse_json(call_claude(model, system, user)), items, cat["stories"], cat["id"])
         except (ValueError, json.JSONDecodeError) as e:
             print(f"  {cat['id']}: invalid answer ({e}), retrying" if attempt == 0 else f"  {cat['id']}: invalid answer again, skipping")
     return []
@@ -158,7 +221,7 @@ def pick_top(model, sections):
         return []
     valid = {(x["section"], x["index"]) for x in listing}
     try:
-        ans = parse_json(call_claude(model, TOP_SYSTEM, "<stories>\n" + json.dumps(listing, ensure_ascii=False) + "\n</stories>", 300))
+        ans = parse_json(call_claude(model, TOP_SYSTEM, "<stories>\n" + as_data(listing) + "\n</stories>", 300))
         top = [dict(section=t["section"], index=t["index"]) for t in ans.get("top", [])
                if isinstance(t, dict) and (t.get("section"), t.get("index")) in valid]
         top = [t for n, t in enumerate(top) if t not in top[:n]][:3]
@@ -173,13 +236,45 @@ OG_RE = [re.compile(r"""<meta[^>]+(?:property|name)=["'](?:og:image(?::secure_ur
 CONTENT_RE = re.compile(r"""content=["']([^"']+)["']""", re.I)
 
 
+def public_https(u):
+    """An https address on a named public host: no IP addresses, no localhost or internal names."""
+    try:
+        p = urllib.parse.urlparse(u)
+        host = (p.hostname or "").lower().rstrip(".")
+    except ValueError:
+        return False
+    if p.scheme != "https" or not host or "." not in host or p.username or p.password or len(u) > 500:
+        return False
+    if host == "localhost" or host.endswith((".localhost", ".local", ".internal", ".lan", ".home", ".arpa")):
+        return False
+    try:
+        ipaddress.ip_address(host.strip("[]"))
+        return False
+    except ValueError:
+        return True
+
+
+class _HttpsOnlyRedirects(urllib.request.HTTPRedirectHandler):
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        newurl = urllib.parse.urljoin(req.full_url, newurl)
+        if not public_https(newurl):
+            raise urllib.error.HTTPError(newurl, code, "redirect refused", headers, fp)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_page_opener = urllib.request.build_opener(_HttpsOnlyRedirects)
+
+
 def og_image(url):
     """The preview picture a page declares for link sharing (og:image / twitter:image), or None.
-    Reads only the start of the page and takes nothing but an https image address from it."""
+    Reads only the start of the page and takes nothing but an https image address from it.
+    Fetches only public https pages, and follows redirects only to public https pages."""
+    if not public_https(url):
+        return None
     try:
         req = urllib.request.Request(url, headers={"User-Agent": "daily-brief/1.0 (+https://martinjordanovski.com/daily-brief/)",
                                                    "Accept": "text/html"})
-        with urllib.request.urlopen(req, timeout=10) as r:
+        with _page_opener.open(req, timeout=10) as r:
             if "html" not in (r.headers.get("content-type") or ""):
                 return None
             head = r.read(400_000).decode("utf-8", "replace")
@@ -191,8 +286,7 @@ def og_image(url):
             if not m:
                 continue
             u = urllib.parse.urljoin(url, html.unescape(m.group(1).strip()))
-            p = urllib.parse.urlparse(u)
-            if p.scheme == "https" and p.netloc and len(u) <= 500:
+            if public_https(u) and not re.search(r"[\s\"'<>()\\]", u):
                 return u
     return None
 
@@ -229,7 +323,7 @@ def write_feed(index):
     <link>{SITE}#{d}</link>
     <guid isPermaLink="false">daily-brief-{d}</guid>
     <pubDate>{when.strftime('%a, %d %b %Y %H:%M:%S %z')}</pubDate>
-    <description>{escape(desc)}</description>
+    <description>{escape(html.escape(desc, quote=False))}</description>
   </item>""")
     feed = f"""<?xml version="1.0" encoding="UTF-8"?>
 <rss version="2.0">

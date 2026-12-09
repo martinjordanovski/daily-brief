@@ -109,7 +109,10 @@
         {
           "type": "rss",
           "name": "GitHub Blog",
-          "url": "https://github.blog/feed/"
+          "url": "https://github.blog/feed/",
+          "link_hosts": [
+            "github.com"
+          ]
         },
         {
           "type": "rss",
@@ -229,7 +232,11 @@
         {
           "type": "rss",
           "name": "BBC Technology",
-          "url": "https://feeds.bbci.co.uk/news/technology/rss.xml"
+          "url": "https://feeds.bbci.co.uk/news/technology/rss.xml",
+          "link_hosts": [
+            "bbc.co.uk",
+            "bbc.com"
+          ]
         },
         {
           "type": "rss",
@@ -352,7 +359,10 @@
         {
           "type": "rss",
           "name": "MarketWatch",
-          "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories"
+          "url": "https://feeds.content.dowjones.io/public/rss/mw_topstories",
+          "link_hosts": [
+            "marketwatch.com"
+          ]
         },
         {
           "type": "rss",
