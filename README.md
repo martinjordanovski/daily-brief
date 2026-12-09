@@ -17,6 +17,8 @@ Shown at **https://martinjordanovski.com/daily-brief/**. The page reads `data/in
 
 ## Security
 
+What's protected, what it relies on, what can still happen, and how to report a problem: see [SECURITY.md](SECURITY.md). In short:
+
 - No third-party GitHub Actions: the job clones the repo with plain `git` and runs Python standard library only.
 - No API key is stored. The Claude Console federation rule only accepts identity tokens from this repo's `main` branch, and maps them to a dedicated workspace with a $10 monthly limit. The rule, organization and workspace IDs are repository variables (not secrets).
 - News text is untrusted, and prompt injection is handled in layers:
