@@ -7,7 +7,7 @@ keeps items from the lookback window and writes:
   data/health.json  which sources worked today (committed, shown nowhere public except the repo)
 A failing source is logged and skipped; it never stops the run.
 """
-import datetime as dt, email.utils, html, json, os, re, sys, urllib.parse, urllib.request
+import datetime as dt, email.utils, html, json, os, re, sys, urllib.error, urllib.parse, urllib.request
 import xml.etree.ElementTree as ET
 
 ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
@@ -18,9 +18,23 @@ PER_CATEGORY = 60
 NOW = dt.datetime.now(dt.timezone.utc)
 
 
+class _HttpsOnlyRedirects(urllib.request.HTTPRedirectHandler):
+    """Follow redirects only to https: a feed must not be downgraded to plain http, where it could be changed in transit."""
+    def redirect_request(self, req, fp, code, msg, headers, newurl):
+        newurl = urllib.parse.urljoin(req.full_url, newurl)
+        if urllib.parse.urlparse(newurl).scheme != "https":
+            raise urllib.error.HTTPError(newurl, code, "redirect to non-https refused", headers, fp)
+        return super().redirect_request(req, fp, code, msg, headers, newurl)
+
+
+_opener = urllib.request.build_opener(_HttpsOnlyRedirects)
+
+
 def get(url):
+    if urllib.parse.urlparse(url).scheme != "https":
+        raise ValueError("https only")
     req = urllib.request.Request(url, headers={"User-Agent": UA, "Accept": "application/rss+xml, application/atom+xml, application/json, text/xml, */*"})
-    with urllib.request.urlopen(req, timeout=20) as r:
+    with _opener.open(req, timeout=20) as r:
         data = r.read(MAX_BYTES + 1)
     if len(data) > MAX_BYTES:
         raise ValueError("response too large")

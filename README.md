@@ -8,7 +8,7 @@ Shown at **https://martinjordanovski.com/daily-brief/**. The page reads `data/in
 
 `.github/workflows/daily-brief.yml`, every day at 05:13 UTC:
 
-1. **Tripwire**: lists any commit since the last run that changed `.github/`, `scripts/` or `sources.json`. If there is one, the run fails at the end (after publishing), so GitHub emails you. After your own edits that's expected; otherwise revoke the API key.
+1. **Tripwire**: lists any commit since the last run that changed `.github/`, `scripts/` or `sources.json`. If there is one, the run fails at the end (after publishing), so GitHub emails you. After your own edits that's expected; otherwise disable the federation rule in the Claude Console (Settings > Workload identity). The tripwire is a self-check: someone who can push can also edit it, so it catches careless attackers, not careful ones.
 2. **Fetch**: `scripts/fetch.py` reads the sources in `sources.json` (RSS/Atom, Hacker News, github-radar), keeps the last 26 hours (7 days for weekly sections), removes duplicates. Broken sources are skipped and listed in `data/health.json`.
 3. **Summarize**: `scripts/summarize.py` sends each section to Claude and validates the answer. It signs in without an API key: GitHub issues a short-lived identity token, which Anthropic swaps for a ~10-minute access token (Workload Identity Federation).
 4. **Commit**: `briefs/YYYY-MM-DD.json`, `data/index.json`, `data/health.json`, `feed.xml`.
@@ -28,6 +28,7 @@ Shown at **https://martinjordanovski.com/daily-brief/**. The page reads `data/in
   - Preview images are fetched over https only, redirects included, and never from IP addresses or local hosts.
   - What's left: injected text can still slant the wording of a summary. The rules above keep that rare, logged and link-free.
 - Force-pushes to `main` are blocked by a ruleset, so a malicious commit can't be erased from history.
+- The job clones without a token; the write token is used only for the final push, so it is never on disk while feeds are parsed. Feeds and pages are fetched over https only, redirects included.
 
 ## Editing sources
 

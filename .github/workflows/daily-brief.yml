@@ -32,8 +32,10 @@ jobs:
       TZ: Europe/Skopje
     steps:
       # No third-party actions at all: nothing outside this repo runs in the job.
+      # The repo is public, so it's cloned without a token: the write token never sits in .git/config while
+      # the scripts parse untrusted feeds. It is used only in the Commit step, for the push.
       - name: Check out
-        run: git clone "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" repo
+        run: git clone "https://github.com/${{ github.repository }}.git" repo
 
       - name: Tripwire
         working-directory: repo
@@ -65,13 +67,15 @@ jobs:
       - name: Commit
         if: ${{ !inputs.check_only }}
         working-directory: repo
+        env:
+          GH_TOKEN: ${{ github.token }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git add briefs data feed.xml
           git diff --cached --quiet && { echo "nothing new"; exit 0; }
           git commit -m "brief $(date +%F)"
-          git push
+          git push "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git" HEAD:main
 
       - name: Alert on code changes
         working-directory: repo
