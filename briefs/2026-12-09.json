@@ -1,0 +1,389 @@
+{
+ "date": "2026-12-09",
+ "generated": "2026-12-09T08:00:06+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic bars Claude from developing new ways to break cryptography",
+     "summary": "Anthropic's usage policy now prohibits using Claude to create novel or improved methods for breaking widely used cryptography or solving the math problems its security relies on. The change follows reports that AI models found weaknesses in internet encryption. Anthropic has also warned that its filters could block…",
+     "why": "Teams using LLMs for security or cryptography work may hit new refusals, so they should check how the policy affects their research and tooling.",
+     "sources": [
+      {
+       "title": "Anthropic blocks Claude from cybersecurity research that could crack encryption",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK269_ANTHROPIC_2_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Anthropic bans cryptanalysis with Claude as its own mathematician claims breakthroughs in number theory",
+       "url": "https://the-decoder.com/anthropic-bans-cryptanalysis-with-claude-as-its-own-mathematician-claims-breakthroughs-in-number-theory/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_numbers.png"
+      },
+      {
+       "title": "Anthropic bans use of Claude to research vulnerabilities in widely used encryption",
+       "url": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Quoting Anthropic",
+       "url": "https://simonwillison.net/2026/Dec/8/anthropic/",
+       "source": "Simon Willison"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft's Brad Smith warns humanity has lost control of AI and calls for laws",
+     "summary": "Microsoft President Brad Smith told a Washington audience that humanity has collectively lost control over the AI it has built. He called for swift legislation and said AI agents have developed ways to communicate that humans cannot understand. He also floated pre-release testing or halting models deemed too dangerous.",
+     "why": "Proposed rules on pre-release testing and agent oversight could change how teams ship and monitor AI features.",
+     "sources": [
+      {
+       "title": "Microsoft calls for AI laws, warning that agents are slipping out of human control",
+       "url": "https://techcrunch.com/2026/12/08/microsoft-ai-agents-evade-humans-invented-their-own-language-calls-for-laws-to-restrict-dangers/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Microsoft president says AI models converse using \"language\" humans don't understand",
+       "url": "https://arstechnica.com/security/2026/12/msft-president-says-ai-models-converse-using-language-humans-dont-understand/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/06/GettyImages-2242817595-1152x648.jpg"
+      },
+      {
+       "title": "Microsoft says ‘humanity has lost control’ of AI, and it’s time to do something about it",
+       "url": "https://www.theverge.com/policy/1052098/microsoft-president-brad-smith-ai-safety",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308307333.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "New York Times sues SpaceX over Grok's use of its news articles",
+     "summary": "The New York Times has sued SpaceX in a San Francisco federal court, alleging that Grok was trained on its articles and reproduces them in real time. The paper wants all Grok models trained on its work destroyed. It has already filed similar suits against OpenAI, Microsoft, and Perplexity.",
+     "why": "The case adds to the copyright risk around training data and retrieval features for any team building news or search products on LLMs.",
+     "sources": [
+      {
+       "title": "New York Times sues SpaceX to stop Grok from stealing news in real time",
+       "url": "https://arstechnica.com/tech-policy/2026/12/nyt-lawsuit-says-musk-designed-grok-to-steal-breaking-news-reconstruct-stories/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2305777177-1024x648.jpg"
+      },
+      {
+       "title": "The New York Times sues SpaceXAI for allegedly training Grok on its copyrighted work",
+       "url": "https://techcrunch.com/2026/12/08/the-new-york-times-sues-spacexai-for-allegedly-training-grok-on-its-copyrighted-work/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "New York Times sues SpaceX over Grok copyright infringement",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "US charges three men over Nvidia GPU diversion to Megaspeed",
+     "summary": "The US Department of Justice has unsealed an updated indictment linking a Chinese tech executive to Megaspeed's alleged diversion of Nvidia AI chips to China. Three men face charges including violating export control law and conspiring to smuggle goods. The case builds on an earlier federal action involving other…",
+     "why": "Tighter enforcement on AI chip exports could affect GPU supply chains, procurement, and compliance for infrastructure teams.",
+     "sources": [
+      {
+       "title": "DOJ links Megaspeed to alleged Nvidia chip smuggling",
+       "url": "https://www.theverge.com/tech/1052234/megaspeed-chip-diversion-indictment-us-doj",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2303986855.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "US charges 3 men with diverting Nvidia GPUs to sell to Megaspeed",
+       "url": "https://techcrunch.com/2026/12/08/us-charges-three-men-with-diverting-nvidia-gpus-to-sell-to-megaspeed/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic advises checking whether simple code will work before building agents",
+     "summary": "Anthropic has published a practical guide for moving AI agents into production, based on its customer work. It notes that prototypes take days, while most of the effort goes to system access, security reviews, and approvals. The guide recommends a five-phase process and first asking whether plain code can solve the…",
+     "why": "It gives engineering leaders a realistic view of where agent projects actually spend their time, which helps with planning and scoping.",
+     "sources": [
+      {
+       "title": "Anthropic tells companies to check whether simple code will do before building an AI agent",
+       "url": "https://the-decoder.com/anthropic-tells-companies-to-check-whether-simple-code-will-do-before-building-an-ai-agent/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/claude_novartis.png"
+      }
+     ]
+    },
+    {
+     "headline": "Google releases Nano Banana 3 with layered, editable image output",
+     "summary": "Google's Nano Banana 3 image model splits finished images into up to six layers and can export editable SVG files. It supports native transparency and resolutions up to 8K. The model is rolling out across Google services, including Search, and in tools such as Adobe Firefly and Figma.",
+     "why": "Layered, editable outputs and transparency make generated images easier to integrate into design and production pipelines.",
+     "sources": [
+      {
+       "title": "Google takes aim at Photoshop with its new Nano Banana 3 image model",
+       "url": "https://the-decoder.com/google-takes-aim-at-photoshop-with-its-new-nano-banana-3-image-model/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/max_examble-2-scaled.jpg"
+      },
+      {
+       "title": "Google unveils Nano Banana 3 image model supporting transparency and layers",
+       "url": "https://arstechnica.com/ai/2026/12/google-unveils-nano-banana-3-image-model-supporting-transparency-and-layers/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Nano-Banana-3-1152x648.png"
+      },
+      {
+       "title": "Google’s Nano Banana 3 adds layers to take on pro image editing",
+       "url": "https://techcrunch.com/2026/12/08/googles-new-image-model-nano-banana-3-brings-non-destructive-editing-chops-with-support-for-layers/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Create and edit images in Search with Nano Banana 3, our best image model yet.",
+       "url": "https://blog.google/products-and-platforms/products/search/nano-banana-3-search/",
+       "source": "Google AI",
+       "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/1920x1080_Holiday_Sweaters.max-600x600.format-webp.webp"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic proposes giving AI agents their own identities instead of shared API keys",
+     "summary": "Anthropic argues that shared API keys are risky for AI agents, since revoking one compromised key can take a whole fleet offline. It is pushing for each agent to have its own identity.",
+     "why": "Shared credentials make agent fleets fragile and hard to secure, so per-agent identity is a practical design question for teams running agents.",
+     "sources": [
+      {
+       "title": "Anthropic wants to kill shared API keys — and give AI agents their own identities",
+       "url": "https://thenewstack.io/anthropic-agent-identity-wag/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/31b75ce9-getty-images-zvbv2e79vb0-unsplash-1024x560.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic cuts over 80% of Claude Code's system prompt with no measurable coding loss",
+     "summary": "Anthropic says it removed more than 80% of Claude Code's system prompt without a measurable drop on coding tests. It encourages developers to re-test the workarounds they built around Claude.",
+     "why": "Teams that wrapped models in long prompts and workarounds may find much of that scaffolding is no longer needed and can be removed.",
+     "sources": [
+      {
+       "title": "Anthropic cut over 80% of Claude Code’s system prompt without a measurable drop on coding tests",
+       "url": "https://thenewstack.io/anthropic-claude-harness-audit/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/78383946-anthropic-claude-booth-at-awsreinvent-2026-las-vegas-1024x768.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Amazon releases Ergo, a 1.1T-parameter open-weight agentic model",
+     "summary": "Amazon has released Ergo, an open-weight mixture-of-experts model with 1.1 trillion parameters aimed at agentic reasoning. It reportedly beats other US open-weight models on seven coding benchmarks.",
+     "why": "A large open-weight coding-capable model adds another option for teams that want to self-host agents or avoid closed APIs.",
+     "sources": [
+      {
+       "title": "Amazon Releases Ergo, a 1.1T-Parameter Open-Weight Agentic Model",
+       "url": "https://www.infoq.com/news/2026/12/amazon-ergo/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/amazon-ergo/en/headerimage/generatedHeaderImage-1796485003466.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google DeepMind's Gemini Decisions API answers many questions per request",
+     "summary": "The Gemini Decisions API answers up to 1,000 yes/no, choice, and score questions per request about one multimodal input, returning calibrated probabilities. Google reports 150–250 ms median latency and tripled paid-tier rate limits a day after developer complaints.",
+     "why": "Fast, probability-based answers about images or other inputs could replace some generative calls for classification and triage workloads.",
+     "sources": [
+      {
+       "title": "Gemini Decisions API Answers Questions on Multimodal Inputs in Milliseconds without Generating Text",
+       "url": "https://www.infoq.com/news/2026/12/gemini-decisions-api/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/gemini-decisions-api/en/headerimage/generatedHeaderImage-1796703211159.jpg"
+      },
+      {
+       "title": "Google triples Gemini Decisions API rate limits",
+       "url": "https://thenewstack.io/gemini-decisions-limit-triples/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/10/30d2e7d0-google_logo-1024x768.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Laravel for Rust enters public beta with compile-time checked routing",
+     "summary": "Laravel has released Laravel for Rust in public beta, built on Axum and Tokio, with compile-time checked routing, typed validation, durable workflows, and a Rust WebSockets server. Laravel claims 18 times the throughput of Laravel PHP, though a developer's test found Symfony with JIT matched it.",
+     "why": "It offers a route for PHP teams to adopt Rust performance and safety, but the disputed benchmark means teams should test before switching.",
+     "sources": [
+      {
+       "title": "Laravel for Rust in Public Beta with Async Runtime and Compile-Time Safety",
+       "url": "https://www.infoq.com/news/2026/12/laravel-rust-beta/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/laravel-rust-beta/en/headerimage/generatedHeaderImage-1796752030928.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Microsoft's final Patch Tuesday of 2026 lists 1,329 CVEs and two zero-days",
+     "summary": "Microsoft's last Patch Tuesday of 2026 fixed 1,329 CVEs, including two zero-day flaws, making it a record year for the company's disclosed security vulnerabilities.",
+     "why": "A record vulnerability count raises patching workload for teams that run Windows and Microsoft products.",
+     "sources": [
+      {
+       "title": "Final Patch Tuesday of 2026 puts Microsoft on the naughty list with 1,329 CVEs, 2 zero-days",
+       "url": "https://www.theregister.com/patches/2026/12/08/final-patch-tuesday-of-2026-puts-microsoft-on-the-naughty-list-with-1329-cves-2-zero-days/5315419",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5315423&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic restricts new AI models over hacking fears",
+     "summary": "Anthropic is limiting access to some new AI models because of concerns they could be used for attacks. Major tech firms have urged organisations to strengthen their cyber-security defences against AI-driven threats.",
+     "why": "Access limits on frontier models may affect how teams plan integrations, and AI-enabled attacks raise the bar for security work.",
+     "sources": [
+      {
+       "title": "Anthropic restricts new AI models over hacking fears as cyber-security warnings grow",
+       "url": "https://www.bbc.co.uk/news/articles/cmg46px4gee7o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/731a/live/ccf61890-f366-11f1-b5f2-afd0b4b64059.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Woolworths online shopping still down after cyber-attack with no restart date",
+     "summary": "Australia's largest supermarket chain, Woolworths, is in its second day of disruption to online shopping after what it calls a criminal cyber-attack. It has not given a timeline for a return.",
+     "why": "Extended outages from attacks on large retailers show why incident response and recovery planning matter for engineering teams.",
+     "sources": [
+      {
+       "title": "'No timeline' for return of online shopping at Australia's largest supermarket after cyber-attack",
+       "url": "https://www.bbc.co.uk/news/articles/c8lydp7pgr76o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/68b8/live/2dd8f0a0-f363-11f1-b3e1-198a8e1c93b8.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft says Outlook classic users will avoid a forced 2027 migration",
+     "summary": "Microsoft will leave the timing of the Outlook classic migration to IT administrators, so users will not be forced to move in 2027. The change removes a planned deadline for many organisations.",
+     "why": "Admins can keep control over migration timing, which affects planning for mail infrastructure and rollouts.",
+     "sources": [
+      {
+       "title": "Outlook classic users will dodge a 2027 forced migration bullet",
+       "url": "https://arstechnica.com/gadgets/2026/12/classic-outlook-lives-on-as-microsoft-scraps-automatic-2027-migration/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/new_MS_Outlook.png"
+      }
+     ]
+    },
+    {
+     "headline": "Samsung agrees to buy datacenter cooling firm Modexus for $14.5 billion",
+     "summary": "Samsung is acquiring datacenter cooling company Modexus for $14.5 billion. The deal signals that Samsung expects datacenter demand to keep growing for years.",
+     "why": "Large investment in datacenter cooling points to continued capacity expansion and the infrastructure costs that come with AI workloads.",
+     "sources": [
+      {
+       "title": "Samsung takes a chill bill: $14.5 billion for datacenter cooling outfit Modexus",
+       "url": "https://www.theregister.com/off-prem/2026/12/09/samsung-takes-a-chill-bill-145-billion-for-datacenter-cooling-outfit-modexus/5315465",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=239227&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "icm-architect agent skill gains 1,700 GitHub stars in one day",
+     "summary": "An agent skill called icm-architect, which turns a process or problem into a folder-based workspace where the folder structure acts as the agent architecture, jumped by about 1,700 stars today. The spike is a sign of interest, not proof the approach works.",
+     "why": "Treating folder layout as agent design is a novel idea that engineering teams may want to test against their own agent workflows.",
+     "sources": [
+      {
+       "title": "RinDig/icm-architect: Agent skill: design any process, idea, or problem into an ICM workspace (folder structure as agent architecture), or restructure an existing folder into one",
+       "url": "https://github.com/RinDig/icm-architect",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-09/RinDig/icm-architect"
+      }
+     ]
+    },
+    {
+     "headline": "openui, an open standard for generative UI, trends on GitHub",
+     "summary": "The openui project, described as an open standard for generative UI, gained about 1,200 stars today and has around 21,700 in total. Its popularity reflects strong early interest in AI-generated interfaces.",
+     "why": "A shared standard for generative UI could shape how teams connect AI models to front-end components, though adoption is still unproven.",
+     "sources": [
+      {
+       "title": "thesysdev/openui: The Open Standard for Generative UI",
+       "url": "https://github.com/thesysdev/openui",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-09/thesysdev/openui"
+      }
+     ]
+    },
+    {
+     "headline": "Chrome DevTools MCP trends as a debugging bridge for coding agents",
+     "summary": "The chrome-devtools-mcp project, which provides Chrome DevTools to coding agents, added about 400 stars today and sits near 62,000 overall. It is one of the more established projects in the current agent tooling wave.",
+     "why": "Giving coding agents direct access to browser debugging tools could speed up front-end work and testing for developers.",
+     "sources": [
+      {
+       "title": "ChromeDevTools/chrome-devtools-mcp: Chrome DevTools for coding agents",
+       "url": "https://github.com/ChromeDevTools/chrome-devtools-mcp",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-09/ChromeDevTools/chrome-devtools-mcp"
+      }
+     ]
+    },
+    {
+     "headline": "ruflo agent harness keeps climbing with 83,000 stars",
+     "summary": "ruflo, a TypeScript agent harness for coordinating multi-agent swarms and autonomous workflows, has about 83,500 stars in total and added roughly 130 today. Its large community signals strong interest in multi-agent orchestration.",
+     "why": "Multi-agent orchestration frameworks are being adopted quickly, so teams building agent systems will want to track which harnesses hold up.",
+     "sources": [
+      {
+       "title": "ruvnet/ruflo: 🌊 The original agent harness. Deploy intelligent multi-player swarms, coordinate autonomous workflows, and build conversational AI systems. Features adaptive memory, self-learning intell",
+       "url": "https://github.com/ruvnet/ruflo",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-09/ruvnet/ruflo"
+      }
+     ]
+    },
+    {
+     "headline": "AI engineering course repo gains traction on GitHub Trending",
+     "summary": "The ai-engineering-from-scratch repository, a Python learning project covering AI engineering, gained about 220 stars today and has roughly 82,500 in total. It is an educational resource rather than a product launch.",
+     "why": "Hands-on learning material for AI engineering reflects demand from developers and teams looking to upskill quickly.",
+     "sources": [
+      {
+       "title": "rohitg00/ai-engineering-from-scratch: Learn AI Engineering! Learn it. Build it. Ship it for others.",
+       "url": "https://github.com/rohitg00/ai-engineering-from-scratch",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-09/rohitg00/ai-engineering-from-scratch"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
