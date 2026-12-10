@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 10 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-10</link>
+    <guid isPermaLink="false">daily-brief-2026-12-10</guid>
+    <pubDate>Thu, 10 Dec 2026 21:53:26 +0100</pubDate>
+    <description>Anthropic launches Claude Duet in 150+ countries with no waitlist: Anthropic has removed the waitlist for Claude Duet, its proactive AI work agent, and launched it in more than 150 countries. The app runs on Claude Opus 5.5, includes a cloud browser, and connects to over 15,000 integrations. Users in the EEA, UK, and Switzerland are not included.
+
+Cloudflare orders 1.1.1.1 DNS withdrawal from Belgium after court ruling: Following a recent court order, Cloudflare will stop offering its public 1.1.1.1 DNS resolver to users in Belgium from January 2, 2027. The company says it has serious concerns about the impact on Belgian users and the open internet.
+
+Cisco Secure Email Gateway flaw under active exploit, CISA warns: CISA says a remote code execution vulnerability in Cisco Secure Email Gateway is being actively exploited. No workaround exists yet, but a patch is available.</description>
+  </item>
+  <item>
     <title>Daily brief, 9 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-09</link>
     <guid isPermaLink="false">daily-brief-2026-12-09</guid>
