@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 11 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-11</link>
+    <guid isPermaLink="false">daily-brief-2026-12-11</guid>
+    <pubDate>Fri, 11 Dec 2026 22:58:23 +0100</pubDate>
+    <description>OpenAI releases GPT-6.3 Astra with native audio and video and a day-long persistent mode: OpenAI released GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly rather than through transcripts or still frames, and a new persistent mode lets it work independently for over a day. Artificial Analysis rates its cost per task as a strength but says it narrowly trails…
+
+Browsers to reject P-256 CA keys from March 2027 as post-quantum migration speeds up: Newly disclosed cryptographic weaknesses are pushing an urgent move to post-quantum cryptography. Browsers will start rejecting P-256 certificate authority keys from March 2027, and Cloudflare has published steps for protecting domains now.
+
+Researcher says millions of passport and visa records exposed via six countries' immigration systems: A security researcher says he found flaws in immigration systems in six countries that let him reach millions of passport and visa records. Reports say documents of royals, former prime ministers, world leaders and tech executives were among those exposed.</description>
+  </item>
+  <item>
     <title>Daily brief, 10 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-10</link>
     <guid isPermaLink="false">daily-brief-2026-12-10</guid>

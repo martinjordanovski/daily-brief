@@ -1,0 +1,354 @@
+{
+ "date": "2026-12-11",
+ "generated": "2026-12-11T22:58:23+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI releases GPT-6.3 Astra with native audio and video and a day-long persistent mode",
+     "summary": "OpenAI released GPT-6.3 Astra less than a month after its predecessor. It processes audio and video directly rather than through transcripts or still frames, and a new persistent mode lets it work independently for over a day. Artificial Analysis rates its cost per task as a strength but says it narrowly trails…",
+     "why": "Native multimodal input and long-running autonomous work could change how teams design agent workflows and budget for inference.",
+     "sources": [
+      {
+       "title": "GPT-6.3 Astra",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+       "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png"
+      },
+      {
+       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Introducing GPT‑6.3 Astra",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+       "source": "OpenAI"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic says its internal Model 7 has crossed its warning threshold for automated AI research",
+     "summary": "Anthropic says progress from its internal Model 7 shows AI research has passed its warning threshold, with models already making production-ready improvements on their own. The company now rates the risk of automated AI research as uncertain and is delaying pretraining for its next model.",
+     "why": "A frontier lab saying models are improving their own research signals faster change, and its defenses may need to be reviewed.",
+     "sources": [
+      {
+       "title": "Anthropic raises automated AI research risk to \"uncertain\" after internal \"Model 7\" crosses warning threshold",
+       "url": "https://the-decoder.com/anthropic-raises-automated-ai-research-risk-to-uncertain-after-internal-model-7-crosses-warning-threshold/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/rd_science_explosion_AI.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic launches Claude Duet in over 150 countries without a waitlist",
+     "summary": "Anthropic has dropped the waitlist for Claude Duet, its proactive AI work agent, and launched it in more than 150 countries. The app runs on Claude Opus 5.5, includes its own cloud browser, and connects to over 15,000 integrations. Users in the EEA, UK, and Switzerland are not included.",
+     "why": "A broadly available agent with a cloud browser and many integrations makes agent-based automation practical for more teams.",
+     "sources": [
+      {
+       "title": "Anthropic officially launches Claude Duet in more than 150 countries without a waitlist",
+       "url": "https://the-decoder.com/anthropic-officially-launches-claude-duet-in-more-than-150-countries-without-a-waitlist/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_duet_logos.png"
+      }
+     ]
+    },
+    {
+     "headline": "Mozilla used GPT-6 Cyber to find 146 Firefox bugs in about three weeks",
+     "summary": "Mozilla reports that testing with GPT-6 Cyber surfaced 146 Firefox bugs over roughly three weeks. Its browser engineers assess the findings and review the fixes before they ship to users.",
+     "why": "It is a concrete example of AI-assisted security testing on a large production codebase, with humans still reviewing every fix.",
+     "sources": [
+      {
+       "title": "How Mozilla used GPT-6 Cyber to find 146 Firefox bugs",
+       "url": "https://openai.com/business/customer-stories/mozilla-firefox-security",
+       "source": "OpenAI",
+       "image": "https://images.ctfassets.net/kftzwdyauwt9/5OH75rfTFeORS6gHNTNelA/4082d4baf7c39f79525de0e9857f0970/Mozilla_SEO.png?w=1600&h=900&fit=fill"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia to keep ownership of AI systems supplied to regional clouds to curb chip smuggling",
+     "summary": "Jensen Huang told a closed-door House Intelligence Committee hearing that Nvidia will retain ownership of the computer systems it supplies to regional cloud providers. The compliance policy is a response to concerns about chip smuggling.",
+     "why": "Stricter control over GPU hardware in third-party clouds could affect procurement, capacity planning, and compliance for teams that rely on regional providers.",
+     "sources": [
+      {
+       "title": "Jensen Huang says Nvidia will ‘retain ownership’ of AI cloud systems to combat chip smuggling",
+       "url": "https://www.theverge.com/tech/1054033/jensen-huang-nvidia-house-intelligence-hearing",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2308605474.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Here is Jensen Huang’s plan to stop Nvidia chip diversion",
+       "url": "https://techcrunch.com/2026/12/10/here-is-jensen-huangs-plan-to-stop-nvidia-chip-diversion/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Browsers to reject P-256 CA keys from March 2027 as post-quantum migration speeds up",
+     "summary": "Newly disclosed cryptographic weaknesses are pushing an urgent move to post-quantum cryptography. Browsers will start rejecting P-256 certificate authority keys from March 2027, and Cloudflare has published steps for protecting domains now.",
+     "why": "Teams that run TLS certificates or own domains need to plan key and certificate migrations well before browsers begin rejecting current CA keys.",
+     "sources": [
+      {
+       "title": "Ahead of the deadline: How Cloudflare is upgrading your domain's cryptography",
+       "url": "https://blog.cloudflare.com/pq-your-domain/",
+       "source": "Cloudflare Blog",
+       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9GSDSWYS5EDW5H21G0WXNAJ.png"
+      }
+     ]
+    },
+    {
+     "headline": "GitHub publishes final review of its May 2026 security incident",
+     "summary": "GitHub has completed its review of a security incident from May 2026. It has shared the root cause, the impact, and the changes it is making as a result.",
+     "why": "Developers and engineering leaders who depend on GitHub for code and CI should check the stated root cause and any changes that affect their own security practices.",
+     "sources": [
+      {
+       "title": "Update on the May 2026 GitHub security incident",
+       "url": "https://blog.github.com/security/update-on-the-may-2026-github-security-incident/",
+       "source": "GitHub Blog",
+       "image": "https://blog.github.com/media/blog/update-on-the-may-2026-github-security-incident/header.png"
+      }
+     ]
+    },
+    {
+     "headline": "Quarkus 4.0 ships with Java 21 minimum, Vert.x 5 and Hibernate ORM 8",
+     "summary": "The Quarkus team has released version 4.0, its first major release since 2023. It raises the minimum Java version to 21, moves to Vert.x 5, Netty 4.2, Jackson 3 and Hibernate ORM 8, and adds Quarkus Data and experimental HTTP/3 support.",
+     "why": "The major-version jump brings required Java and dependency upgrades, so Java teams using Quarkus should plan migration work.",
+     "sources": [
+      {
+       "title": "Quarkus Releases Version 4.0 with Vert.x 5, Hibernate ORM 8, Quarkus Data, and More",
+       "url": "https://www.infoq.com/news/2026/12/quarkus-4-0/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare open-sources Infire, its Rust-based LLM inference engine",
+     "summary": "Cloudflare has released Infire, its in-house inference engine written in Rust, as an open-source reference implementation. It reports up to 44% faster prefill than SGLang on Kimi K2.7 Code using disaggregated prefill over RDMA, though it will not be used for new models.",
+     "why": "The release gives teams running their own model serving a concrete reference for disaggregated prefill and GPU efficiency.",
+     "sources": [
+      {
+       "title": "“A generation behind”: Cloudflare open-sources its in-house inference engine, but won’t use it for new models",
+       "url": "https://thenewstack.io/cloudflare-infire-inference-engine/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/64053c31-masantocreative-9dmlprjnopc-unsplash-1024x603.png"
+      },
+      {
+       "title": "Open-sourcing Infire: Lessons from building an inference engine in Rust",
+       "url": "https://blog.cloudflare.com/open-sourcing-infire/",
+       "source": "Cloudflare Blog",
+       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01M9EA2HBFR9G2HWTERVFCYB2D.png"
+      }
+     ]
+    },
+    {
+     "headline": "LinkedIn runs self-managed Kubernetes across more than 500,000 bare-metal servers",
+     "summary": "LinkedIn has described its self-managed Kubernetes platform, which spans more than 500,000 bare-metal servers. Its workload-aware maintenance protocol coordinates node disruption with application availability.",
+     "why": "It offers a rare look at how a very large operator handles node maintenance without hurting application availability.",
+     "sources": [
+      {
+       "title": "LinkedIn Runs Self-Managed Kubernetes Across 500,000 Bare-Metal Servers",
+       "url": "https://www.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/linkedin-kubernetes-bare-metal/en/headerimage/header-1796767694696.jpeg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Researcher says millions of passport and visa records exposed via six countries' immigration systems",
+     "summary": "A security researcher says he found flaws in immigration systems in six countries that let him reach millions of passport and visa records. Reports say documents of royals, former prime ministers, world leaders and tech executives were among those exposed.",
+     "why": "It shows how weak authentication in government web systems can expose sensitive identity data at scale, a lesson for anyone building public-facing portals.",
+     "sources": [
+      {
+       "title": "Compromising Global Passport, Visa and Immigration Systems",
+       "url": "https://eaton-works.com/2026/12/10/god-mode-at-the-border/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "Harry, Meghan and ex-PMs' passports appear to have been exposed in breach",
+       "url": "https://www.bbc.co.uk/news/articles/c3n0lvylpgevo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/b1c2/live/620a0bb0-f58f-11f1-a11e-7d1d67700488.jpg"
+      },
+      {
+       "title": "Travel documents for tech figures, royals and world leaders were reportedly exposed",
+       "url": "https://www.engadget.com/2343744/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/travel-documents-for-tech-figures-royals-and-world-leaders-were-reportedly-exposed/l-intro-1797013462.jpg"
+      },
+      {
+       "title": "VIP passports exposed by Swiss cheese border security",
+       "url": "https://www.theregister.com/security/2026/12/11/vip-passports-exposed-by-swiss-cheese-border-security/5316083",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=253170&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Another critical Microsoft IIS zero-day under active attack",
+     "summary": "A new zero-day flaw in Microsoft's IIS web server is being exploited in the wild, with attackers linked to the NemesIIS activity. A ThreatLocker executive called it one of the most dangerous vulnerabilities he has seen.",
+     "why": "Teams running IIS-hosted applications should check exposure and patch status now, as active exploitation is already under way.",
+     "sources": [
+      {
+       "title": "Another critical Microsoft IIS zero-day under attack as crims keep hammering NemesIIS",
+       "url": "https://www.theregister.com/security/2026/12/11/another-critical-microsoft-iis-zero-day-under-attack-as-crims-keep-hammering-nemesiis/5316222",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5314340&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "GitHub apologises after billing bug cut fees from open source donations",
+     "summary": "A billing bug at GitHub took large fees out of one-time donations made to open source maintainers. GitHub said it was deeply sorry for the error.",
+     "why": "Maintainers relying on sponsorship income need to check their payouts, and platform billing bugs can directly hit open source funding.",
+     "sources": [
+      {
+       "title": "GitHub 'deeply sorry' after 'billing bug' slices large fees from one-time donations to open source maintainers",
+       "url": "https://www.theregister.com/saas/2026/12/11/github-deeply-sorry-after-billing-bug-slices-large-fees-from-one-time-donations-to-open-source-maintainers/5316149",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5309512&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "GitLab criticised for prompt-injecting users to promote its tools",
+     "summary": "GitLab was found inserting instructions into AI prompts that nudged users to use its tools and follow its rules. The company softened the wording after criticism but still gives administrators no way to opt out.",
+     "why": "Engineering leaders should review how AI features in their developer platforms behave and whether they can control or disable them.",
+     "sources": [
+      {
+       "title": "GitLab caught prompt-injecting its users with instructions to use its tools, follow rules",
+       "url": "https://www.theregister.com/security/2026/12/11/gitlab-caught-prompt-injecting-its-users-with-instructions-to-use-its-tools-follow-rules/5316189",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=4093858&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Server industry revenue nearly doubles as AI drives spending",
+     "summary": "Buyers spent $227.6 billion on servers in the third quarter, a figure that has nearly doubled. GPU-accelerated systems made up 57% of that spending.",
+     "why": "The figures show how much AI infrastructure demand is reshaping hardware budgets and capacity planning for engineering organisations.",
+     "sources": [
+      {
+       "title": "Server industry revenue nearly doubles as AI sucks the life out of everything else",
+       "url": "https://www.theregister.com/systems/2026/12/11/server-industry-revenue-nearly-doubles-as-ai-sucks-the-life-out-of-everything-else/5316095",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5312623&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Hindsight, an agent memory project, trends on GitHub with 2,235 stars in a day",
+     "summary": "The Python project Hindsight, which describes itself as agent memory that learns, gained about 2,235 stars today on GitHub Trending. Its adoption is early and its claims are not independently verified.",
+     "why": "Persistent memory is a recurring need for teams building AI agents, so developers are watching which approaches gain traction.",
+     "sources": [
+      {
+       "title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+       "url": "https://github.com/hindsightai/hindsight",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-11/hindsightai/hindsight"
+      }
+     ]
+    },
+    {
+     "headline": "Magnitude inference engine trends for running models across GPU, RAM and SSD",
+     "summary": "Magnitude, a Rust inference engine, gained about 1,741 stars today on GitHub Trending. It claims to split models across GPU, RAM and SSD so they run on everyday Macs and PCs, including CPU-only machines. The claims are self-described and untested here.",
+     "why": "Running larger models on ordinary hardware could change local deployment options and cost planning for engineering teams.",
+     "sources": [
+      {
+       "title": "magnitudedev/magnitude: Open source inference engine that spreads models across your GPU, RAM, and SSD so they run on everyday Macs and PCs. Works on Apple Silicon, NVIDIA, AMD, Intel, or just a CPU.",
+       "url": "https://github.com/magnitudedev/magnitude",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-11/magnitudedev/magnitude"
+      }
+     ]
+    },
+    {
+     "headline": "gpui, a GPU-accelerated Rust UI framework, draws attention on GitHub Trending",
+     "summary": "The gpui framework from Zed Industries gained about 948 stars today on GitHub Trending. It is an open-source Rust UI framework that mixes immediate and retained rendering modes.",
+     "why": "Teams weighing Rust for desktop or editor-style interfaces may find a new option worth evaluating.",
+     "sources": [
+      {
+       "title": "zed-industries/gpui: A GPU-accelerated, open-source UI framework for Rust that combines immediate and retained modes. 🚀",
+       "url": "https://github.com/zed-industries/gpui",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-11/zed-industries/gpui"
+      }
+     ]
+    },
+    {
+     "headline": "LangBot brings AI agents into chat platforms and trends on GitHub",
+     "summary": "The Python project LangBot, which runs AI agents across chat apps such as Discord, Slack, Telegram and several Chinese enterprise platforms, gained about 832 stars today. It includes workflow orchestration, knowledge bases and a plugin system.",
+     "why": "Shipping agents into the chat tools employees already use raises integration and governance questions for engineering leaders.",
+     "sources": [
+      {
+       "title": "langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / Matrix e.g. ",
+       "url": "https://github.com/langbot-app/LangBot",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-11/langbot-app/LangBot"
+      }
+     ]
+    },
+    {
+     "headline": "context-mode plugin claims 99% smaller tool output for coding agents",
+     "summary": "The open-source context-mode plugin, which works with Claude Code, Codex and others, gained about 438 stars today. It keeps tool output out of the agent's context window using a sandbox and SQLite full-text search, and claims 99% fewer bytes in context. The claim is the project's own.",
+     "why": "Managing context size is a practical cost and reliability issue for teams using coding agents heavily.",
+     "sources": [
+      {
+       "title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,",
+       "url": "https://github.com/mksglu/context-mode",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-11/mksglu/context-mode"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
