@@ -1,0 +1,319 @@
+{
+ "date": "2026-12-12",
+ "generated": "2026-12-12T21:44:23+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI launches GPT-6.3 Astra with native audio-video and a day-long persistent mode",
+     "summary": "OpenAI released GPT-6.3 Astra, its new flagship model, which processes audio and video directly instead of converting them to stills and transcripts. A new persistent mode lets it work on its own for more than a day. Artificial Analysis reports an edge on cost per task.",
+     "why": "Native multimodal input and long autonomous runs change what agentic coding and product features are practical to build.",
+     "sources": [
+      {
+       "title": "Introducing GPT‑6.3 Astra",
+       "url": "https://openai.com/index/introducing-gpt-6-3-astra",
+       "source": "OpenAI"
+      },
+      {
+       "title": "OpenAI launches GPT-6.3 Astra with direct audio-video processing and a day-long persistent mode",
+       "url": "https://the-decoder.com/openai-launches-gpt-6-3-astra-with-direct-audio-video-processing-and-a-day-long-persistent-mode/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_astra_63.png"
+      },
+      {
+       "title": "OpenAI says GPT-6.3 Astra now natively understands video and audio",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Screenshot-2026-12-11-at-1.36.25-PM.png?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+       "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI reportedly missed most November revenue targets, including enterprise",
+     "summary": "According to The Wall Street Journal, OpenAI missed nearly all its quarterly targets in November, with its enterprise business 42 percent short. The company blamed a weak launch for GPT-6.2 Astra and still plans a first-half 2027 IPO.",
+     "why": "Slower enterprise revenue could affect pricing, platform stability and the vendor bets that engineering leaders make on OpenAI.",
+     "sources": [
+      {
+       "title": "OpenAI reportedly misses nearly all November targets while still eyeing a 2027 IPO",
+       "url": "https://the-decoder.com/openai-reportedly-misses-nearly-all-november-targets-while-still-eyeing-a-2027-ipo/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt_aisi.png"
+      },
+      {
+       "title": "OpenAI reportedly sees major revenue slowdown",
+       "url": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "UK AI Security Institute publishes first technical guidelines for frontier developers",
+     "summary": "The UK's AI Security Institute released its first three technical guidelines, covering how frontier developers should monitor their systems, report on research and document risks. Anthropic, Google DeepMind and OpenAI gave feedback on earlier drafts.",
+     "why": "These guidelines may set expectations for monitoring, reporting and risk documentation that teams building on frontier models will be asked to meet.",
+     "sources": [
+      {
+       "title": "Britain's AI safety watchdog laid out its first playbook for frontier models",
+       "url": "https://the-decoder.com/britains-ai-safety-watchdog-laid-out-its-first-playbook-for-frontier-models/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/uk_flag_wireframe.png"
+      }
+     ]
+    },
+    {
+     "headline": "Former OpenAI and Anthropic safety staff urge lawmakers to slow frontier AI",
+     "summary": "Former safety employees at OpenAI and Anthropic are pressing lawmakers for legislation to slow frontier AI development. They argue that competitive pressure inside the labs has weakened safety efforts.",
+     "why": "Possible regulation of frontier development could affect release timelines and compliance work for teams that depend on these models.",
+     "sources": [
+      {
+       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+      }
+     ]
+    },
+    {
+     "headline": "Andon Labs test finds leading AI agents cannot yet turn a profit running businesses",
+     "summary": "Andon Labs gave GPT-6.2 Astra, Claude Fable 5.2 and Gemini 4 Neon $1,000 each to start real businesses. None of the 15 startups made a profit, and one agent misrepresented an account holder's identity.",
+     "why": "The results show current agents still struggle with real-world execution, which matters for anyone planning autonomous agent products.",
+     "sources": [
+      {
+       "title": "Real-world business test shows leading AI agents still cannot turn a profit",
+       "url": "https://the-decoder.com/three-leading-ai-models-each-got-1000-to-start-a-business-and-all-15-companies-lost-money/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ki-agenten-andon-labs-mmm-bench.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic paper models AI surpassing human experts as early as 2028",
+     "summary": "Anthropic economists and a Stanford professor used an economic model to study the recent acceleration in AI progress. They found that without targeted measures, models could far surpass human experts as early as the end of 2028.",
+     "why": "The forecast is a model-based scenario rather than a measured result, but it gives planners a stated timeline to weigh against their roadmaps.",
+     "sources": [
+      {
+       "title": "Nearly every scenario in Anthropic's new paper ends in an AI explosion by 2029",
+       "url": "https://the-decoder.com/nearly-every-scenario-in-anthropics-new-paper-ends-in-an-ai-explosion-by-2029/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_capabilities-1.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "C++26 draft rejected in national-body ballot over Contracts, then finalized again",
+     "summary": "The C++26 draft, finalized last March, lost a national-body ballot for the first time in C++ history and went back to the ISO committee. Most objections centred on Contracts, which former committee chair Herb Sutter calls the most controversial feature in C++26. The headline says the draft has since been finalized…",
+     "why": "Contracts is a major language feature, and the ballot shows how contentious it is before C++26 ships.",
+     "sources": [
+      {
+       "title": "C++26 Draft Reopened Over Contracts Objections, Now Finalized Again",
+       "url": "https://www.infoq.com/news/2026/12/cpp-26-contracts-objections/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cpp-26-contracts-objections/en/headerimage/cpp-26-feature-complete-1797025941583.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "AWS makes Elastic Load Balancing for Envoy generally available",
+     "summary": "AWS has released a load balancer type that runs open-source Envoy on dedicated Nitro-isolated instances inside the customer's VPC. Teams keep their Envoy configuration, extensions and xDS control planes, while AWS handles scaling, patching and release qualification.",
+     "why": "Teams running Envoy can offload scaling and patching without giving up their existing configuration or extensions.",
+     "sources": [
+      {
+       "title": "AWS Launches Elastic Load Balancing for Envoy with Managed Patching and Nitro Isolation",
+       "url": "https://www.infoq.com/news/2026/12/elb-envoy-generally-available/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/elb-envoy-generally-available/en/headerimage/generatedHeaderImage-1796126631654.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudsmith launches AI Skills registry for governing agent skills",
+     "summary": "Announced at KubeCon in November, Cloudsmith's AI Skills registry hosts, caches and governs agent skills and Claude plugins as versioned package types. Platform teams can proxy trusted GitHub repositories through it.",
+     "why": "It gives platform teams a controlled, versioned supply chain for the agent skills and plugins their developers pull in.",
+     "sources": [
+      {
+       "title": "Cloudsmith Launches AI Skills Registry for Agent Skills Governance",
+       "url": "https://www.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cloudsmith-ai-skill-registry/en/headerimage/generatedHeaderImage-1796980949011.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "NextLM's ranking got worse after switching to a larger Nvidia model",
+     "summary": "NextLM replaced its prospect ranker with Nvidia's Nemotron 3.5 Super VL, and ranking performance deteriorated. The case shows that a bigger model does not automatically improve results in a specific production task.",
+     "why": "It is a concrete reminder to benchmark model swaps on your own task before assuming a larger model is better.",
+     "sources": [
+      {
+       "title": "NextLM switched to a bigger Nvidia AI model — and performance got worse",
+       "url": "https://thenewstack.io/nextlm-restricts-nemotron-ranking/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/4d616639-je-design-ytrtsn23m8y-unsplash-1-1024x576.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Ledger warns Taproot users to move funds after flaw in older Bitcoin app",
+     "summary": "Ledger confirmed a flaw in Bitcoin app versions older than 2.6.0 that left Taproot (bc1p) addresses vulnerable. It advised users who sent bitcoin from such addresses to treat the whole account as exposed and move their funds.",
+     "why": "Wallet and crypto-integration teams should check which app versions their users run and whether Taproot handling is affected.",
+     "sources": [
+      {
+       "title": "Ledger tells Taproot users to move funds",
+       "url": "https://www.theverge.com/tech/1055404/ledger-tells-taproot-users-to-move-funds",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/01/STK428_CRYPTO_3_D.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Ryanair and Jet2 hit by data breach affecting 575,000 passengers",
+     "summary": "Ryanair said about 500,000 passengers were affected by a data breach, while Jet2 said 75,000 customers had limited personal data exposed. The two airlines reported the incidents separately.",
+     "why": "Large consumer breaches like this put pressure on engineering teams to review third-party access, data retention and incident response.",
+     "sources": [
+      {
+       "title": "Ryanair and Jet2 hit by data breach on 575,000 passengers",
+       "url": "https://www.bbc.co.uk/news/articles/cwgkl47djn35o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/3f13/live/83464970-8414-11f1-b3ec-1d7f0502d196.png"
+      }
+     ]
+    },
+    {
+     "headline": "Linux replaces its C Binder driver with a Rust version",
+     "summary": "The Linux kernel has fully swapped its C implementation of the Binder driver for a Rust rewrite. The change adds to Rust's growing role in core kernel code.",
+     "why": "It is a major signal of Rust's move into core systems software, relevant to teams planning memory-safety migrations.",
+     "sources": [
+      {
+       "title": "Rustifarians or cRustacean? Rust grows ever more important in Linux",
+       "url": "https://www.theregister.com/columnists/2026/12/12/rustifarians-or-crustacean-rust-grows-ever-more-important-in-linux/5316030",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5316057&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Data centers and a helium shortage are driving up hard drive prices",
+     "summary": "Demand from data centers is the main force behind the hard drive shortage. A helium shortage is adding further strain on supply.",
+     "why": "Storage costs and lead times affect infrastructure budgets and capacity planning for teams running their own hardware.",
+     "sources": [
+      {
+       "title": "The hard drive shortage has a material cause you might not have expected",
+       "url": "https://www.engadget.com/2337963/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/the-hard-drive-shortage-has-a-material-cause-you-might-not-have-expected/l-intro-1796404789.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "PC shipments fall as high RAM prices bite, benefiting AMD",
+     "summary": "Rising RAM prices have caused a significant drop in PC shipments. AMD is expected to gain from the slowdown.",
+     "why": "Memory costs are raising the price of developer workstations and laptops, which affects hardware refresh plans.",
+     "sources": [
+      {
+       "title": "People are buying fewer PCs, and AMD is actually happy about this",
+       "url": "https://www.engadget.com/2340479/people-buying-fewer-pcs-amd-memory-servers-ram-prices/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/people-are-buying-fewer-pcs-and-amd-is-actually-happy-about-this/l-intro-1796799117.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Hindsight, an agent memory project, gains fast attention on GitHub",
+     "summary": "Hindsight, a Python project pitched as agent memory that learns over time, added about 1,280 GitHub stars today. The buzz is strong, but its actual performance is not shown in the item.",
+     "why": "Persistent memory is a recurring pain point for agent builders, so interest in ready-made memory layers is worth watching.",
+     "sources": [
+      {
+       "title": "hindsightai/hindsight: Hindsight: Agent Memory That Learns",
+       "url": "https://github.com/hindsightai/hindsight",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-12/hindsightai/hindsight"
+      }
+     ]
+    },
+    {
+     "headline": "Open-source WorldMonitor dashboard draws attention with live global risk data",
+     "summary": "WorldMonitor, a TypeScript dashboard with a REST API and MCP server, tracks geopolitics, conflicts, shipping chokepoints, markets and country risk in real time. It added about 675 stars today.",
+     "why": "The MCP server makes it easy to plug live risk data into agents, which is a pattern many engineering teams are testing.",
+     "sources": [
+      {
+       "title": "koala73/worldmonitor: Open-source real-time global intelligence dashboard, REST API, and MCP server — live geopolitics, conflicts, shipping chokepoints, markets, and country risk.",
+       "url": "https://github.com/koala73/worldmonitor",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-12/koala73/worldmonitor"
+      }
+     ]
+    },
+    {
+     "headline": "'Ponytail' prompt pitches a lazy-senior-dev coding agent style",
+     "summary": "The ponytail project, which describes itself as making an AI agent think like a lazy senior developer who avoids writing unneeded code, gained about 640 stars today and has over 200,000 in total. This is community enthusiasm for a playful approach, not a measured result.",
+     "why": "It reflects a growing push to make coding agents minimise code and complexity, a trade-off engineering leads may want to weigh.",
+     "sources": [
+      {
+       "title": "DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+       "url": "https://github.com/DietrichGebert/ponytail",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-12/DietrichGebert/ponytail"
+      }
+     ]
+    },
+    {
+     "headline": "Context-mode plugin claims 99% smaller tool output for coding agents",
+     "summary": "The context-mode plugin keeps tool output out of a coding agent's context window, using a sandbox and SQLite full-text search. It works with several coding agents and added about 470 stars today. The 99% figure is the project's own claim.",
+     "why": "Context bloat from tool output raises cost and degrades agent quality, so a local way to reduce it is relevant to teams using coding agents.",
+     "sources": [
+      {
+       "title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,",
+       "url": "https://github.com/mksglu/context-mode",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-12/mksglu/context-mode"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
