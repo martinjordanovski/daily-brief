@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 13 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-13</link>
+    <guid isPermaLink="false">daily-brief-2026-12-13</guid>
+    <pubDate>Sun, 13 Dec 2026 20:56:03 +0100</pubDate>
+    <description>Anthropic survey finds Claude users worry about over-reliance on AI: Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 raised AI dependence without being asked, and 62 percent of them said they had seen excessive reliance in themselves or others.
+
+DuckLabs unveils DuckDB Scales for running DuckDB queries across many nodes: DuckLabs has released DuckDB Scales, an extension that lets one analytical query run across many DuckDB nodes while keeping the SQL dialect. It is in preview on Amazon Athena, and an open-source release is planned for the first half of 2027.
+
+Hacker News debates compile-time memory safety for C and C++: A widely discussed Hacker News post presents an approach to memory safety for C and C++ that is checked at compile time rather than at runtime. The thread drew over 300 points and more than 200 comments.</description>
+  </item>
+  <item>
     <title>Daily brief, 12 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-12</link>
     <guid isPermaLink="false">daily-brief-2026-12-12</guid>

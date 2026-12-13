@@ -1,0 +1,236 @@
+{
+ "date": "2026-12-13",
+ "generated": "2026-12-13T20:56:03+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic survey finds Claude users worry about over-reliance on AI",
+     "summary": "Anthropic surveyed nearly 500,000 Claude users in 180 countries. About 215,000 raised AI dependence without being asked, and 62 percent of them said they had seen excessive reliance in themselves or others.",
+     "why": "Teams rolling out AI tools may need to plan for user concern about skill erosion and over-reliance, not just adoption.",
+     "sources": [
+      {
+       "title": "Claude users’ biggest request is AI safety",
+       "url": "https://techcrunch.com/2026/12/13/claude-users-biggest-request-is-ai-safety/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "People worry they'll forget how to think for themselves, Anthropic survey finds",
+       "url": "https://the-decoder.com/people-worry-theyll-forget-how-to-think-for-themselves-anthropic-survey-finds/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/anthropic_claude_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's Codex Persistent Mode keeps agents working on multistep tasks",
+     "summary": "OpenAI described Codex's Persistent Mode, which lets GPT-6.3 Astra keep refining multistep projects such as app migrations without repeated prompts. It uses no tokens in a \"Resting\" state, but users may reach usage limits sooner on some tasks.",
+     "why": "Long-running autonomous coding agents change how teams budget usage and monitor work done without a human in the loop.",
+     "sources": [
+      {
+       "title": "OpenAI details Codex's Persistent Mode for keeping GPT-6.3 Astra working without repeated prompts",
+       "url": "https://the-decoder.com/openai-details-codexs-persistent-mode-for-keeping-gpt-6-3-astra-working-without-repeated-prompts/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
+      }
+     ]
+    },
+    {
+     "headline": "Nvidia's Nanolize rebuilds open-source projects with far less code",
+     "summary": "Nvidia Research introduced Nanolize, which uses AI agents to rebuild open-source projects with 45 to 59 percent less code on average while keeping functionality. A firewall keeps the coding agent separate from the agent that designs the tests, so the AI cannot game them.",
+     "why": "It offers a concrete method for reducing codebase bloat and a separation pattern for keeping AI-written tests trustworthy.",
+     "sources": [
+      {
+       "title": "Nvidia's Nanolize uses AI agents to rebuild bloated codebases from scratch",
+       "url": "https://the-decoder.com/nvidias-nanolize-uses-ai-agents-to-rebuild-bloated-codebases-from-scratch/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/08/nvidia_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's proposed extended Riemann hypothesis proof draws expert scepticism",
+     "summary": "OpenAI released 12 math manuscripts, including a roughly 150-page proposed proof of the extended Riemann hypothesis. Math professor Abhishek Saha said it reads like a dream bearing little resemblance to recognisable human mathematics.",
+     "why": "It shows the gap between AI-generated technical claims and expert verification, a lesson for anyone relying on AI output in critical work.",
+     "sources": [
+      {
+       "title": "Math professor calls OpenAI's new extended Riemann hypothesis proof \"a psychedelic dream conjured up by a superhuman AI\"",
+       "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/09/openai_math_solutions.png"
+      }
+     ]
+    },
+    {
+     "headline": "Stanford study applies management research to AI agent teams",
+     "summary": "Stanford researchers designed an agent system around organisational research principles. It solved 78 percent of a set of difficult math problems, compared with 35 percent for agents working alone, though it cost nearly three times as much.",
+     "why": "It suggests coordination structure can matter as much as model capability, but the higher cost has to be weighed.",
+     "sources": [
+      {
+       "title": "How decades of human management research could guide the design of AI agent teams",
+       "url": "https://the-decoder.com/how-decades-of-human-management-research-could-guide-the-design-of-ai-agent-teams/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/agent-management-science.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Former OpenAI and Anthropic safety staff push lawmakers to slow frontier AI",
+     "summary": "Former safety employees from OpenAI and Anthropic are pressing for legislation to slow frontier AI development. They argue competitive pressure inside the labs has undermined safety efforts.",
+     "why": "Possible regulation of frontier development could affect release timelines and compliance work for teams building on these models.",
+     "sources": [
+      {
+       "title": "Ex-OpenAI and Anthropic safety insiders turn to lawmakers to rein in former employers",
+       "url": "https://techcrunch.com/2026/12/12/ex-openai-and-anthropic-safety-insiders-turn-to-lawmakers-to-rein-in-former-employers/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2024/08/GettyImages-950173010.jpg?resize=1200,861"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "DuckLabs unveils DuckDB Scales for running DuckDB queries across many nodes",
+     "summary": "DuckLabs has released DuckDB Scales, an extension that lets one analytical query run across many DuckDB nodes while keeping the SQL dialect. It is in preview on Amazon Athena, and an open-source release is planned for the first half of 2027.",
+     "why": "It offers a way to scale DuckDB beyond a single machine without rewriting queries, which matters for teams weighing distributed analytics stacks.",
+     "sources": [
+      {
+       "title": "DuckLabs Extends DuckDB Across Many Nodes with DuckDB Scales",
+       "url": "https://www.infoq.com/news/2026/12/ducklabs-db-scales/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/ducklabs-db-scales/en/headerimage/generatedHeaderImage-1797176400447.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AWS reports CloudFront handled GTA VI launch traffic surge",
+     "summary": "AWS said CloudFront delivered large parts of the 200+ GB GTA VI download, with combined game download and video traffic on Twitch and Amazon IVS peaking at 122 Tbps. Download traffic reached 4.1 times its normal daily peak, and edge cache hit ratios stayed at 98.4%.",
+     "why": "It shows how CDN caching performs under extreme launch-day demand, a useful reference for capacity planning and delivery architecture.",
+     "sources": [
+      {
+       "title": "Amazon CloudFront Saw a 4x Traffic Surge During GTA VI Launch",
+       "url": "https://www.infoq.com/news/2026/12/cloudfront-gta-vi-launch/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cloudfront-gta-vi-launch/en/headerimage/generatedHeaderImage-1796108745258.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Hacker News debates compile-time memory safety for C and C++",
+     "summary": "A widely discussed Hacker News post presents an approach to memory safety for C and C++ that is checked at compile time rather than at runtime. The thread drew over 300 points and more than 200 comments.",
+     "why": "Compile-time memory safety checks could reduce a major class of bugs in C and C++ codebases without rewriting them in other languages.",
+     "sources": [
+      {
+       "title": "Memory safe C and C++, checked at compile time",
+       "url": "https://safe-c-project.github.io/",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Cloudflare's security-audit skill for coding agents trends on GitHub",
+     "summary": "Cloudflare's open-source skill for coding agents runs multi-phase security audits and outputs machine-readable findings that are verified independently. It gained about 1,400 GitHub stars today.",
+     "why": "Teams adopting coding agents may want audit steps built into their workflows, though star counts show interest rather than proven security value.",
+     "sources": [
+      {
+       "title": "cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+       "url": "https://github.com/cloudflare/security-audit-skill",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-13/cloudflare/security-audit-skill"
+      }
+     ]
+    },
+    {
+     "headline": "Context-mode plugin cuts coding agent context use by reported 99%",
+     "summary": "A free local plugin for coding agents such as Claude Code and Codex keeps tool output out of the context window, using a sandbox and SQLite FTS5 search. It gained about 1,300 stars today; the 99% figure is the project's own claim.",
+     "why": "Context limits and token costs are a practical constraint for agent workflows, so a tool that reduces them is drawing attention.",
+     "sources": [
+      {
+       "title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,",
+       "url": "https://github.com/mksglu/context-mode",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-13/mksglu/context-mode"
+      }
+     ]
+    },
+    {
+     "headline": "Ponytail prompt pushes AI agents toward writing less code",
+     "summary": "Ponytail is a project that tries to make an AI agent behave like a lazy senior developer, favouring code that is never written. It gained about 1,100 stars today.",
+     "why": "It reflects a growing interest in steering agents toward minimal, maintainable changes, though its real effect on code quality is untested.",
+     "sources": [
+      {
+       "title": "DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+       "url": "https://github.com/DietrichGebert/ponytail",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-13/DietrichGebert/ponytail"
+      }
+     ]
+    },
+    {
+     "headline": "Community fork ARTEX offers self-hosted AI penetration testing",
+     "summary": "ARTEX is an AI-driven autonomous penetration testing system that is self-hosted, model-agnostic and produces evidence-backed findings. This community continuation of an earlier project is under AGPL-3.0 and gained about 1,100 stars today.",
+     "why": "Security teams may look at AI-driven testing tools, but output quality and reliability still need independent evaluation.",
+     "sources": [
+      {
+       "title": "BaaRai/ARTEX: ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AGPL-3.0.",
+       "url": "https://github.com/BaaRai/ARTEX",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-13/BaaRai/ARTEX"
+      }
+     ]
+    },
+    {
+     "headline": "LangBot brings AI agents into chat platforms such as Slack and Telegram",
+     "summary": "LangBot is an open-source project for building AI agents that work inside many chat apps, including Discord, Slack, Telegram, WeChat and Feishu. It includes workflow orchestration, knowledge bases and a plugin system, and gained about 900 stars today.",
+     "why": "Teams building internal assistants may find a single bot framework across chat platforms useful, though it is popularity rather than proven adoption.",
+     "sources": [
+      {
+       "title": "langbot-app/LangBot: AI agents that work in your chats - 让 AI 在对话里干活 / Workflow、Agent、知识库编排、插件系统 / Bots for Discord / Slack / LINE / Telegram / WeChat(企业微信, 企微智能机器人, 公众号) / 飞书 / 钉钉 / QQ / WhatsApp / M",
+       "url": "https://github.com/langbot-app/LangBot",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-13/langbot-app/LangBot"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
