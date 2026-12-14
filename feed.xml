@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 14 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-14</link>
+    <guid isPermaLink="false">daily-brief-2026-12-14</guid>
+    <pubDate>Mon, 14 Dec 2026 23:38:59 +0100</pubDate>
+    <description>OpenAI launches Skydive, letting ChatGPT operate a Mac from a live screen feed: OpenAI's Skydive upgrade to the ChatGPT macOS app lets the model watch a live video feed of the screen instead of single screenshots, and users can give typed or voice instructions. OpenAI says it runs on its new GPT-6.1 Terra model and works much faster than before.
+
+Microsoft open-sources a Bash-only AI agent that outscores Claude Code and Codex: Microsoft has released an open-source coding agent that uses only Bash and reportedly scores higher than Claude Code and Codex on benchmarks. Its design challenges heavier agent harnesses in favour of a leaner setup.
+
+Windows flaw NemesIIS exploited against US government sites and agencies: Attackers using the ARTEX toolkit and a NemesIIS flaw in Microsoft web servers reportedly reached SYSTEM-level control within 13 hours and targeted agencies including NASA and the DOE. Researchers say hundreds of exposed systems are at risk.</description>
+  </item>
+  <item>
     <title>Daily brief, 13 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-13</link>
     <guid isPermaLink="false">daily-brief-2026-12-13</guid>

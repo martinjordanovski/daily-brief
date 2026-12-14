@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-13T20:56:06+01:00",
+ "updated": "2026-12-14T23:39:01+01:00",
  "youtube": {
   "profile": "https://www.youtube.com/@martin.jordanovski",
   "top": [
@@ -18,7 +18,7 @@
    {
     "id": "J7snn5Br4vI",
     "title": "AI Agent Leaked Every Email (via MCP), and How to Fix It.",
-    "views": 821,
+    "views": 823,
     "published": "2026-11-06"
    },
    {
@@ -30,16 +30,16 @@
   ],
   "newest": [
    {
-    "id": "hO8WE8zghU0",
-    "title": "\"Significant Threat\" or \"Not Yet\"? The NSA Said Both. | Hype Hope Nope",
-    "views": 20,
-    "published": "2026-12-07"
+    "id": "pvAtbIH4x2Y",
+    "title": "Everybody Wants the Keys to AI. Nobody Can Pass the Background Check | Hype Hope Nope EP02",
+    "views": 8,
+    "published": "2026-12-14"
    },
    {
-    "id": "fIws0lbpHKI",
-    "title": "The most useful sentence at work right now",
-    "views": 145,
-    "published": "2026-12-06"
+    "id": "hO8WE8zghU0",
+    "title": "\"Significant Threat\" or \"Not Yet\"? The NSA Said Both. | Hype Hope Nope",
+    "views": 21,
+    "published": "2026-12-07"
    }
   ]
  },
@@ -70,16 +70,16 @@
   ],
   "newest": [
    {
+    "url": "https://medium.com/@martin.jordanovski/everyone-is-building-ai-coding-agents-the-real-battle-is-orchestration-6f6c9c665238",
+    "title": "Everyone Is Building AI Coding Agents. The Real Battle Is Orchestration.",
+    "published": "2026-12-14",
+    "image": "https://cdn-images-1.medium.com/max/1024/1*dcPHfB8d06WVkx6dUy75Zg.png"
+   },
+   {
     "url": "https://medium.com/@martin.jordanovski/archify-vs-graphify-vs-understand-anything-vs-codebase-memory-mcp-four-bets-on-understanding-code-88703e8ad3f5",
     "title": "Archify vs Graphify vs Understand-Anything vs codebase-memory-mcp: Four Bets on Understanding Code…",
     "published": "2026-11-19",
     "image": "https://cdn-images-1.medium.com/max/1024/1*mExBv6MEMLUf-wsQs8pjag.png"
-   },
-   {
-    "url": "https://medium.com/@martin.jordanovski/ai-measurement-are-we-optimizing-what-we-can-count-instead-of-what-we-deliver-5174db36aae2",
-    "title": "AI Measurement: Are We Optimizing What We Can Count Instead of What We Deliver?",
-    "published": "2026-11-15",
-    "image": "https://cdn-images-1.medium.com/max/1024/1*aeorPQaSaJPQDqe3bIkTmg.png"
    }
   ],
   "top_label": "Most read"

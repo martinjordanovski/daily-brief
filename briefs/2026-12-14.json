@@ -1,0 +1,589 @@
+{
+ "date": "2026-12-14",
+ "generated": "2026-12-14T23:38:59+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": true,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI launches Skydive, letting ChatGPT operate a Mac from a live screen feed",
+     "summary": "OpenAI's Skydive upgrade to the ChatGPT macOS app lets the model watch a live video feed of the screen instead of single screenshots, and users can give typed or voice instructions. OpenAI says it runs on its new GPT-6.1 Terra model and works much faster than before.",
+     "why": "Continuous screen observation could change how desktop automation and computer-use agents are built and tested.",
+     "sources": [
+      {
+       "title": "OpenAI launches Skydive to let ChatGPT control computers via live video",
+       "url": "https://the-decoder.com/openai-launches-skydive-to-let-chatgpt-control-computers-via-live-video/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_skydive.png"
+      },
+      {
+       "title": "OpenAI’s Skydive offers high-speed voice-controlled computer use",
+       "url": "https://techcrunch.com/2026/12/14/openais-skydive-offers-high-speed-voice-controlled-computer-use/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "OpenAI claims ChatGPT will use your computer faster than you can with Skydive",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1055846/openai-skydive-chatgpt-computer-use",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Titlecard.png?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Meet Skydive",
+       "url": "https://openai.com/index/meet-skydive",
+       "source": "OpenAI"
+      }
+     ]
+    },
+    {
+     "headline": "Google rolls out a free Gemini agent in four countries",
+     "summary": "Google's Gemini agent combines questions, planning and background tasks in one ongoing chat, connects to Google apps and sends daily check-ins. It launches first in the U.S., Canada, Australia and South Korea, across mobile, web, macOS and Windows, alongside Google's Gemini 4 Live.",
+     "why": "Proactive agents that run background tasks across apps raise the bar for assistant integrations and product design.",
+     "sources": [
+      {
+       "title": "Google's new Gemini agent and Gemini 4 Live turn AI into an autonomous assistant",
+       "url": "https://the-decoder.com/googles-new-gemini-agent-and-gemini-4-live-turn-ai-into-an-autonomous-assistant/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_agent.png"
+      },
+      {
+       "title": "Google’s new Gemini agent takes on Muse and Instinct",
+       "url": "https://techcrunch.com/2026/12/14/googles-new-gemini-agent-takes-on-muse-and-instinct/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "The free Gemini Agent begins rolling out in Gemini app today",
+       "url": "https://arstechnica.com/ai/2026/12/the-free-gemini-agent-begins-rolling-out-in-gemini-app-today/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-1-1152x648.jpg"
+      },
+      {
+       "title": "Gemini Agent",
+       "url": "https://gemini.google/overview/agent/",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "DeepSeek updates V4.1-Flash with parallel tool calls and wider computer control",
+     "summary": "DeepSeek's V4.1-Flash-1214 update adds parallel tool calls, which it says let agents finish tasks faster, and expands computer control. Benchmark scores rose sharply, but the model still trails leading proprietary models by a wide margin, and DeepSeek's prices stay low.",
+     "why": "Cheap open-weight models with better agent tooling make lower-cost agent workflows more practical for engineering teams.",
+     "sources": [
+      {
+       "title": "DeepSeek's V4.1-Flash-1214 update speeds up agents with parallel tool calls and expanded computer control",
+       "url": "https://the-decoder.com/deepseeks-v4-1-flash-1214-update-speeds-up-agents-with-parallel-tool-calls-and-expanded-computer-control/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/06/deepseek_red_whale.png"
+      },
+      {
+       "title": "DeepSeek-v4.1-Flash-1214",
+       "url": "https://api-docs.deepseek.com/zh-cn/updates/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "DeepSeek v4.1 Flash 1214 after an hour of use",
+       "url": "https://openrouter.ai/deepseek/deepseek-v4.1-flash-1214",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI folds its separate Work agent mode into regular ChatGPT chats",
+     "summary": "OpenAI has dropped its standalone Work mode and moved agent features into ordinary ChatGPT conversations. For complex tasks, ChatGPT switches to a higher reasoning level automatically or offers to, and ChatGPT and Codex will now share one token allowance.",
+     "why": "A shared allowance across ChatGPT and Codex changes how teams budget usage and how coding agents are billed.",
+     "sources": [
+      {
+       "title": "OpenAI is folding ChatGPT's \"Work\" agent mode into regular chat",
+       "url": "https://the-decoder.com/openai-is-folding-chatgpts-work-agent-mode-into-regular-chatopenai-merges-chatgpts-work-agent-features-into-regular-chat/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_chatgpt-3.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI and Anthropic restrict cryptography features under NSA pressure",
+     "summary": "After AI-powered attacks on widely used encryption came to light, OpenAI and Anthropic are blocking cryptography-related features in their models, according to reports, under pressure from the NSA. Cryptographer Paul Grubbs argues the filters also block legitimate research and give government agencies an advantage.",
+     "why": "Model-level filters on security topics may limit defensive research and change what developers can build with these tools.",
+     "sources": [
+      {
+       "title": "Blocking AI from cryptography research could backfire on cybersecurity, expert argues",
+       "url": "https://the-decoder.com/blocking-ai-from-cryptography-research-could-backfire-on-cybersecurity-expert-argues/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/cryptography_research_risk.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Apple delays Siri Recap and Live Rewind features",
+     "summary": "Apple says it is delaying the public release of Siri Recap and Live Rewind while it refines them and responds to feedback. The features would have let Apple Watch Series 12 and Ultra 4 listen continuously.",
+     "why": "The delay shows how hard privacy and always-listening AI features are to ship, which affects teams building on-device AI.",
+     "sources": [
+      {
+       "title": "Apple is delaying Siri Recap and Live Rewind",
+       "url": "https://www.theverge.com/news/1055729/apple-is-delaying-siri-recap-and-live-rewind",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/268874_siri_recaps_AKrales_0070.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Apple says Siri Recap and Live Rewind won’t ship with its latest software update",
+       "url": "https://techcrunch.com/2026/12/14/apple-says-siri-recap-and-live-rewind-wont-ship-with-its-latest-software-update/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Microsoft open-sources a Bash-only AI agent that outscores Claude Code and Codex",
+     "summary": "Microsoft has released an open-source coding agent that uses only Bash and reportedly scores higher than Claude Code and Codex on benchmarks. Its design challenges heavier agent harnesses in favour of a leaner setup.",
+     "why": "It challenges the assumption that complex agent harnesses are needed, which affects how teams choose and build coding agents.",
+     "sources": [
+      {
+       "title": "“Mainstream harnesses have grown heavy”: Microsoft open-sourced a Bash-only agent that outscores Claude Code and Codex",
+       "url": "https://thenewstack.io/microsoft-freehand-agent-harness/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/d0a377ca-landscape-illustration-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "AWS open-sources a framework for controlling AI agent token costs",
+     "summary": "AWS has open-sourced the Agent Tokenomics Framework, a reference implementation for limiting the token spend of multi-agent applications on Amazon Bedrock AgentCore.",
+     "why": "Token costs of multi-agent systems are a growing budget concern, and this gives teams a starting point for managing them.",
+     "sources": [
+      {
+       "title": "AWS Open-Sources Tokenomics Framework to Control AI Agent Costs",
+       "url": "https://www.infoq.com/news/2026/12/aws-tokenomics-agent/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/aws-tokenomics-agent/en/headerimage/generatedHeaderImage-1797261966031.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare extends targeted DNS builds and cuts Zone Builder memory use by 85%",
+     "summary": "Cloudflare applied targeted DNS builds to some zone-setting changes and merged queued work into a single scheduler. The company reports an 85% reduction in peak Zone Builder memory use.",
+     "why": "It shows how reducing build scope and consolidating schedulers can cut both delay and memory in large infrastructure systems.",
+     "sources": [
+      {
+       "title": "Cloudflare Cuts DNS Build Delay and Memory Use with Targeted Zone Builds",
+       "url": "https://www.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cloudflare-targeted-dns-builds/en/headerimage/header-1797195636161.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "Netflix previews ja, a terminal toolchain for Java modules, Maven and Gradle",
+     "summary": "Netflix has previewed ja, a terminal toolchain for JDK 25+ that works with Java module, Maven and Gradle projects. It bundles tools for dependency resolution, formatting, symbol search and documentation, and is aimed at developers and coding agents.",
+     "why": "A single command-line toolchain across build systems could simplify daily Java work and make it easier for agents to operate on projects.",
+     "sources": [
+      {
+       "title": "Netflix Previews ja, a Terminal Development Environment for Java Modules, Maven, and Gradle",
+       "url": "https://www.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/netflix-ja-java-module-toolchain/en/headerimage/generatedHeaderImage-1796593732877.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Lyft extends production load testing to payment services with a fake provider",
+     "summary": "Lyft built a fake payment provider that simulates processor failures, retries and payment scenarios. Simulated riders can now test new workflows in production without real transactions, and the team plans record-and-replay support.",
+     "why": "Testing payment failure paths safely in production is a practical approach for teams whose money flows cannot tolerate real-world experiments.",
+     "sources": [
+      {
+       "title": "Lyft Extends Production Load Testing to Payment Services with Fake Provider",
+       "url": "https://www.infoq.com/news/2026/12/lyft-fake-payment-provider/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Windows flaw NemesIIS exploited against US government sites and agencies",
+     "summary": "Attackers using the ARTEX toolkit and a NemesIIS flaw in Microsoft web servers reportedly reached SYSTEM-level control within 13 hours and targeted agencies including NASA and the DOE. Researchers say hundreds of exposed systems are at risk.",
+     "why": "Teams running Microsoft web servers should check exposure and patch quickly, since the flaw is being used in active attacks.",
+     "sources": [
+      {
+       "title": "One of the most critical Windows vulnerabilities ever keeps getting hammered",
+       "url": "https://arstechnica.com/security/2026/12/one-of-the-most-critical-windows-vulnerabilities-ever-keeps-getting-hammered/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2023/09/code-vulnerability-security-1000x648.jpg"
+      },
+      {
+       "title": "Chinese-speaking cyberattackers targeted NASA, DOE, other agencies using ARTEX kit and NemesIIS flaw",
+       "url": "https://www.theregister.com/cyber-crime/2026/12/14/chinese-speaking-cyberattackers-targeted-nasa-doe-other-agencies-using-artex-kit-and-nemesiis-flaw/5316528",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5304691&width=800"
+      },
+      {
+       "title": "A fresh wave of AI-led hacks hit dozens of US government websites",
+       "url": "https://techcrunch.com/2026/12/14/a-fresh-wave-of-ai-led-hacks-hit-dozens-of-u-s-government-websites/",
+       "source": "TechCrunch"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft 365 outage hits Teams, SharePoint and OneDrive, mostly in Europe",
+     "summary": "Microsoft is investigating a service degradation affecting Microsoft 365, including Teams, SharePoint and OneDrive, with most reports coming from Europe. A tooling and permissions problem reportedly delayed automated recovery, and it came a month after a prior Microsoft outage.",
+     "why": "Repeated cloud outages are a reminder to review fallback plans and incident communication for dependencies on Microsoft 365.",
+     "sources": [
+      {
+       "title": "Service Degradation on Microsoft 365",
+       "url": "https://status.cloud.microsoft/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "Microsoft is investigating a new outage affecting Microsoft 365 services, including Teams",
+       "url": "https://techcrunch.com/2026/12/14/microsoft-is-investigating-a-new-outage-affecting-microsoft-365-services-including-teams/",
+       "source": "TechCrunch"
+      },
+      {
+       "title": "A month after declaring \"Code Red,\" Microsoft suffers another outage",
+       "url": "https://arstechnica.com/gadgets/2026/12/microsoft-cloud-reliability-woes-continue-with-11-hour-azure-outage/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Microsoft_Azure_Storage_Racks.png"
+      }
+     ]
+    },
+    {
+     "headline": "HashiCorp's HCP Terraform stays down into a second day",
+     "summary": "HashiCorp's HCP Terraform service is still unavailable after the weekend, drawing significant discussion on Hacker News.",
+     "why": "Teams relying on hosted Terraform runs may be blocked from deploying and should check their recovery options.",
+     "sources": [
+      {
+       "title": "HashiCorp HCP Terraform is still down after the weekend",
+       "url": "https://status.hashicorp.com",
+       "source": "Hacker News",
+       "image": "https://status.hashicorp.com/og-image.png"
+      }
+     ]
+    },
+    {
+     "headline": "Researchers link US vendor's code to zero-day in Predator spyware",
+     "summary": "Researchers say Kryptos Logic, a US cybersecurity firm, supplied code that became the source of a zero-day used by the Predator spyware. The report says the spyware depended on that code.",
+     "why": "It highlights supply-chain risk in security tooling and the need for strict controls over code given to third parties.",
+     "sources": [
+      {
+       "title": "US cybersecurity firm Kryptos Logic provided code which powered Predator spyware",
+       "url": "https://www.lighthousereports.com/investigation/hidden-exploits/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "'Without them, Predator was useless': Researchers finger US vendor as spyware strain's 0-day source",
+       "url": "https://www.theregister.com/security/2026/12/14/without-them-predator-was-useless-researchers-finger-us-vendor-as-spyware-strains-0-day-source/5316424",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=4093990&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "ClickHouse raises $500M at a $25B valuation led by Goldman Sachs",
+     "summary": "ClickHouse, a database startup positioned for AI agents, raised $500 million at a $25 billion valuation, up from $15 billion about a year ago. Goldman Sachs led the round.",
+     "why": "The raise signals strong investor confidence in databases built for agent workloads, which may shape the tools engineers choose.",
+     "sources": [
+      {
+       "title": "ClickHouse raises $500M at $25B valuation from Goldman Sachs",
+       "url": "https://techcrunch.com/2026/12/14/clickhouse-raises-500m-at-25b-valuation-from-goldman-sachs/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/05/Screenshot-2026-05-27-at-5.53.09-AM.png?resize=1200,788"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Ponytail repo trends on GitHub with a 'laziest senior dev' coding-agent prompt",
+     "summary": "The open-source JavaScript project Ponytail, which tells AI coding agents to favour writing less code, gained about 1,300 GitHub stars in one day. The repo's own pitch is the only evidence so far, so its benefits are not yet proven.",
+     "why": "It reflects growing interest in steering coding agents toward minimal, maintainable changes rather than more generated code.",
+     "sources": [
+      {
+       "title": "DietrichGebert/ponytail: Makes your AI agent think like the laziest senior dev in the room. The best code is the code you never wrote.",
+       "url": "https://github.com/DietrichGebert/ponytail",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-14/DietrichGebert/ponytail"
+      }
+     ]
+    },
+    {
+     "headline": "context-mode keeps tool output out of coding-agent context windows",
+     "summary": "The context-mode plugin runs tool output in a sandbox with SQLite FTS5 search so it stays out of the agent's context. It works with Claude Code, Codex and others, and gained about 1,060 GitHub stars in a day. The 99% reduction in context bytes is the project's own claim.",
+     "why": "Context limits and token costs are a practical bottleneck for teams running coding agents on large codebases.",
+     "sources": [
+      {
+       "title": "mksglu/context-mode: Free, local plugin that keeps tool output out of your coding agent's context window. Sandbox and SQLite FTS5 search, 99% fewer bytes in context. Works with Claude Code, Codex, Pi,",
+       "url": "https://github.com/mksglu/context-mode",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-14/mksglu/context-mode"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare publishes an open-source skill for multi-phase security audits",
+     "summary": "Cloudflare released a coding-agent skill that runs security audits in several phases and produces machine-readable findings that are verified independently. It gained about 820 GitHub stars in a day.",
+     "why": "Teams can add structured, verifiable security review to agent workflows instead of relying on unchecked AI output.",
+     "sources": [
+      {
+       "title": "cloudflare/security-audit-skill: A coding-agent skill for multi-phase security audits with independently verified, machine-readable findings",
+       "url": "https://github.com/cloudflare/security-audit-skill",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-14/cloudflare/security-audit-skill"
+      }
+     ]
+    },
+    {
+     "headline": "Hermes Agent keeps climbing GitHub Trending",
+     "summary": "NousResearch's Python project hermes-agent, which describes itself as an agent that grows with the user, added about 580 stars in a day and now has over 270,000 in total. The project page does not describe concrete capabilities beyond its tagline.",
+     "why": "Its large star count shows strong developer interest in general-purpose, long-running agent frameworks.",
+     "sources": [
+      {
+       "title": "NousResearch/hermes-agent: The agent that grows with you",
+       "url": "https://github.com/NousResearch/hermes-agent",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-14/NousResearch/hermes-agent"
+      }
+     ]
+    },
+    {
+     "headline": "Shannon AI pentester claims to run real exploits against web apps",
+     "summary": "The open-source Shannon tool says it analyses source code for web apps and APIs, identifies attack vectors and runs real exploits to prove vulnerabilities. It gained about 80 stars today. These capabilities are the project's claims and have not been independently verified.",
+     "why": "Automated exploit testing could change how teams run security checks, but teams should verify results before relying on them.",
+     "sources": [
+      {
+       "title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they r",
+       "url": "https://github.com/KeygraphHQ/shannon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-14/KeygraphHQ/shannon"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "label": "Leadership & Management",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Engineering teams struggle with ownership of AI agents after repeat incidents",
+     "summary": "A LeadDev report says 59% of organisations have suffered the same agent-related incident twice. It points to unclear ownership of AI agents as the cause.",
+     "why": "Leaders deploying agents need clear owners and accountability before incidents repeat.",
+     "sources": [
+      {
+       "title": "Engineering has an agent ownership problem",
+       "url": "https://leaddev.com/ai/engineering-has-an-agent-ownership-problem?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1536,h_864/next/2026/05/ai-04-1.webp"
+      }
+     ]
+    },
+    {
+     "headline": "Metaview reports 90% company-wide AI adoption within a year",
+     "summary": "Metaview's Nick Mayhew describes how the company went from under 20% to 90% AI adoption in under a year. The rollout combined Claude Code, an MCP connector and a Slack agent.",
+     "why": "It offers a concrete example of how a leader can drive broad adoption of AI tooling across a whole company.",
+     "sources": [
+      {
+       "title": "How Metaview hit 90% AI adoption company-wide | Nick Mayhew",
+       "url": "https://www.lennysnewsletter.com/p/how-metaview-hit-90-ai-adoption-company",
+       "source": "Lenny's Newsletter",
+       "image": "https://substackcdn.com/image/fetch/$s_!KJhY!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ffd31ad2c-9e0d-494e-8044-6f55702ec08e_1600x114.png"
+      },
+      {
+       "title": "🎙️ How I AI: GPT-6.3 Astra review + How Metaview hit 90% AI adoption company-wide",
+       "url": "https://www.lennysnewsletter.com/p/how-i-ai-gpt-63-astra-review-how",
+       "source": "Lenny's Newsletter",
+       "image": "https://substack-post-media.s3.amazonaws.com/public/images/7d986adc-d264-4a30-a918-6586b9b77c82_1456x1048.png"
+      }
+     ]
+    },
+    {
+     "headline": "Lenny's Newsletter introduces the Management Prism for assessing managers",
+     "summary": "Lenny's Newsletter has introduced the Management Prism, a set of nine sentences meant to assess a manager's skills, strategies and outlook.",
+     "why": "It gives engineering managers a lightweight framework for self-assessment and development.",
+     "sources": [
+      {
+       "title": "The management training you never got",
+       "url": "https://www.lennysnewsletter.com/p/the-management-training-you-never",
+       "source": "Lenny's Newsletter",
+       "image": "https://substackcdn.com/image/fetch/$s_!xBda!,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F2758387c-d95d-4665-8f3e-04381a049074_1456x970.png"
+      }
+     ]
+    },
+    {
+     "headline": "AI coding tools raise questions about how senior engineers will be developed",
+     "summary": "A LeadDev article asks where future senior engineers will come from now that AI coding tools have changed the engineering career ladder.",
+     "why": "Leaders need to rethink how junior engineers gain the experience needed to become seniors.",
+     "sources": [
+      {
+       "title": "AI coding tools broke the engineering career ladder",
+       "url": "https://leaddev.com/ai/ai-coding-tools-broke-the-engineering-career-ladder?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1280,h_853/next/2024/05/Career-development-1.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psychology",
+   "label": "Psychology",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Pooled data from 42,000 youth suggests IQ scores say less about specific skills at high IQ",
+     "summary": "Researchers pooled data from more than 42,000 children and teens and found that a single IQ score predicts specific mental abilities less well at higher IQ levels. The findings raise doubts about how precisely IQ tests measure the brightest young people.",
+     "why": "Teams that rely on single composite scores to judge people or hire should be wary of reading too much into them.",
+     "sources": [
+      {
+       "title": "After nearly a century of debate, psychologists analyzed 42,000 kids to test whether IQ works the same for everyone",
+       "url": "https://www.psypost.org/after-nearly-a-century-of-debate-psychologists-analyzed-42000-kids-to-test-whether-iq-works-the-same-for-everyone/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2026/02/brain-IQ.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Higher cognitive ability linked to weaker gut-level moral instincts, study finds",
+     "summary": "A study of 1,320 adults linked stronger analytical reasoning to weaker intuitive moral foundations across several areas. The result runs against the common assumption that sharp thinkers hold the strongest views on fairness and compassion.",
+     "why": "It is a reminder that analytical skill and intuitive judgment can diverge, which matters when designing decision processes.",
+     "sources": [
+      {
+       "title": "Surprising psychology research has found people with higher cognitive ability tend to have weaker moral foundations",
+       "url": "https://www.psypost.org/surprising-psychology-research-has-found-people-with-higher-cognitive-ability-tend-to-have-weaker-moral-foundations/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2026/12/Untitled-1-1.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Humans and AI together outperform either alone on creative writing tasks",
+     "summary": "Researchers found that AI tends to boost imagination while humans help preserve diversity in ideas. Working together, the pair reached a balance of creativity and originality that neither achieved alone.",
+     "why": "It suggests the most useful setup for AI tools may be collaborative rather than replacing people.",
+     "sources": [
+      {
+       "title": "AI beats humans at creative writing but has one surprising weakness",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261209235637.htm",
+       "source": "ScienceDaily: Mind & Brain",
+       "image": "https://www.sciencedaily.com/images/1920/human-vs-artificial-intelligence-robot.webp"
+      }
+     ]
+    },
+    {
+     "headline": "Psychedelic users show better executive function than non-users in a student study",
+     "summary": "In a study of 1,342 university students, psychedelic users made fewer errors and adjusted more readily to changing rules on a classic thinking test than non-users. The difference held after accounting for alcohol and cannabis use, though this is a single study and does not establish cause.",
+     "why": "It is a single correlational study, so it adds a data point rather than settling how psychedelic use affects cognition.",
+     "sources": [
+      {
+       "title": "Psychedelic users tend to have better executive functioning compared to non-users, study finds",
+       "url": "https://www.psypost.org/psychedelic-users-tend-to-have-better-executive-functioning-compared-to-non-users-study-finds/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2026/12/psychedelic-eye.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investing",
+   "label": "Investment",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Oracle beats earnings and guidance as cloud revenue jumps 80%",
+     "summary": "Oracle reported quarterly results above expectations and raised its guidance, with cloud revenue up 80%. Its shares rose after new cloud contracts with Google and Meta.",
+     "why": "Strong cloud demand from large AI customers signals where infrastructure spending is flowing, which affects cloud pricing and vendor choices.",
+     "sources": [
+      {
+       "title": "Oracle beats on earnings and guidance as cloud revenue jumps 80%",
+       "url": "https://www.cnbc.com/2026/12/14/oracle-orcl-q2-earnings-report-2027.html",
+       "source": "CNBC"
+      },
+      {
+       "title": "Oracle’s shares jump after earnings beat and new cloud deals",
+       "url": "https://www.marketwatch.com/story/oracles-shares-jump-after-earnings-beat-and-new-cloud-deals-4f4eb981?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-49193114"
+      }
+     ]
+    },
+    {
+     "headline": "Senators push to halt some Nvidia AI chip export licences to China and Southeast Asia",
+     "summary": "A bipartisan group of four senators asked for an immediate end to certain export licences that let Nvidia sell AI chips and servers abroad. Separately, the Dutch prime minister plans to press the U.S. over proposed curbs that would hit ASML's China sales.",
+     "why": "Tighter export rules could limit which AI hardware companies can buy, affecting capacity planning and supply for teams building AI systems.",
+     "sources": [
+      {
+       "title": "Senators push for an immediate halt of Nvidia AI chip sales to China and Southeast Asia",
+       "url": "https://www.marketwatch.com/story/senators-push-for-an-immediate-halt-of-nvidia-ai-chip-sales-to-china-and-southeast-asia-66c2ec36?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-17205070"
+      },
+      {
+       "title": "ASML, a company crucial to Nvidia's AI chips, is caught in an export controls dispute heading to Trump’s G20",
+       "url": "https://www.cnbc.com/2026/12/14/asml-match-act-g20-nvidia.html",
+       "source": "CNBC"
+      }
+     ]
+    },
+    {
+     "headline": "Analyst lowers Nvidia revenue estimates over neocloud financing strain",
+     "summary": "An analyst cut his revenue forecasts for Nvidia, saying the company could face higher risk as its neocloud partners struggle to secure financing.",
+     "why": "Financial strain at GPU cloud providers could affect the availability and pricing of AI compute that many engineering teams rely on.",
+     "sources": [
+      {
+       "title": "Nvidia could be at ‘higher risk’ as neoclouds struggle with financing, an analyst says",
+       "url": "https://www.marketwatch.com/story/nvidia-could-be-at-higher-risk-as-neoclouds-struggle-with-financing-an-analyst-says-27997abd?mod=mw_rss_topstories",
+       "source": "MarketWatch",
+       "image": "https://images.mktw.net/im-70107432"
+      }
+     ]
+    },
+    {
+     "headline": "JPMorgan's M&A chief sees AI infrastructure spending peaking in 2027",
+     "summary": "JPMorgan's global M&A chief, Charlie Bouckaert, said AI infrastructure spending will likely reach its maximum pace in 2027 before levelling off as constraints set in.",
+     "why": "A possible plateau in data centre buildout would change long-term capacity and cost assumptions for teams planning AI workloads.",
+     "sources": [
+      {
+       "title": "AI infrastructure spending could hit a ceiling next year, JPMorgan Chase M&A chief says",
+       "url": "https://www.cnbc.com/2026/12/14/ai-infrastructure-ceiling-jpmorgan-ma-chief.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108569365-1797009408621-Charlie_Bouckaert_Headshot_Square.png?v=1797266414&w=1920&h=1080"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
