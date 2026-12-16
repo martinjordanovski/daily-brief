@@ -9,12 +9,12 @@
     <title>Daily brief, 16 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-16</link>
     <guid isPermaLink="false">daily-brief-2026-12-16</guid>
-    <pubDate>Wed, 16 Dec 2026 02:10:46 +0100</pubDate>
-    <description>Critical VMware vCenter auth-bypass flaw exploited to take over SSO and steal secrets: Attackers are actively exploiting an authentication-bypass bug in VMware vCenter, tracked as CVE-2026-123903, to hijack the SSO directory and steal secrets. CISA has added it to its Known Exploited Vulnerabilities list.
+    <pubDate>Wed, 16 Dec 2026 16:58:41 +0100</pubDate>
+    <description>New attack targets coding agents through their configuration files: A new kind of cyberattack uses a virus that alters a target's configuration files. AI coding agents read those files at the start of every session, so the malware can affect them each time they run.
 
-New malware targets coding agents by altering their configuration files: A new type of cyberattack alters the configuration files that AI coding agents read at the start of every session. The malware targets these agents directly.
+OpenAI releases GPT-6.3 Astra, follow-up to its GPT-6.2 coding flagship: OpenAI released GPT-6.3 Astra on December 11 as the successor to GPT-6.2 Astra, its previous flagship model for coding work. Coverage focuses on how the two models differ in cost.
 
-Blitzy's AI-driven C-to-Rust rewrite of Linux BlueZ passes tests but is not finished: Autonomous software company Blitzy used AI to rewrite the Linux Bluetooth stack, BlueZ, from C to Rust. The rewrite passed 4,339 tests, but the article argues that passing tests did not mean the migration was complete.</description>
+US states sue OpenAI, Anthropic, Google and others over 'ultrahazardous' AI: Four US states have sued major AI developers, including OpenAI, Anthropic, Google, Meta and SpaceX, to halt development of increasingly powerful models they say threaten public safety. They seek mandatory safety measures and liability for harms caused by AI models.</description>
   </item>
   <item>
     <title>Daily brief, 14 Dec 2026</title>
