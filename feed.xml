@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 16 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-16</link>
+    <guid isPermaLink="false">daily-brief-2026-12-16</guid>
+    <pubDate>Wed, 16 Dec 2026 02:10:46 +0100</pubDate>
+    <description>Critical VMware vCenter auth-bypass flaw exploited to take over SSO and steal secrets: Attackers are actively exploiting an authentication-bypass bug in VMware vCenter, tracked as CVE-2026-123903, to hijack the SSO directory and steal secrets. CISA has added it to its Known Exploited Vulnerabilities list.
+
+New malware targets coding agents by altering their configuration files: A new type of cyberattack alters the configuration files that AI coding agents read at the start of every session. The malware targets these agents directly.
+
+Blitzy's AI-driven C-to-Rust rewrite of Linux BlueZ passes tests but is not finished: Autonomous software company Blitzy used AI to rewrite the Linux Bluetooth stack, BlueZ, from C to Rust. The rewrite passed 4,339 tests, but the article argues that passing tests did not mean the migration was complete.</description>
+  </item>
+  <item>
     <title>Daily brief, 14 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-14</link>
     <guid isPermaLink="false">daily-brief-2026-12-14</guid>
