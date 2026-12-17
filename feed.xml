@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 17 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-17</link>
+    <guid isPermaLink="false">daily-brief-2026-12-17</guid>
+    <pubDate>Thu, 17 Dec 2026 12:41:02 +0100</pubDate>
+    <description>Google unveils Gemini Titanium, a restricted frontier model for cyber defence: Google DeepMind released Gemini Titanium, a specialised model for cybersecurity. Researchers used it to find over 100 previously unknown zero-day vulnerabilities in critical systems within 48 hours, and Google reported 140 flaws in Chromium. Access is limited to approved partners because the same capabilities could…
+
+Cisco and OpenAI release Shirudo, open-source runtime protection for Linux: Cisco and OpenAI have launched Shirudo, an open-source security platform that adds runtime protections to Linux systems. It aims to close the gap between fast AI-driven attacks and the time needed to roll out patches in production.
+
+Fortinet authentication bypass flaw is being actively exploited: Fortinet disclosed a critical authentication bypass, CVE-2026-142383, last week. Researchers have since seen attackers exploiting it in the wild.</description>
+  </item>
+  <item>
     <title>Daily brief, 16 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-16</link>
     <guid isPermaLink="false">daily-brief-2026-12-16</guid>
