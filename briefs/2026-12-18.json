@@ -1,0 +1,347 @@
+{
+ "date": "2026-12-18",
+ "generated": "2026-12-18T12:18:41+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Mistral releases two small open-weight models aimed at Chinese rivals",
+     "summary": "Mistral released two smaller open-weight models, Mistral 5 Nano and Flash, which it says match Chinese competitors on performance and efficiency. The launch drew strong interest on Hacker News.",
+     "why": "Efficient open-weight models give teams cheaper, self-hostable options for building AI features.",
+     "sources": [
+      {
+       "title": "Mistral 5 Nano and Flash",
+       "url": "https://mistral.ai/news/mistral-5/",
+       "source": "Hacker News",
+       "image": "https://mistral.ai/cms-media/api/media/file/Property%201%3DLandscape.jpg"
+      },
+      {
+       "title": "Mistral takes aim at China’s open AI dominance with two new models",
+       "url": "https://techcrunch.com/2026/12/17/mistral-takes-aim-at-chinas-open-ai-dominance-with-two-new-models/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic's Claude Conjectures project funds tests of AI-generated research leads",
+     "summary": "Anthropic's Claude Conjectures reportedly has up to $100M to test hypotheses drawn from 2.3 million AI-generated leads. It has four preliminary experimental results and hints at an unreleased model called Model 7.",
+     "why": "It shows AI being used at scale to generate and test research hypotheses, a pattern that may spread to engineering R&D.",
+     "sources": [
+      {
+       "title": "Claude Conjectures",
+       "url": "https://www.anthropic.com/conjectures",
+       "source": "Hacker News"
+      },
+      {
+       "title": "[AINews] Claude Conjectures — up to $100M to test hypotheses from 2.3 million AI-generated leads",
+       "url": "https://latent.space/p/ainews-claude-conjectures/",
+       "source": "Latent Space",
+       "image": "https://media.beehiiv.com/cdn-cgi/image/fit=scale-down,format=auto,onerror=redirect,quality=80/uploads/asset/file/3505f849-9d3a-4d54-ad32-4e6b77acfb3c/image.png?t=1797564645"
+      }
+     ]
+    },
+    {
+     "headline": "Lutnick proposes bricking smuggled export-controlled chips, faces Senate over Nvidia",
+     "summary": "Commerce Secretary Howard Lutnick said he will require chipmakers to add software that disables export-controlled chips found in banned locations. In a Senate hearing he faced bipartisan skepticism over alleged Nvidia chip smuggling to China and a delayed blacklisting of Megaspeed.",
+     "why": "Hardware-level remote disabling and tighter export rules could change how GPU supply and cloud compute are managed.",
+     "sources": [
+      {
+       "title": "Lutnick says he will require tech to ‘brick’ chips and GPUs smuggled into China",
+       "url": "https://techcrunch.com/2026/12/17/lutnick-says-he-will-require-tech-to-brick-chips-and-gpus-smuggled-into-china/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/Howard-Lutnick-2.png?resize=1200,763"
+      },
+      {
+       "title": "Lutnick testifies on Megaspeed delay as senators ask, ‘Who knew what and when?’",
+       "url": "https://techcrunch.com/2026/12/17/lutnick-testifies-on-megaspeed-delay-as-senators-ask-who-knew-what-and-when/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "Lutnick stands by embattled Nvidia CEO Jensen Huang",
+       "url": "https://techcrunch.com/2026/12/17/lutnick-stands-by-embattled-nvidia-ceo-jensen-huang/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Thinking Machines opens limited preview of its real-time AI model",
+     "summary": "Thinking Machines launched its real-time AI model in a limited preview, about seven months after first showing it. The company had faced a difficult year before this release.",
+     "why": "Real-time models could enable low-latency voice and interactive apps, but access is still restricted.",
+     "sources": [
+      {
+       "title": "Thinking Machines launches its real-time AI model in limited preview, about seven months after first showing it",
+       "url": "https://techcrunch.com/2026/12/17/thinking-machines-launches-its-real-time-ai-model-in-limited-preview-about-seven-months-after-first-showing-it/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2025/04/GettyImages-1730510668.jpg?resize=1200,800"
+      }
+     ]
+    },
+    {
+     "headline": "Lovable adds native iOS and Android app building with app store submission",
+     "summary": "The AI app builder Lovable now lets users create native iOS and Android apps. Users can test the apps and submit them to Apple's and Google's app stores.",
+     "why": "Prompt-driven tools that ship to app stores lower the barrier for mobile development but raise questions about review and quality.",
+     "sources": [
+      {
+       "title": "Lovable now lets you vibe-code native iOS and Android apps",
+       "url": "https://techcrunch.com/2026/12/17/lovable-now-lets-you-vibe-code-native-ios-and-android-apps/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2018/02/tc-backlight-e1689786273147.png?w=1200"
+      }
+     ]
+    },
+    {
+     "headline": "Claude gains voice commands and a quick write dictation beta",
+     "summary": "Anthropic's Claude can now trigger tasks and write emails by voice, and can translate a live conversation. A quick write beta in the desktop app lets Claude type dictated text directly into other apps on Windows, Mac, and Linux.",
+     "why": "Voice input and system-wide text entry change how users interact with assistants across the tools developers already use.",
+     "sources": [
+      {
+       "title": "Claude will now let you trigger tasks and write emails by voice",
+       "url": "https://techcrunch.com/2026/12/17/claude-will-now-let-you-trigger-tasks-and-write-emails-by-voice/",
+       "source": "TechCrunch AI"
+      },
+      {
+       "title": "You can use Claude to dictate text in other apps and websites now",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1058421/anthropic-claude-quick-write-dictation",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/claude-quick-write-beta.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Keycloak authentication bypass enables account takeover",
+     "summary": "A vulnerability in Keycloak, the open-source identity and access management server, could allow authentication bypass and account takeover. It drew heavy discussion on Hacker News.",
+     "why": "Keycloak often guards SSO for internal and customer apps, so teams running it should check their versions and patch status quickly.",
+     "sources": [
+      {
+       "title": "Keycloak authentication bypass/account takeover vulnerability",
+       "url": "https://nvd.nist.gov/vuln/detail/cve-2026-127227",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "OpenCode 2.6.0 replaces Electron with a native Rust desktop app",
+     "summary": "OpenCode 2.6.0 swaps its Electron shell for a native desktop application built with Rust on the Rune framework. The company claims performance gains of up to 100x.",
+     "why": "It is a concrete example of teams dropping Electron for native stacks to cut resource use, and the 100x claim is worth testing against real workloads.",
+     "sources": [
+      {
+       "title": "OpenCode ditches Electron for Rust and claims its desktop app is up to 100x faster",
+       "url": "https://thenewstack.io/opencode-rust-desktop-rewrite/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/145c865c-getty-images-qpvue7pvgzi-unsplash-1-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Meta opens its Muse Realtime Voice model to developers",
+     "summary": "Meta has made Muse Realtime Voice, the speech-to-speech model behind its Muse agent, available to developers. It handles spoken input and output in real time.",
+     "why": "Developers can now build voice agents on the same model Meta uses in its own product, adding another option to the speech-to-speech market.",
+     "sources": [
+      {
+       "title": "Meta makes the voice model that powers Muse available to developers",
+       "url": "https://thenewstack.io/meta-muse-realtime-voice/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/10/4dcb554b-logan-voss-1dvgprlwus8-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "TanStack Start 1.0 ships as a stable full-stack React and Solid framework",
+     "summary": "TanStack Start, a full-stack framework for React and Solid, has reached a stable 1.0 release. It requires Vite 8, includes breaking changes from the release candidate, and keeps React Server Components experimental.",
+     "why": "Teams evaluating React meta-frameworks now have a stable release, but they must plan for breaking changes and the Vite 8 requirement.",
+     "sources": [
+      {
+       "title": "TanStack Start 1.0 Ships as Stable, Pitching Explicit APIs and 5.5x SSR Throughput Gains",
+       "url": "https://www.infoq.com/news/2026/12/tanstack-start-v1-stable/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/tanstack-start-v1-stable/en/headerimage/generatedHeaderImage-1797441802790.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Signal's security is formally verified at the machine-code level",
+     "summary": "A write-up describes formal verification of Signal's security properties at the level of machine code. It gained attention on Hacker News.",
+     "why": "It shows that high-assurance verification of real cryptographic messaging code is becoming practical, which matters for teams with strict security requirements.",
+     "sources": [
+      {
+       "title": "Formally Verifying Signal's Security at the Machine-Code Level",
+       "url": "https://arxiv.org/abs/2612.26424",
+       "source": "Hacker News",
+       "image": "https://arxiv.org/static/browse/0.3.4/images/arxiv-logo-fb.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "EU fines TikTok $2 billion, the largest penalty yet under its tech law",
+     "summary": "The EU has fined TikTok about $2 billion under the Digital Services Act, the biggest penalty issued under the law so far. TikTok plans to appeal the ruling.",
+     "why": "The size of the fine signals how seriously regulators will enforce platform obligations, which affects any team running user-facing services in Europe.",
+     "sources": [
+      {
+       "title": "TikTok fined $2 billion—largest yet under strict EU tech law",
+       "url": "https://arstechnica.com/tech-policy/2026/12/tiktok-fined-2-billion-largest-yet-under-strict-eu-tech-law/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2308285376-1024x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "1Password autofill reportedly exposed names, emails and partial card numbers",
+     "summary": "A widely discussed report says 1Password's autofill feature leaked users' names, email addresses and partial card numbers. The item does not give further detail on scope or fixes.",
+     "why": "Autofill sits in a trusted position in every browser session, so teams should check how their credential and payment data is exposed to it.",
+     "sources": [
+      {
+       "title": "1Password autofill leaked name, email and partial card numbers",
+       "url": "https://www.terra.security/blog/1leak-1password-autofill-leak",
+       "source": "Hacker News",
+       "image": "https://cdn.prod.website-files.com/69ae0fbab3042e626006d4c5/6ac637c1d7ec90ffc148695f_Rocks%201.png"
+      }
+     ]
+    },
+    {
+     "headline": "Reports of a sharp rise in cyber-attacks across services and major brands",
+     "summary": "BBC Technology reports a surge in hacking over the past two months, with attacks hitting services and large brands alike. The piece looks at why the attacks are happening.",
+     "why": "A rapid rise in attacks makes it more important for engineering teams to review their defences and incident response plans now.",
+     "sources": [
+      {
+       "title": "We have never seen this many cyber-attacks. This is why they're happening",
+       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Pool launches 'Sign in with Photos' to give apps narrower camera roll access",
+     "summary": "Startup Pool has released developer tools for 'Sign in with Photos', which lets users share selected photos and screenshots with apps without granting access to their whole photo library.",
+     "why": "It offers a model for limited-scope permissions that developers building apps with photo features could adopt.",
+     "sources": [
+      {
+       "title": "Pool introduces ‘Sign in with Photos’ to give apps smarter access to your camera roll",
+       "url": "https://techcrunch.com/2026/12/17/pool-introduces-sign-in-with-photos-to-give-apps-smarter-access-to-your-camera-roll/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/7pool-sign-in-with-photos.png?resize=1200,675"
+      }
+     ]
+    },
+    {
+     "headline": "Magnolia offers a free post-quantum certificate authority run from Europe",
+     "summary": "Magnolia, a free certificate authority operated in Europe, now issues certificates using post-quantum cryptography. It was posted to Hacker News and drew community discussion.",
+     "why": "Free post-quantum certificate options lower the cost of testing quantum-resistant TLS and PKI ahead of migration deadlines.",
+     "sources": [
+      {
+       "title": "Magnolia, a free post-quantum CA operated in Europe",
+       "url": "https://blog.magnolia-ca.eu/hello/",
+       "source": "Hacker News",
+       "image": "https://blog.magnolia-ca.eu/images/magnolia_hello.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Decepticon, an autonomous hacking agent for red teams, gains 1,400+ stars in a day",
+     "summary": "The open-source Python project Decepticon, which describes itself as an autonomous hacking agent for red-team work, added about 1,430 GitHub stars today. Its popularity is a sign of interest, not proof that the tool works well.",
+     "why": "Offensive AI agents raise questions about dual use and security testing that teams will need to consider.",
+     "sources": [
+      {
+       "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-18/BitterSecurity/Decepticon"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's plugins repo trends on GitHub with 1,200+ stars added today",
+     "summary": "The openai/plugins repository, written in JavaScript, rose to the top of GitHub Trending with about 1,240 stars gained today and roughly 11,200 in total. The items do not say what the plugins do.",
+     "why": "Rapid growth around a vendor's plugin code suggests developers are looking at how to extend AI assistants.",
+     "sources": [
+      {
+       "title": "openai/plugins: OpenAI Plugins",
+       "url": "https://github.com/openai/plugins",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-18/openai/plugins"
+      }
+     ]
+    },
+    {
+     "headline": "Matt Pocock's 'skills' repo for coding agents gains 1,300 stars in one day",
+     "summary": "The mattpocock/skills repository, billed as skills for real engineers and taken from the author's own agents directory, added about 1,340 stars today and has around 350,000 in total. It is a shell-based collection.",
+     "why": "Reusable agent skill sets are becoming a common way for engineers to share how they want AI tools to work.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-18/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Claude Code best-practices repo trends with 1,270 stars added today",
+     "summary": "The shanraisshan/claude-code-best-practice repository, which frames its content as a path from vibe coding to agentic engineering, added about 1,270 stars today and has roughly 72,000 in total.",
+     "why": "Shared guidance on working with coding agents is drawing wide interest among developers adopting these tools.",
+     "sources": [
+      {
+       "title": "shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
+       "url": "https://github.com/shanraisshan/claude-code-best-practice",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-18/shanraisshan/claude-code-best-practice"
+      }
+     ]
+    },
+    {
+     "headline": "Rust-based native Microsoft Teams client gets attention on GitHub",
+     "summary": "The rusty-teams project describes itself as a fast, native chat client for Microsoft Teams written in Rust. It gained about 670 stars today, with roughly 3,000 in total.",
+     "why": "Native alternatives to heavy Electron-style chat apps appeal to teams worried about resource use and performance.",
+     "sources": [
+      {
+       "title": "danieldaeschle/rusty-teams: A fast, native Microsoft Teams chat client.",
+       "url": "https://github.com/danieldaeschle/rusty-teams",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-18/danieldaeschle/rusty-teams"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
