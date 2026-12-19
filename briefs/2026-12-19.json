@@ -1,0 +1,348 @@
+{
+ "date": "2026-12-19",
+ "generated": "2026-12-19T11:47:11+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Google launches Gemini Helium, a cheaper, faster model for coding and agents",
+     "summary": "Google released Gemini Helium, aimed at coding, routine workflows, and parallel agent work. At its highest reasoning setting, it reportedly matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. It replaces the month-old Gemini 4 Hydrogen.",
+     "why": "Lower-cost models that match top rivals on benchmarks change the cost calculations for teams building agent-based products.",
+     "sources": [
+      {
+       "title": "Google launches Gemini Helium, a fast new AI model for everyday work and AI agents",
+       "url": "https://the-decoder.com/google-launches-gemini-helium-a-fast-new-ai-model-for-everyday-work-and-ai-agents/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/google_gemini_helium.png"
+      },
+      {
+       "title": "Gemini Helium is available today, replacing the month-old Gemini 4 Hydrogen",
+       "url": "https://arstechnica.com/ai/2026/12/google-drops-ai-version-numbers-announces-gemini-helium-as-new-lightweight-option/",
+       "source": "Ars Technica AI",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/04/gemini-general-2-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's GPT-Live-1.2 adds real-time video understanding to voice and API",
+     "summary": "OpenAI replaced Advanced Voice Mode with GPT-Live-1.2, a voice model that processes live video natively. ChatGPT can now respond to what a phone camera or shared screen shows, and developers can access full-duplex video through the API.",
+     "why": "Developers can now build apps that respond to live video and voice at once, which opens new product categories.",
+     "sources": [
+      {
+       "title": "GPT-Live-1.2 lets ChatGPT see, hear, and speak at the same time",
+       "url": "https://the-decoder.com/gpt-live-1-2-lets-chatgpt-see-hear-and-speak-at-the-same-time/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_voice_gpt_live_12.png"
+      },
+      {
+       "title": "GPT‑Live‑1.2 with full-duplex video",
+       "url": "https://openai.com/index/introducing-gpt-live-1-2/",
+       "source": "Hacker News"
+      },
+      {
+       "title": "OpenAI adds live video chat to ChatGPT",
+       "url": "https://techcrunch.com/2026/12/18/openai-adds-live-video-chat-to-chatgpt/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Three bugs found in Anthropic's verified Rattle parser",
+     "summary": "Anthropic released Rattle, a language with a verified parser. A published analysis reports three bugs in that parser, drawing attention to the gap between formal verification and real-world correctness.",
+     "why": "Formal verification is often treated as a guarantee, so bugs found in a verified parser are a warning for teams relying on similar tools.",
+     "sources": [
+      {
+       "title": "Anthropic's Rattle Language",
+       "url": "https://github.com/anthropics/rattle",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/9efc037978a707fd9278bda44522d9092803e4dc63205b89dd7020349c8ca9c3/anthropics/rattle"
+      },
+      {
+       "title": "Three bugs in Anthropic's verified Rattle parser",
+       "url": "https://modulovalue.com/blog/bugs-in-a-verified-parser/",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "FTC and DOJ say reverse acquihires must go through antitrust review",
+     "summary": "The Federal Trade Commission and Department of Justice issued a policy statement saying deals where a large company acquires both a startup's talent and technology should be reviewed under antitrust rules. The statement targets a common structure in AI deals.",
+     "why": "Engineering leaders and founders planning acquisitions or talent deals in AI will face closer regulatory scrutiny.",
+     "sources": [
+      {
+       "title": "FTC and DOJ say that reverse acquihires need to go through antitrust review",
+       "url": "https://www.theverge.com/policy/1059671/ftc-doj-reverse-acquihires-antitrust",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/STKS500_FTC_B.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft moves its quantum-safe encryption deadline up to end of 2027",
+     "summary": "Microsoft brought forward its deadline for moving critical products and services to quantum-safe encryption from 2029 to the end of 2027. It cited recent findings that AI can find new ways to attack current encryption, and it joined the Post-Quantum Cryptography Alliance.",
+     "why": "Teams that run critical systems now have a shorter timeline to plan post-quantum migrations, and AI-driven attack risk is now part of that planning.",
+     "sources": [
+      {
+       "title": "Microsoft moves up its quantum-safe encryption deadline to the end of 2027, citing AI risks",
+       "url": "https://the-decoder.com/microsoft-moves-up-its-quantum-safe-encryption-deadline-to-the-end-of-2027-citing-ai-risks/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_crypto_hacking.png"
+      }
+     ]
+    },
+    {
+     "headline": "UK Parliament pushes Anthropic over redacted METR safety report",
+     "summary": "A UK parliamentary committee is pressing Anthropic to give lawmakers access to a redacted METR safety report. The chair wants to see it in a secure reading room and has recalled Anthropic's UK chief to testify, after the company previously refused to share it.",
+     "why": "Lawmakers are moving toward direct oversight of AI safety evaluations, which may affect how labs share third-party audit results.",
+     "sources": [
+      {
+       "title": "UK Parliament isn't letting Anthropic off the hook over that redacted METR report",
+       "url": "https://the-decoder.com/uk-parliament-isnt-letting-anthropic-off-the-hook-over-that-redacted-metr-report/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_uk.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Meta releases Muse Glimmer 1.5, an open-weight coding model that runs on a Mac",
+     "summary": "Meta launched Muse Glimmer 1.5, a dense 30B open-weight model that it says beats recent Chinese models. The headline positions it as Haiku-level for coding and able to run locally on a Mac.",
+     "why": "A capable open-weight coding model that runs locally gives teams an option that avoids sending code to a hosted API.",
+     "sources": [
+      {
+       "title": "Meta’s Muse Glimmer 1.5 lets you run a Haiku-level coding model locally on your Mac",
+       "url": "https://thenewstack.io/meta-muse-glimmer-1-5-local/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/e01107de-muse_glimmer_1.5_blogheader-1024x576.png"
+      }
+     ]
+    },
+    {
+     "headline": "Perplexity launches a coding agent that tops Claude Code and Antigravity on a benchmark",
+     "summary": "Perplexity entered the AI coding agent market with a launch on Thursday. Its agent reportedly scores higher than Claude Code and Google's Antigravity on a leading coding benchmark.",
+     "why": "Another well-funded coding agent entering the field adds pressure on tool choice and benchmark claims that engineering leads will need to assess.",
+     "sources": [
+      {
+       "title": "Perplexity’s new coding agent outscores Claude Code and Antigravity on a leading coding benchmark",
+       "url": "https://thenewstack.io/perplexity-engineering-coding-agent/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/33ff8535-guilherme-zamarioli-youssef-mpgbv7mn4fu-unsplash-1024x879.png"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare adds spending limits and alerts for Workers and Durable Objects",
+     "summary": "Cloudflare has introduced Spend Management in beta for pay-as-you-go customers. Users can set spending limits and alerts, and billable activity can be paused automatically once a limit is reached.",
+     "why": "Automatic spend caps on serverless platforms help teams avoid surprise bills from runaway usage or bugs.",
+     "sources": [
+      {
+       "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+       "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "LinkedIn moves financial systems from Oracle to MySQL with no downtime",
+     "summary": "LinkedIn describes Database Pin, a per-entity routing approach for migrating financial systems from Oracle to MySQL. It uses short-lived records, bidirectional replication and feature flags to keep read-after-write consistency while traffic moves gradually.",
+     "why": "The write-up offers a concrete pattern for zero-downtime database migrations where consistency matters.",
+     "sources": [
+      {
+       "title": "LinkedIn Uses Database PIN to Preserve Consistency During Live Database Migrations",
+       "url": "https://www.infoq.com/news/2026/12/linkedin-database-pin-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Grafana Cloud makes Agent Observability generally available",
+     "summary": "Grafana Labs has released Agent Observability in general availability within Grafana Cloud. It monitors and evaluates AI agents, adds guards and pre-release experiments, and accepts OpenTelemetry generative AI spans.",
+     "why": "Teams already using OpenTelemetry can monitor AI agents without adopting a proprietary instrumentation layer.",
+     "sources": [
+      {
+       "title": "Grafana Cloud Agent Observability Reaches GA",
+       "url": "https://www.infoq.com/news/2026/12/grafana-ai-agent-observability/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/grafana-ai-agent-observability/en/headerimage/generatedHeaderImage-1797502006633.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Redis confirms GitHub breach as hijacked accounts reach a signing key",
+     "summary": "Redis has confirmed that attackers used hijacked GitHub accounts to gain access to a signing key. The incident raises concerns about the integrity of software releases signed with that key.",
+     "why": "A compromised signing key can let attackers ship trusted-looking builds, so teams should review key access and account security.",
+     "sources": [
+      {
+       "title": "Redis confirms GitHub breach: Hijacked accounts hit signing key",
+       "url": "https://knoxcall.com/blog/article/redis-github-breach-package-signing-key",
+       "source": "Hacker News",
+       "image": "https://knoxcall.com/blog/images/share/redis-github-breach-package-signing-key.png"
+      }
+     ]
+    },
+    {
+     "headline": "Cyberattacks surge, and security leaders say they are struggling to keep up",
+     "summary": "Reports describe a sharp rise in AI-driven cyberattacks in recent months, hitting services and large brands alike. Chief information security officers say they are alarmed about defending against criminal and government attackers.",
+     "why": "Engineering leaders should expect more pressure on incident response, access controls, and security budgets.",
+     "sources": [
+      {
+       "title": "Cybersecurity leaders are not alright",
+       "url": "https://techcrunch.com/2026/12/18/cybersecurity-leaders-are-not-alright/",
+       "source": "TechCrunch"
+      },
+      {
+       "title": "We have never seen this many cyber-attacks. This is why they're happening",
+       "url": "https://www.bbc.co.uk/news/articles/cm879zv1v791o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/a3c7/live/4480ceb0-fa3c-11f1-9bf3-3358e77b22d3.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "State Department takes systems offline during investigation into Windows flaw",
+     "summary": "The State Department has shut down some systems while it investigates a cybersecurity incident. The shutdown comes as a critical Windows vulnerability is being actively exploited.",
+     "why": "Active exploitation of a critical Windows flaw means teams running Windows should check patch status now.",
+     "sources": [
+      {
+       "title": "State Department takes systems offline amid cybersecurity investigation",
+       "url": "https://arstechnica.com/gadgets/2026/12/state-department-takes-systems-offline-amid-cybersecurity-investigation/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Exterior_of_the_United_States_Department_of_State_Harry_S_Truman_Building-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "CockroachDB says new versions will be closed source",
+     "summary": "Future releases of the CockroachDB distributed database will no longer be open source. The change drew strong discussion on Hacker News.",
+     "why": "Teams relying on CockroachDB may need to reassess licensing, self-hosting plans, and vendor lock-in risk.",
+     "sources": [
+      {
+       "title": "New versions of CockroachDB are going to be closed source",
+       "url": "https://www.cockroachlabs.com/blog/source-code-protection/",
+       "source": "Hacker News",
+       "image": "https://images.ctfassets.net/00voh0j35590/6nk8gTUYIBQOulQ7wTJp8t/0010d313c8bddb7cca616aeee25413bf/Blog_1920x1080__2_.png"
+      }
+     ]
+    },
+    {
+     "headline": "AdvancedMD takes healthcare software offline over security concern",
+     "summary": "AdvancedMD has taken its healthcare software offline for a second day over a security concern. The outage affects about 65,000 providers and disrupts patient records, prescribing, telehealth, scheduling, and billing.",
+     "why": "It shows how a single vendor outage can halt critical workflows, so teams should review dependencies and recovery plans.",
+     "sources": [
+      {
+       "title": "AdvancedMD takes healthcare software used by 65,000 providers offline over a ‘security concern’",
+       "url": "https://techcrunch.com/2026/12/18/advancedmd-takes-healthcare-software-used-by-65000-providers-offline-over-a-security-concern/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2024/01/GettyImages-1424868032.jpg?resize=1200,800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Agent skills repos surge on GitHub Trending",
+     "summary": "Several repos built around reusable skills for coding agents gained over 700 stars each today. Matt Pocock's skills collection and obra/superpowers lead, with Google's Gemini skills also trending. Star counts show interest, not proven results.",
+     "why": "Teams are rapidly packaging agent workflows as shareable skills, which may shape how engineers set up and standardise their coding agents.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/mattpocock/skills"
+      },
+      {
+       "title": "obra/superpowers: An agentic skills framework & software development methodology that works.",
+       "url": "https://github.com/obra/superpowers",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/obra/superpowers"
+      },
+      {
+       "title": "google-gemini/gemini-skills: Skills for the Gemini API, SDK and model/agent interactions",
+       "url": "https://github.com/google-gemini/gemini-skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/google-gemini/gemini-skills"
+      }
+     ]
+    },
+    {
+     "headline": "Claude Code best-practices repo trends with over 1,100 stars in one day",
+     "summary": "A GitHub repo titled 'claude-code-best-practice' gained about 1,179 stars today and has around 73,500 in total. It frames a move from vibe coding to agentic engineering. Popularity alone does not confirm the advice is sound.",
+     "why": "Developers are looking for shared norms on working with coding agents, which affects how teams review and structure AI-assisted work.",
+     "sources": [
+      {
+       "title": "shanraisshan/claude-code-best-practice: from vibe coding to agentic engineering - practice makes claude perfect",
+       "url": "https://github.com/shanraisshan/claude-code-best-practice",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/shanraisshan/claude-code-best-practice"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI publishes a plugins repo that gains over 1,100 stars today",
+     "summary": "The openai/plugins repository gained about 1,117 stars today, bringing its total to roughly 12,000. The items give no further detail on what the plugins do. The surge signals developer interest rather than a proven tool.",
+     "why": "Official plugin code from a major model provider can set patterns for extending AI tools, so teams may want to watch how it develops.",
+     "sources": [
+      {
+       "title": "openai/plugins: OpenAI Plugins",
+       "url": "https://github.com/openai/plugins",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/openai/plugins"
+      }
+     ]
+    },
+    {
+     "headline": "Cinetic generates launch films from code via a coding agent",
+     "summary": "The TypeScript project Cinetic creates cinematic launch films and motion design from code, directed by a coding agent. It gained about 768 stars today. The hype is about the concept; its output quality is not shown in the items.",
+     "why": "It shows coding agents being applied to creative and marketing production, a use case engineering teams may be asked to support.",
+     "sources": [
+      {
+       "title": "Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/Leonxlnx/cinetic"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

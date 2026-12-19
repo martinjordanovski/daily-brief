@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-18T11:17:38+00:00",
+ "checked": "2026-12-19T10:46:33+00:00",
  "sources": [
   {
    "category": "ai",
@@ -13,35 +13,35 @@
    "source": "Google AI",
    "ok": true,
    "items": 20,
-   "fresh": 3
+   "fresh": 1
   },
   {
    "category": "ai",
    "source": "Hugging Face",
    "ok": true,
    "items": 25,
-   "fresh": 3
+   "fresh": 0
   },
   {
    "category": "ai",
    "source": "The Verge AI",
    "ok": true,
    "items": 10,
-   "fresh": 5
+   "fresh": 3
   },
   {
    "category": "ai",
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "fresh": 15
+   "fresh": 4
   },
   {
    "category": "ai",
    "source": "MIT Technology Review",
    "ok": true,
    "items": 10,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "ai",
@@ -54,28 +54,29 @@
    "category": "ai",
    "source": "Hacker News",
    "ok": true,
-   "items": 3,
-   "fresh": 3
+   "items": 6,
+   "fresh": 6
   },
   {
    "category": "ai",
    "source": "NVIDIA Blog",
    "ok": true,
    "items": 18,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "ai",
    "source": "Ars Technica AI",
    "ok": true,
    "items": 20,
-   "fresh": 3
+   "fresh": 4
   },
   {
    "category": "ai",
    "source": "The Decoder",
-   "ok": false,
-   "error": "URLError: <urlopen error timed out>"
+   "ok": true,
+   "items": 10,
+   "fresh": 10
   },
   {
    "category": "ai",
@@ -103,28 +104,28 @@
    "source": "InfoQ",
    "ok": true,
    "items": 15,
-   "fresh": 7
+   "fresh": 9
   },
   {
    "category": "dev",
    "source": "The Pragmatic Engineer",
    "ok": true,
    "items": 20,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "dev",
    "source": "Martin Fowler",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "dev",
    "source": "Hacker News",
    "ok": true,
-   "items": 3,
-   "fresh": 3
+   "items": 0,
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -145,21 +146,21 @@
    "source": "JetBrains Blog",
    "ok": true,
    "items": 12,
-   "fresh": 8
+   "fresh": 3
   },
   {
    "category": "dev",
    "source": "Stack Overflow Blog",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 2
   },
   {
    "category": "dev",
    "source": "Cloudflare Blog",
    "ok": true,
    "items": 20,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "dev",
@@ -173,42 +174,42 @@
    "source": "The New Stack",
    "ok": true,
    "items": 25,
-   "fresh": 7
+   "fresh": 12
   },
   {
    "category": "tech",
    "source": "The Verge",
    "ok": true,
    "items": 10,
-   "fresh": 10
+   "fresh": 9
   },
   {
    "category": "tech",
    "source": "Ars Technica",
    "ok": true,
    "items": 20,
-   "fresh": 12
+   "fresh": 15
   },
   {
    "category": "tech",
    "source": "TechCrunch",
    "ok": true,
    "items": 20,
-   "fresh": 20
+   "fresh": 9
   },
   {
    "category": "tech",
    "source": "Hacker News",
    "ok": true,
-   "items": 19,
-   "fresh": 14
+   "items": 18,
+   "fresh": 18
   },
   {
    "category": "tech",
    "source": "Wired",
    "ok": true,
    "items": 25,
-   "fresh": 22
+   "fresh": 18
   },
   {
    "category": "tech",
@@ -222,27 +223,27 @@
    "source": "BBC Technology",
    "ok": true,
    "items": 21,
-   "fresh": 8
+   "fresh": 4
   },
   {
    "category": "tech",
    "source": "The Register",
    "ok": false,
-   "error": "HTTPError: HTTP Error 403: Forbidden"
+   "error": "ParseError: not well-formed (invalid token): line 7, column 22"
   },
   {
    "category": "hype",
    "source": "Hacker News",
    "ok": true,
-   "items": 15,
-   "fresh": 10
+   "items": 11,
+   "fresh": 11
   },
   {
    "category": "hype",
    "source": "Show HN",
    "ok": true,
-   "items": 0,
-   "fresh": 0
+   "items": 1,
+   "fresh": 1
   },
   {
    "category": "hype",
@@ -256,7 +257,7 @@
    "source": "Product Hunt",
    "ok": true,
    "items": 25,
-   "fresh": 12
+   "fresh": 1
   }
  ]
 }

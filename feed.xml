@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 19 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-19</link>
+    <guid isPermaLink="false">daily-brief-2026-12-19</guid>
+    <pubDate>Sat, 19 Dec 2026 11:47:11 +0100</pubDate>
+    <description>Google launches Gemini Helium, a cheaper, faster model for coding and agents: Google released Gemini Helium, aimed at coding, routine workflows, and parallel agent work. At its highest reasoning setting, it reportedly matches Claude Opus 5.5 on the Artificial Analysis Intelligence Index at about a third of the cost. It replaces the month-old Gemini 4 Hydrogen.
+
+Meta releases Muse Glimmer 1.5, an open-weight coding model that runs on a Mac: Meta launched Muse Glimmer 1.5, a dense 30B open-weight model that it says beats recent Chinese models. The headline positions it as Haiku-level for coding and able to run locally on a Mac.
+
+Redis confirms GitHub breach as hijacked accounts reach a signing key: Redis has confirmed that attackers used hijacked GitHub accounts to gain access to a signing key. The incident raises concerns about the integrity of software releases signed with that key.</description>
+  </item>
+  <item>
     <title>Daily brief, 18 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-18</link>
     <guid isPermaLink="false">daily-brief-2026-12-18</guid>
