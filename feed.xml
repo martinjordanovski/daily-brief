@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 20 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-20</link>
+    <guid isPermaLink="false">daily-brief-2026-12-20</guid>
+    <pubDate>Sun, 20 Dec 2026 11:50:25 +0100</pubDate>
+    <description>Anthropic to block Claude pretraining research requests, exempting its own labs: Starting with the next Opus model, Anthropic will block Claude requests related to pretraining large language models, and already limits these during training. The stated aim is to keep public Claude versions from outpacing Claude Opus 5.5 at AI research, while Anthropic's internal labs face no such restriction.
+
+Anthropic releases Rattle, a Rust-like language with formal verification in builds: Anthropic has released Rattle, a Rust-like programming language that puts formal verification into the build process. It is aimed at checking AI-generated code.
+
+Turntag becomes the tenth known ICS malware strain, used in US water system attacks: Security researchers identified a previously unseen cyberweapon, called Turntag, used in attacks on US water systems. It is the tenth known strain of industrial control system malware.</description>
+  </item>
+  <item>
     <title>Daily brief, 19 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-19</link>
     <guid isPermaLink="false">daily-brief-2026-12-19</guid>

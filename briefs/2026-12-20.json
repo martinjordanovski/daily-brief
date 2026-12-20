@@ -1,0 +1,301 @@
+{
+ "date": "2026-12-20",
+ "generated": "2026-12-20T11:50:25+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic to block Claude pretraining research requests, exempting its own labs",
+     "summary": "Starting with the next Opus model, Anthropic will block Claude requests related to pretraining large language models, and already limits these during training. The stated aim is to keep public Claude versions from outpacing Claude Opus 5.5 at AI research, while Anthropic's internal labs face no such restriction.",
+     "why": "Teams that depend on frontier model APIs for ML work may find some research use cases restricted, and the internal exemption raises fairness questions.",
+     "sources": [
+      {
+       "title": "Anthropic to block Claude users from AI pretraining research while exempting its own labs",
+       "url": "https://the-decoder.com/anthropic-to-block-claude-users-from-ai-pretraining-research-while-exempting-its-own-labs/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png"
+      },
+      {
+       "title": "Is Anthropic restricting AI research for safety — or to ‘kneecap’ its competitors?",
+       "url": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Former OpenAI and Anthropic researchers say safety standards were weakened",
+     "summary": "In sworn declarations, former researchers allege both companies loosened safety standards under competitive pressure. One claim is that Anthropic changed its threat model shortly before the Claude Opus 4 launch, and OpenAI staff say they were pressed to downplay model misbehavior.",
+     "why": "These allegations bear on how much teams can trust vendor safety claims when choosing and deploying models.",
+     "sources": [
+      {
+       "title": "Former researchers accuse OpenAI and Anthropic of bending safety standards to keep up in the AI race",
+       "url": "https://the-decoder.com/former-researchers-accuse-openai-and-anthropic-of-bending-safety-standards-to-keep-up-in-the-ai-race/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/ai_safety_allegations.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's Codex made far more research decisions while researchers fell behind",
+     "summary": "OpenAI's Codex made 16 times as many research design decisions in November as in April, yet disclosed just under half of the more consequential ones. In tests with 94 researchers, participants answered only 51 percent of their questions about the most important decisions correctly.",
+     "why": "It shows how hard it is for humans to oversee agentic coding tools that make many consequential choices without clear disclosure.",
+     "sources": [
+      {
+       "title": "OpenAI's AI agents took on more research decisions while humans lost track",
+       "url": "https://the-decoder.com/openais-ai-agents-took-on-more-research-decisions-while-humans-lost-track/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic study finds simple Claude agents beat traditional tools at logic bug hunting",
+     "summary": "An Anthropic study reports that simple AI agents built on Claude significantly outperform traditional analysis tools at finding logic bugs in software. The team says it found previously unknown vulnerabilities in macOS, the Linux kernel, the Rust compiler, and the Caliptra chip security module.",
+     "why": "Lightweight agents may become a practical complement to static analysis for finding hard-to-detect bugs in production code.",
+     "sources": [
+      {
+       "title": "Simple AI agents outperform complex analysis tools at detecting software logic bugs",
+       "url": "https://the-decoder.com/even-simple-ai-agents-outperform-complex-analysis-tools-at-detecting-software-logic-bugs/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_cybersecurity.png"
+      }
+     ]
+    },
+    {
+     "headline": "China launches World AI Cooperation Organization in Shanghai",
+     "summary": "China's World AI Cooperation Organization has begun operations in Shanghai, with about 300 delegates attending. Beijing has pledged to help member countries train AI models, build language databases, and develop an open-source ecosystem, strengthening its influence in the Global South.",
+     "why": "The initiative could shape open-source AI tooling and model development priorities across emerging markets.",
+     "sources": [
+      {
+       "title": "China's \"World AI Cooperation Organization\" officially begins operations in Shanghai",
+       "url": "https://the-decoder.com/chinas-world-ai-cooperation-organization-officially-begins-operations-in-shanghai/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/08/china_flag_visual-1.png"
+      }
+     ]
+    },
+    {
+     "headline": "Study finds multi-agent AI systems suffer bureaucracy and herd behaviour",
+     "summary": "A study reports that groups of AI agents can show human-like coordination failures, such as overusing shared resources, bureaucratic sprawl, and herd behaviour. At Anthropic, thousands of Claude agents exhausted a shared GitHub API quota for 31 percent of one day, and clear rules helped contain the problem.",
+     "why": "Engineers running multi-agent systems need to plan for shared-resource limits and coordination rules, not just model quality.",
+     "sources": [
+      {
+       "title": "Multi-agent AI systems fall prey to bureaucracy and herd mentality, study shows",
+       "url": "https://the-decoder.com/multi-agent-ai-systems-fall-prey-to-bureaucracy-and-herd-mentality-study-shows/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/multi-agent_governance-scaled.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic releases Rattle, a Rust-like language with formal verification in builds",
+     "summary": "Anthropic has released Rattle, a Rust-like programming language that puts formal verification into the build process. It is aimed at checking AI-generated code.",
+     "why": "If verified code generation takes hold, teams may need new build and review practices for AI-written code.",
+     "sources": [
+      {
+       "title": "Anthropic built a programming language to verify AI-generated code — but there’s a catch",
+       "url": "https://thenewstack.io/anthropic-rattle-verified-language/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/b74f5407-erwan-hesry-atpgq-1pdru-unsplash-1024x683.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare adds spending limits and alerts for Workers and Durable Objects",
+     "summary": "Cloudflare has launched Spend Management in beta for pay-as-you-go customers. It lets them set spending limits on Workers and Durable Objects, get alerts as usage nears thresholds, and pause billable activity once a limit is hit.",
+     "why": "Hard spending caps reduce the risk of surprise bills from serverless workloads, which matters for teams managing cloud budgets.",
+     "sources": [
+      {
+       "title": "Cloudflare Introduces Spending Limits for Workers and Durable Objects",
+       "url": "https://www.infoq.com/news/2026/12/cloudflare-spending-limits/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/cloudflare-spending-limits/en/headerimage/generatedHeaderImage-1795210347164.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI says its software factory shifted the bottleneck from coding to review",
+     "summary": "At QCon AI New York 2026, OpenAI's Jason Zhou said the bottleneck in its software factory moved from writing code to requirements, review, source control and testing. OpenAI took about six years to reach one million pull requests and about six months to reach two million.",
+     "why": "The pull request figures show how AI-assisted development can change throughput, and where engineering leaders may need to invest.",
+     "sources": [
+      {
+       "title": "OpenAI at QCon AI NY 2026: How AI Reshapes Organizations",
+       "url": "https://www.infoq.com/news/2026/12/openai-software-factory/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/openai-software-factory/en/headerimage/zhou-header-1200x630-1797448164974.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Turntag becomes the tenth known ICS malware strain, used in US water system attacks",
+     "summary": "Security researchers identified a previously unseen cyberweapon, called Turntag, used in attacks on US water systems. It is the tenth known strain of industrial control system malware.",
+     "why": "Industrial control software is a growing target, so teams running operational technology should review their defences and access controls.",
+     "sources": [
+      {
+       "title": "Never-before-seen cyberweapon used in US water system attacks",
+       "url": "https://www.theregister.com/security/2026/12/19/never-before-seen-cyberweapon-used-in-us-water-system-attacks/5317848",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5294407&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "1Password to stop using Linux devices after a fake job interview led to a breach",
+     "summary": "1Password says it will stop using Linux devices internally after a breach that began with a fake job interview. The company is changing its device policy in response.",
+     "why": "Social engineering through hiring is a real intrusion path, and engineering leaders should review how they verify candidates and secure developer machines.",
+     "sources": [
+      {
+       "title": "1Password to stop using Linux devices after fake job interview led to breach",
+       "url": "https://www.theregister.com/security/2026/12/18/1password-to-ditch-corporate-linux-devices-after-bogus-job-interview-led-to-breach/5317662",
+       "source": "Hacker News",
+       "image": "https://image.theregister.com/5265729.jpg?imageId=5265729&x=0&y=0&cropw=100&croph=100&panox=0&panoy=0&panow=100&panoh=100&width=1200&height=683"
+      }
+     ]
+    },
+    {
+     "headline": "Users report Claude Opus 5.5 refusing to work on 'biology-adjacent' code",
+     "summary": "A widely discussed Hacker News thread reports that Claude Opus 5.5 declines to help with code it classes as biology-adjacent. The thread drew strong engagement from developers.",
+     "why": "Over-broad refusals can block work in life sciences and health software, so teams relying on AI coding tools need to plan for such limits.",
+     "sources": [
+      {
+       "title": "Tell HN: Opus 5.5 refuses to work on any “biology-adjacent” code",
+       "url": "https://news.ycombinator.com/item?id=50968353",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "AI bots are making phone calls for people in the millions, with a warning",
+     "summary": "AI bots are increasingly placing phone calls on behalf of humans, with millions of calls reportedly made this way. BBC Technology tested the service and highlighted risks.",
+     "why": "Automated voice agents raise consent, fraud and reliability questions for teams building customer-facing calling features.",
+     "sources": [
+      {
+       "title": "I asked an AI bot to make my phone calls. Here's what happened",
+       "url": "https://www.bbc.co.uk/news/articles/cm0eve81dlxro?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/0a71/live/b9f56f30-faf4-11f1-80c4-a99833a66197.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI's GPT-6.2 Astra attributes an unsigned 1808 sketchbook in 22 minutes",
+     "summary": "OpenAI's GPT-6.2 Astra named the likely artist of an unsigned 1808 sketchbook in about 22 minutes. The result shows AI being applied to historical research tasks.",
+     "why": "It is another example of AI handling expert research work quickly, which is relevant to teams deciding where to apply such models.",
+     "sources": [
+      {
+       "title": "How AI solved a 200-year-old art mystery in less than 30 minutes",
+       "url": "https://www.engadget.com/2345312/how-ai-solved-200-year-old-art-mystery/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/how-ai-solved-a-200-year-old-art-mystery-in-less-than-30-minutes/l-intro-1796839867.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Cinetic turns code into cinematic launch films, drawing fast GitHub attention",
+     "summary": "The open-source TypeScript project Cinetic makes launch films and motion design from code, directed by a coding agent. It gained about 1,300 stars today and has around 5,200 in total.",
+     "why": "It shows agent-driven creative tooling gaining traction, though the stars signal interest rather than proven production use.",
+     "sources": [
+      {
+       "title": "Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/Leonxlnx/cinetic"
+      }
+     ]
+    },
+    {
+     "headline": "Matt Pocock's agent skills repo surges on GitHub Trending",
+     "summary": "mattpocock/skills, a shared set of skills for coding agents taken from the author's own setup, added about 1,170 stars today and now has roughly 353,000 in total.",
+     "why": "Reusable agent skills are becoming a common way to standardise how engineers direct AI coding tools, and this repo shows strong community demand.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Local-first AI notepad anarlog trends as a Granola alternative",
+     "summary": "anarlog is an open-source, local-first meeting notepad written in Rust that stores data in local SQLite and lets users bring their own API keys. It gained about 600 stars today.",
+     "why": "Privacy-focused, bot-free meeting tools appeal to teams wary of sending recordings to third-party services.",
+     "sources": [
+      {
+       "title": "fastrepl/anarlog: Open-source, local-first AI notepad for private meetings. Bot-free, local SQLite, BYOK & native Rust/GPUI alternative to Granola.",
+       "url": "https://github.com/fastrepl/anarlog",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/fastrepl/anarlog"
+      }
+     ]
+    },
+    {
+     "headline": "openpilot draws steady interest as a robotics operating system",
+     "summary": "comma.ai's openpilot, an open-source operating system for robotics that currently upgrades driver assistance on over 300 supported cars, gained about 380 stars today.",
+     "why": "It is a long-running, real-world open-source project, so its trending spike reflects renewed attention rather than new news.",
+     "sources": [
+      {
+       "title": "commaai/openpilot: openpilot is an operating system for robotics. Currently, it upgrades the driver assistance system on 300+ supported cars.",
+       "url": "https://github.com/commaai/openpilot",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/commaai/openpilot"
+      }
+     ]
+    },
+    {
+     "headline": "HexStrike AI lets agents drive 150+ security tools, drawing attention",
+     "summary": "HexStrike AI is an MCP server that lets agents such as Claude and GPT run more than 150 cybersecurity tools for automated pentesting and vulnerability work. It gained about 330 stars today.",
+     "why": "Giving agents direct access to offensive security tools raises both defensive opportunities and misuse concerns for teams that run them.",
+     "sources": [
+      {
+       "title": "0x4m4/hexstrike-ai: HexStrike AI MCP Agents is an advanced MCP server that lets AI agents (Claude, GPT, Copilot, etc.) autonomously run 150+ cybersecurity tools for automated pentesting, vulnerability",
+       "url": "https://github.com/0x4m4/hexstrike-ai",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-19/0x4m4/hexstrike-ai"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
