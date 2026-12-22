@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 22 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-22</link>
+    <guid isPermaLink="false">daily-brief-2026-12-22</guid>
+    <pubDate>Tue, 22 Dec 2026 13:42:15 +0100</pubDate>
+    <description>Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices: Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. Artificial Analysis ranks Opus 5.6 first on its Intelligence Index at under half the cost per task of Fable 5.2, and Sonnet 5.6 is now the default for free users.
+
+OpenAI's GPT-6.2 Cyber can patch software without access to source code: OpenAI released GPT-6.2 Cyber on Monday, a model that can patch software without access to its source code. The company urged software vendors to scan what they ship.
+
+Ivanti takes its IT service management cloud offline after AI-powered attack: Ivanti has pulled its IT service management cloud offline. Attackers used stolen application credentials to access customers' Microsoft environments, and no restoration timeline has been given.</description>
+  </item>
+  <item>
     <title>Daily brief, 21 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-21</link>
     <guid isPermaLink="false">daily-brief-2026-12-21</guid>

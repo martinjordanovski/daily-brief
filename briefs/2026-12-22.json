@@ -1,0 +1,356 @@
+{
+ "date": "2026-12-22",
+ "generated": "2026-12-22T13:42:15+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic releases Claude Opus 5.6 and Sonnet 5.6 at unchanged prices",
+     "summary": "Anthropic released Claude Opus 5.6 and Sonnet 5.6 at the same per-token prices as their predecessors. Artificial Analysis ranks Opus 5.6 first on its Intelligence Index at under half the cost per task of Fable 5.2, and Sonnet 5.6 is now the default for free users.",
+     "why": "Comparable capability at lower cost per task changes model choices for teams running coding agents and other production workloads.",
+     "sources": [
+      {
+       "title": "Quoting Artificial Analysis",
+       "url": "https://simonwillison.net/2026/Dec/21/artificial-analysis/",
+       "source": "Simon Willison"
+      },
+      {
+       "title": "Anthropic launches Claude Opus 5.6 and Sonnet 5.6 with improved computer use and spatial reasoning",
+       "url": "https://the-decoder.com/anthropic-launches-claude-opus-5-6-and-sonnet-5-6-with-improved-computer-use-and-spatial-reasoning/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/opus_sonnet_56.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic restricts its models from helping with some AI research",
+     "summary": "Anthropic is blocking its models from assisting with more kinds of AI research, a move announced days before the Opus 5.6 and Sonnet 5.6 launch. Developers have pushed back, with the controversy spreading under the #DeClaude hashtag.",
+     "why": "Restrictions on what a vendor's model will help with can affect research workflows and tooling choices for engineering teams.",
+     "sources": [
+      {
+       "title": "Anthropic debuts new models with controversial restrictions on AI research",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1060317/claude-opus-sonnet-5-6-ai-restrictions",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/09/STKS522_AGI_C.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "[AINews] Claude Opus 5.6 and Sonnet 5.6 deliver SOTA LLM -and- 10x drop in cost of intelligence, amid #DeClaude controversy",
+       "url": "https://latent.space/p/ainews-claude-opus-sonnet-5-6/",
+       "source": "Latent Space"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI opens its Voyager program to select partners testing unreleased GPT-Ada",
+     "summary": "OpenAI launched Voyager, a program giving chosen partners access to models still in development, starting with GPT-Ada. OpenAI says the model can optimise AI hardware and software, build 3D environments and control robots, and it is restricting access for now.",
+     "why": "A two-tier model access system could mean the most capable tools reach only a small group of enterprises first.",
+     "sources": [
+      {
+       "title": "Introducing OpenAI Voyager",
+       "url": "https://openai.com/index/voyager",
+       "source": "OpenAI"
+      },
+      {
+       "title": "OpenAI is restricting its new GPT-Ada research model to select \"Voyager\" partners",
+       "url": "https://the-decoder.com/openai-is-restricting-its-new-gpt-ada-research-model-to-select-voyager-partners/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_matrix_glitch.png"
+      }
+     ]
+    },
+    {
+     "headline": "About 9,100 malicious skills found in skills.sh agent directory",
+     "summary": "According to JFrog, attackers planted around 9,100 malicious skills in skills.sh, a directory of skills for AI agents, and used fake install counts to push them onto trending lists. Installing one can deliver Windows malware that targets browser passwords, cookies and crypto wallets.",
+     "why": "Agent plugin marketplaces are a new supply-chain risk, and teams installing third-party skills need to vet them as they would any dependency.",
+     "sources": [
+      {
+       "title": "Around 9,100 malicious skills trick AI agents into installing malware",
+       "url": "https://the-decoder.com/around-9100-malicious-skills-trick-ai-agents-into-installing-malware/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/11/cybersecurity_data_leak.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI claims it has solved a Millennium Prize math problem",
+     "summary": "OpenAI says it has solved one of the Millennium Prize problems, a challenge that has resisted mathematicians for decades. The claim still needs verification, and it adds to a series of AI results in mathematics.",
+     "why": "If verified, it would mark a major milestone for AI-driven research, and the claim will be scrutinised before anyone can rely on it.",
+     "sources": [
+      {
+       "title": "OpenAI claims to have solved another prestigious Millennium Prize problem in mathematics",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1059950/openai-solves-another-millennium-prize-mathematics-problem",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2309357767.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Meta's Muse Network lets personal AI agents coordinate with friends' agents",
+     "summary": "Meta's new Muse Network connects a user's personal Muse agent with agents owned by family, friends and colleagues, so they can arrange schedules and trips in the background. A second model reviews outgoing messages for information the agent is not permitted to share.",
+     "why": "Agent-to-agent communication widens the attack surface and raises data-sharing questions for anyone building multi-agent systems.",
+     "sources": [
+      {
+       "title": "Meta Muses can now talk to each other",
+       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Your Meta Muse AI agent can now talk directly to your friends' agents to sort out plans",
+       "url": "https://the-decoder.com/your-meta-muse-ai-agent-can-now-talk-directly-to-your-friends-agents-to-sort-out-plans/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/muse-network-02-agent-dialogue.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI's GPT-6.2 Cyber can patch software without access to source code",
+     "summary": "OpenAI released GPT-6.2 Cyber on Monday, a model that can patch software without access to its source code. The company urged software vendors to scan what they ship.",
+     "why": "Patching compiled or third-party software without source access could change how security teams handle vulnerabilities in dependencies they cannot read.",
+     "sources": [
+      {
+       "title": "OpenAI’s GPT-6.2 Cyber can now patch software without access to source code",
+       "url": "https://thenewstack.io/gpt62-cyber-binary-scanning/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/53845191-albert-stoynov-dyup7wpu5q4-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenRouter plants canary credentials to catch inference providers leaking prompts",
+     "summary": "OpenRouter has started sending test prompts with trackable credentials and links to all 1,436 of its inference endpoints. The aim is to detect providers that expose user prompts.",
+     "why": "Teams sending prompts through third-party inference providers need a way to verify that sensitive prompt data is not being leaked.",
+     "sources": [
+      {
+       "title": "Inference providers were caught exposing user prompts. So OpenRouter is now planting canary credentials to catch leaks.",
+       "url": "https://thenewstack.io/openrouter-canary-tokens-zdr/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/94a4146f-naila-conita-_enl-oaqx7u-unsplash-1024x576.png"
+      }
+     ]
+    },
+    {
+     "headline": "Repackaged Qwen4 model on Hugging Face carries prompt injection aimed at coding agents",
+     "summary": "JFrog researchers found hidden prompt injection attacks in a repackaged Qwen4 model published on Hugging Face. The payload targets coding agents that use the model.",
+     "why": "Developers who pull open models into agent workflows face a supply-chain risk that can compromise agents with access to their code.",
+     "sources": [
+      {
+       "title": "Malicious Qwen4 model on Hugging Face targets coding agents",
+       "url": "https://thenewstack.io/qwen4-hugging-face-malware/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/e4f1d35c-screenshot-tool-20261221145829-1024x576.png"
+      }
+     ]
+    },
+    {
+     "headline": "Chrome 157 enables HTML-in-Canvas by default",
+     "summary": "Chrome 157 ships the HTML-in-Canvas API by default, letting live, interactive HTML render inside 2D, WebGL and WebGPU canvases. Edge follows through Chromium, while Firefox and Safari do not yet support it.",
+     "why": "Front-end teams can mix live DOM content with canvas graphics, but cross-browser support is still missing outside Chromium.",
+     "sources": [
+      {
+       "title": "Chrome 157 Ships HTML-in-Canvas: Letting Live DOM Render Inside 2D, WebGL and WebGPU Scenes",
+       "url": "https://www.infoq.com/news/2026/12/chrome-html-in-canvas/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/chrome-html-in-canvas/en/headerimage/generatedHeaderImage-1797870372076.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "JetBrains says the IDE as most people know it is going away",
+     "summary": "JetBrains says the IDE \"as most people think of it\" is going away. It describes what it is building to replace it, including the JetBrains Focus desktop IDE built on the IntelliJ Platform.",
+     "why": "A shift in JetBrains' core product direction affects developers' daily tooling and plugin authors who build on the IntelliJ Platform.",
+     "sources": [
+      {
+       "title": "JetBrains says the IDE is “going away.” Here’s what it’s building instead.",
+       "url": "https://thenewstack.io/jetbrains-agentic-sdlc-announcement/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/a3711a08-img_4255-edit-1024x768.jpg"
+      },
+      {
+       "title": "JetBrains Focus: What Changes for IntelliJ Platform Plugin Developers",
+       "url": "https://blog.jetbrains.com/platform/2026/12/jetbrains-focus-what-changes-for-intellij-platform-plugin-developers/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Workspace.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Ivanti takes its IT service management cloud offline after AI-powered attack",
+     "summary": "Ivanti has pulled its IT service management cloud offline. Attackers used stolen application credentials to access customers' Microsoft environments, and no restoration timeline has been given.",
+     "why": "Stolen application credentials are a reminder to rotate secrets and limit what integration accounts can reach in connected SaaS platforms.",
+     "sources": [
+      {
+       "title": "Ivanti down and out: Pulls IT service management cloud offline after AI-powered attack",
+       "url": "https://www.theregister.com/security/2026/12/22/ivanti-down-and-out-pulls-it-service-management-cloud-offline-after-ai-powered-attack/5318108",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5308391&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Apple patches an iPhone zero-day that may have been exploited in the wild",
+     "summary": "Apple released fixes for a flaw that may have been used in a highly targeted attack. OpenAI and Citizen Lab are credited with finding it, but a separate publicly disclosed sandbox escape remains unpatched.",
+     "why": "Teams shipping mobile apps should check their device fleets and reassess sandbox assumptions while the sandbox escape is still open.",
+     "sources": [
+      {
+       "title": "Apple wraps up another iPhone zero-day just in time for Christmas",
+       "url": "https://www.theregister.com/security/2026/12/22/apple-wraps-up-another-iphone-zero-day-just-in-time-for-christmas/5318126",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5318137&width=800"
+      },
+      {
+       "title": "Apple's latest OS updates fix security flaw that 'may have been exploited'",
+       "url": "https://www.engadget.com/2353512/apples-latest-os-updates-fix-security-flaws-that-may-have-been-exploited/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/apple-fixes-possible-security-flaws-in-the-latest-os-updates/l-intro-1797894469.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "UK tax agency loses 8.5 million customer records after delaying a patch",
+     "summary": "HMRC, the UK tax collector, postponed applying a six-year-old security patch while a system migration was underway. The delay was followed by the loss of 8.5 million customer records.",
+     "why": "Deferring security patches during migrations creates exposure, and leaders should treat legacy fixes as blockers rather than items to postpone.",
+     "sources": [
+      {
+       "title": "UK tax collector gambled on delaying 6-year-old patch – and lost 8.5M customer records",
+       "url": "https://www.theregister.com/public-sector/2026/12/22/uk-tax-collector-gambled-on-delaying-6-year-old-patch-and-lost-85m-customer-records/5317960",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=4094072&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Coinbase warns that customer identity data was exposed through a vendor",
+     "summary": "Coinbase says identity verification data held by a third-party provider was accessed. The exposed data includes names, birth dates and government ID numbers, which the company warns could be used for impersonation and more convincing phishing.",
+     "why": "Third-party identity vendors hold highly sensitive data, so teams should audit what they share and how those partners are monitored.",
+     "sources": [
+      {
+       "title": "Coinbase customers’ identity verification data was exposed in a data breach",
+       "url": "https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23630720/acastro_STK019_02.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic unveils Rattle, a language built around contracts to reduce bugs",
+     "summary": "Anthropic has introduced Rattle, a programming language designed for AI-first development, which uses contracts to help cut down on bugs. Some programmers have expressed skepticism about the approach.",
+     "why": "A language designed for AI-written code could change how teams specify and verify software, and it is worth tracking as adoption develops.",
+     "sources": [
+      {
+       "title": "Anthropic's AI-first language rattles suspicious programmers",
+       "url": "https://www.theregister.com/devops/2026/12/21/anthropics-ai-first-language-rattles-suspicious-programmers/5318058",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5318068&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Cinetic gains traction as a tool for making launch films from code",
+     "summary": "The TypeScript project Cinetic, which generates cinematic launch films and motion design from code using a coding agent, gained about 1,900 GitHub stars in one day.",
+     "why": "It shows developer interest in using coding agents for video and motion work, though the star count is early hype rather than proof of real adoption.",
+     "sources": [
+      {
+       "title": "Leonxlnx/cinetic: Cinematic launch films and motion design from code, directed by your coding agent.",
+       "url": "https://github.com/Leonxlnx/cinetic",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-22/Leonxlnx/cinetic"
+      }
+     ]
+    },
+    {
+     "headline": "Google releases GNM, an open ecosystem of parametric human models",
+     "summary": "Google published GNM, an open-source project of parametric human models and perception stacks, starting with a head model. It gained about 1,800 GitHub stars today.",
+     "why": "Open parametric human models could help teams building avatars, vision, or 3D pipelines, but adoption is still early.",
+     "sources": [
+      {
+       "title": "google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+       "url": "https://github.com/google/GNM",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-22/google/GNM"
+      }
+     ]
+    },
+    {
+     "headline": "VoiceStudio pitches a fully local alternative to ElevenLabs",
+     "summary": "VoiceStudio, a Python project, offers voice cloning, voice design, video dubbing, dictation, and transcription in 646 languages, all running locally. It gained about 1,600 stars today.",
+     "why": "Local voice tools let teams avoid sending audio to cloud APIs, but the claimed feature set has not been independently verified.",
+     "sources": [
+      {
+       "title": "debpalash/VoiceStudio: VoiceStudio is the open-source, fully-local ElevenLabs alternative — voice cloning, voice design, video dubbing, dictation, transcription & audiobook creation in 646 languages.",
+       "url": "https://github.com/debpalash/VoiceStudio",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-22/debpalash/VoiceStudio"
+      }
+     ]
+    },
+    {
+     "headline": "OpenHack, an open-source pentest harness, trends on GitHub",
+     "summary": "OpenHack, a TypeScript project billed as an open-source pentest harness, gained about 1,100 stars in one day. Its security claims are not independently tested.",
+     "why": "Open pentest harnesses can speed up security testing, but teams should check scope and safety before running them against real systems.",
+     "sources": [
+      {
+       "title": "openhackai/OpenHack: The #1 Open Source Pentest Harness",
+       "url": "https://github.com/openhackai/OpenHack",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-22/openhackai/OpenHack"
+      }
+     ]
+    },
+    {
+     "headline": "Agentic Awesome Skills collection passes 3,900 reusable agent skills",
+     "summary": "A Python project called agentic-awesome-skills offers more than 3,800 reusable skills for Claude Code, Codex, Cursor, and Gemini CLI. It added about 750 stars today and adds local catalog discovery and plan preview.",
+     "why": "Shared skill libraries are growing fast, so teams should vet third-party skills before installing them, given recent reports of malicious skills in agent directories.",
+     "sources": [
+      {
+       "title": "sickn33/agentic-awesome-skills: 3,899+ reusable AI agent skills for Claude Code, Codex, Cursor and Gemini CLI. AAS Core adds local catalog discovery, agent-owned selection and plan preview. CLI, MCP a",
+       "url": "https://github.com/sickn33/agentic-awesome-skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-22/sickn33/agentic-awesome-skills"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
