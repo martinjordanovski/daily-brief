@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 23 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-23</link>
+    <guid isPermaLink="false">daily-brief-2026-12-23</guid>
+    <pubDate>Wed, 23 Dec 2026 13:19:36 +0100</pubDate>
+    <description>Google says AI search is sending far fewer visitors to websites: Google acknowledged in a Cloud blog post, since deleted, that AI search features are reducing traffic to the sites they draw from. The post was spotted by Search Engine Roundtable.
+
+HashiCorp suspends HCP Terraform after CI credential theft: Attackers used compromised HashiCorp automation accounts to run credential-stealing code. The breach exposed release-signing keys and cloud credentials used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp restricted releases, rotated credentials and suspended HCP Terraform.
+
+Eight-year-old Linux kernel flaw lets attackers gain root access: A privilege escalation flaw in the Linux kernel, dating back to December 2018, allows attackers to gain root access. It is a reminder that long-standing kernel bugs can remain exploitable for years.</description>
+  </item>
+  <item>
     <title>Daily brief, 22 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-22</link>
     <guid isPermaLink="false">daily-brief-2026-12-22</guid>

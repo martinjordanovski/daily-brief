@@ -1,0 +1,342 @@
+{
+ "date": "2026-12-23",
+ "generated": "2026-12-23T13:19:36+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Google says AI search is sending far fewer visitors to websites",
+     "summary": "Google acknowledged in a Cloud blog post, since deleted, that AI search features are reducing traffic to the sites they draw from. The post was spotted by Search Engine Roundtable.",
+     "why": "Falling referral traffic affects anyone whose product, content or revenue depends on search visibility.",
+     "sources": [
+      {
+       "title": "Google admits AI search is making ‘far fewer people’ visit websites",
+       "url": "https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25842654/STK093_GOOGLE_E.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Meta's Muse agents can now coordinate with each other through Muse Network",
+     "summary": "Meta launched Muse Network, which lets a user's personal AI agent connect with agents owned by friends, family and colleagues to coordinate and exchange information. An Indian nonprofit has asked the competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed.",
+     "why": "Agent-to-agent interoperability and platform access rules could shape how software integrates with AI assistants.",
+     "sources": [
+      {
+       "title": "Meta Muses can now talk to each other",
+       "url": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Indian nonprofit asks competition regulator to block Muse on WhatsApp unless rival AI assistants are allowed",
+       "url": "https://techcrunch.com/2026/12/22/indian-nonprofit-asks-competition-regulator-to-block-muse-on-whatsapp-unless-rival-ai-assistants-are-allowed/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    },
+    {
+     "headline": "Mathematicians question OpenAI and Anthropic's claimed mathematical breakthroughs",
+     "summary": "OpenAI and Anthropic have claimed to solve major open mathematics problems, but critics say they have not shown their work or properly announced the results. The field expects published working.",
+     "why": "It highlights how unverified AI capability claims can mislead engineering leaders evaluating these tools.",
+     "sources": [
+      {
+       "title": "Mathematicians challenge OpenAI to show its receipts",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061344/mathematicians-challenge-openai-to-show-receipts-millennium-prize",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/10/STKS537_AI_MATH_8.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare drops its no-training claim for LLMs from its Responsible AI page",
+     "summary": "Cloudflare's Responsible AI page no longer states that the company does not train large language models on customer data. The change drew strong discussion on Hacker News.",
+     "why": "Changes to a vendor's data-use commitments matter for teams deciding which services can process their code or customer data.",
+     "sources": [
+      {
+       "title": "Cloudflare's Responsible AI page stops saying they don't train LLMs on your data",
+       "url": "https://news.ycombinator.com/item?id=51016411",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Claude now writes nearly all code merged at Anthropic, per Claude Code lead",
+     "summary": "Boris Cherny, who led the Claude Code team, said Claude wrote a low single-digit share of merged code when Claude Code launched in February 2025. He said it now writes nearly 100%, and that he has not written code by hand in over a year.",
+     "why": "It offers a concrete, first-hand data point on how far AI-generated code has reached in a major engineering organisation.",
+     "sources": [
+      {
+       "title": "Quoting Boris Cherny",
+       "url": "https://simonwillison.net/2026/Dec/23/boris-cherny/",
+       "source": "Simon Willison"
+      }
+     ]
+    },
+    {
+     "headline": "Grammarly parent agrees to pay up to $3.5M over 'Expert Review' AI feature",
+     "summary": "Superhuman, which owns Grammarly, agreed to pay $3 million to $3.5 million to settle a class action over its Expert Review feature. The suit alleged the feature used the names of Verge staff and other experts without permission.",
+     "why": "The settlement shows the legal risk of using real people's identities in AI product features without consent.",
+     "sources": [
+      {
+       "title": "Grammarly settles lawsuit from authors over its AI ‘expert review’ feature",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "HashiCorp suspends HCP Terraform after CI credential theft",
+     "summary": "Attackers used compromised HashiCorp automation accounts to run credential-stealing code. The breach exposed release-signing keys and cloud credentials used to build and distribute Terraform, Vault, Packer and Consul. HashiCorp restricted releases, rotated credentials and suspended HCP Terraform.",
+     "why": "A compromised build pipeline can leak the signing keys and cloud secrets behind widely used infrastructure tools, so teams should review their CI credentials and dependencies.",
+     "sources": [
+      {
+       "title": "HashiCorp Suspends HCP Terraform After CI Credential Theft",
+       "url": "https://www.infoq.com/news/2026/12/hashicorp-ci-credential-theft/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/hashicorp-ci-credential-theft/en/headerimage/generatedHeaderImage-1797815119809.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Cloudflare reports sharp rise in AI-driven attacks and launches Autonomous WAF",
+     "summary": "Cloudflare says incident response calls rose 3,000% since December 1 as attackers use agentic frameworks against non-production sites, APIs and stolen tokens. It also introduced Autonomous WAF in closed beta, which studies traffic over minutes to spot attack campaigns and suggest blocking rules.",
+     "why": "AI agents can probe applications with requests that look harmless one by one, so defences increasingly need to watch behaviour over time, not single requests.",
+     "sources": [
+      {
+       "title": "Lessons from the front lines: Defending against AI-powered cyber attacks",
+       "url": "https://blog.cloudflare.com/defending-against-ai-powered-cyber-attacks/",
+       "source": "Cloudflare Blog",
+       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFBE61HY3EWQ0STG87FT6KC.png"
+      },
+      {
+       "title": "Introducing Autonomous WAF: The attack is in the pattern",
+       "url": "https://blog.cloudflare.com/autonomous-waf/",
+       "source": "Cloudflare Blog",
+       "image": "https://blog.cloudflare.com/_emdash/api/media/file/01MAFQB27PK20VCWVA8A9YXPAW.png"
+      }
+     ]
+    },
+    {
+     "headline": "Google's oversight agent cuts successful attacks on AI coding agents by 75%",
+     "summary": "Google tested a security oversight agent against 30 million actions taken by AI coding agents. In adversarial testing it cut successful attacks by 75% compared with an AI-only monitor.",
+     "why": "Teams letting coding agents act on their codebases may need an independent monitoring layer rather than relying on the agent's own safeguards.",
+     "sources": [
+      {
+       "title": "Google monitored 30 million AI coding agent actions — here’s what it caught",
+       "url": "https://thenewstack.io/deepmind-security-oversight-agent/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/e7811f24-allison-saeng-tjkcnr1nqzo-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic routes code reviews by risk, cutting reverts by two-thirds",
+     "summary": "Anthropic rebuilt its code review process after pull request volume surged. Its beta Claude Approvals engine sends each change to zero, one or two human reviewers and audits production outcomes daily. By November 2026, 96% of changes needed one reviewer or fewer, and reverts dropped from 4.9 to 1.6.",
+     "why": "Outcome-based review policies offer a way for engineering leaders to keep up with AI-driven code volume without adding reviewers to every change.",
+     "sources": [
+      {
+       "title": "Anthropic Scales Code Review with Outcome-Driven Policies, Cutting Reverts by Two-Thirds",
+       "url": "https://www.infoq.com/news/2026/12/ai-code-review/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/ai-code-review/en/headerimage/generatedHeaderImage-1797945627209.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Node.js 27 alpha starts new annual release cadence",
+     "summary": "The first Node.js 27 alpha is the first release under the project's new yearly schedule. It moves to V8 15.6, adds new ECMAScript iterator features, upgrades OpenSSL to 4.1.0 and changes serialization and memory defaults. Breaking changes may still appear, and alpha builds are not meant for production.",
+     "why": "Developers and platform teams can start testing the upcoming changes to serialization, memory defaults and TLS early, before they reach stable releases.",
+     "sources": [
+      {
+       "title": "Node.js 27 Alpha: First Release Under New Annual Cadence with V8 15.6 and New ECMAScript Features",
+       "url": "https://www.infoq.com/news/2026/12/node-27-alpha/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/node-27-alpha/en/headerimage/generatedHeaderImage-1797960321199.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Eight-year-old Linux kernel flaw lets attackers gain root access",
+     "summary": "A privilege escalation flaw in the Linux kernel, dating back to December 2018, allows attackers to gain root access. It is a reminder that long-standing kernel bugs can remain exploitable for years.",
+     "why": "Teams running Linux servers, containers, or CI runners should check kernel versions and patch levels, since root access compromises everything on the host.",
+     "sources": [
+      {
+       "title": "An 8-year-old Linux kernel flaw gives attackers root access",
+       "url": "https://arstechnica.com/gadgets/2026/12/dirty-wrap-is-the-latest-in-a-string-of-linux-kernel-vulnerabilities/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/Dirty_Wrap_Fedora_Sudo_User-e1797964681736-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "US charges two alleged key ShinyHunters hackers in unsealed indictment",
+     "summary": "US authorities have unsealed an indictment naming two individuals accused of being central members of the ShinyHunters hacking group. If convicted, they face decades in prison.",
+     "why": "ShinyHunters has been linked to data theft campaigns, so security and platform teams may want to review exposure to similar credential and data-extortion attacks.",
+     "sources": [
+      {
+       "title": "US unseals indictment unmasking two allegedly key ShinyHunters hackers",
+       "url": "https://arstechnica.com/tech-policy/2026/12/us-unseals-indictment-unmasking-two-allegedly-key-shinyhunters-hackers/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-1608428927-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "FTC sues Roblox and its CEO over alleged misleading child safety claims",
+     "summary": "The Federal Trade Commission, together with Pennsylvania and Utah, filed a lawsuit against Roblox and CEO David Baszucki. It alleges deceptive practices, misleading parents about safety features, and failing to protect children's and teens' personal data.",
+     "why": "The case targets how platforms describe their safety and data protections, which matters for any team making privacy or child-safety claims in products.",
+     "sources": [
+      {
+       "title": "FTC sues Roblox for allegedly misleading parents about child safety",
+       "url": "https://www.theverge.com/policy/1060985/roblox-ftc-child-safety-lawsuit",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/24369733/STK146_Roblox.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "FTC sues Roblox for allegedly deceiving parents about child safety",
+       "url": "https://techcrunch.com/2026/12/22/ftc-sues-roblox-for-allegedly-deceiving-parents-about-child-safety/",
+       "source": "TechCrunch"
+      }
+     ]
+    },
+    {
+     "headline": "SpaceX recovers an entire Starship launch system for the first time",
+     "summary": "During Starship's 16th flight test, SpaceX recovered both the heavy booster and the spacecraft. The company says it is the first time an entire orbital launch system has been recovered.",
+     "why": "Reusable hardware at this scale changes launch economics, and the approach shows how far rapid iteration and recovery engineering have come.",
+     "sources": [
+      {
+       "title": "SpaceX recovered Starship and its booster together for the first time",
+       "url": "https://techcrunch.com/2026/12/22/spacex-recovered-starship-and-its-booster-together-for-the-first-time/",
+       "source": "TechCrunch"
+      },
+      {
+       "title": "SpaceX recovers its entire Starship launch vehicle for the first time",
+       "url": "https://www.engadget.com/2354936/spacex-recovers-starship-launch-vehicle-first-time/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/spacex-recovers-its-entire-starship-launch-system-for-the-first-time/l-intro-1797989894.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "UTM 5 adds snapshots and disposable VMs for Apple Virtualization",
+     "summary": "UTM 5, a virtual machine app, now supports snapshots and disposable virtual machines on Apple's Virtualization framework. The release was shared on Hacker News.",
+     "why": "Snapshots and throwaway VMs make it easier for developers to test builds and risky changes on macOS without affecting their main environment.",
+     "sources": [
+      {
+       "title": "UTM 5 brings snapshots and disposable VMs to Apple Virtualization",
+       "url": "https://github.com/utmapp/UTM/releases/tag/v5.0.8",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/5da274296833e24d5536c5e710aa199633464126a7eb7fa1459010a2328d2c49/utmapp/UTM/releases/tag/v5.0.8"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "NVIDIA's open computer-use agent NOCA surges on GitHub Trending",
+     "summary": "NVIDIA's NOCA, a computer-use agent and CLI for desktop, browser and terminal tasks on isolated machines, gained about 2,500 GitHub stars in one day and has around 8,700 in total. Its popularity is a sign of interest, not proof that it works well in practice.",
+     "why": "Agents that operate real desktops and terminals raise new questions about isolation, permissions and review for teams adopting them.",
+     "sources": [
+      {
+       "title": "NVIDIA/NOCA: NVIDIA Open Computer Agent (NOCA): a computer-use agent and CLI for desktop, browser, and terminal workflows on isolated target machines.",
+       "url": "https://github.com/NVIDIA/NOCA",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-23/NVIDIA/NOCA"
+      }
+     ]
+    },
+    {
+     "headline": "Google's open GNM project for parametric human models trends on GitHub",
+     "summary": "Google released GNM, an open ecosystem of parametric human models and perception stacks, starting with a head model. It gained about 2,300 stars in a day and has roughly 8,200 in total.",
+     "why": "Open parametric human models could speed up work on avatars, vision and graphics pipelines, though adoption depends on how well they perform outside the demos.",
+     "sources": [
+      {
+       "title": "google/GNM: An open ecosystem of parametric human models and perception stacks, starting with GNM Head.",
+       "url": "https://github.com/google/GNM",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-23/google/GNM"
+      }
+     ]
+    },
+    {
+     "headline": "NVIDIA's garak LLM vulnerability scanner gains attention",
+     "summary": "garak, NVIDIA's open-source scanner for LLM vulnerabilities, added about 1,000 stars today and now has around 12,500 in total. It is trending as more teams look for ways to test language models before shipping them.",
+     "why": "Teams shipping LLM features need routine vulnerability testing, and a widely used open scanner makes that easier to start.",
+     "sources": [
+      {
+       "title": "NVIDIA/garak: the LLM vulnerability scanner",
+       "url": "https://github.com/NVIDIA/garak",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-23/NVIDIA/garak"
+      }
+     ]
+    },
+    {
+     "headline": "OpenHack, an open-source pentest harness, climbs GitHub Trending",
+     "summary": "OpenHack, described as an open-source penetration testing harness, gained about 1,100 stars today and has roughly 5,000 in total. Its rise reflects growing interest in automated security testing, but its effectiveness is not yet established.",
+     "why": "Automated pentest tooling can help teams find weaknesses earlier, but it also lowers the bar for attackers, so security owners should watch it closely.",
+     "sources": [
+      {
+       "title": "openhackai/OpenHack: The #1 Open Source Pentest Harness",
+       "url": "https://github.com/openhackai/OpenHack",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-23/openhackai/OpenHack"
+      }
+     ]
+    },
+    {
+     "headline": "reverse-api-engineer turns websites into typed API clients",
+     "summary": "The open-source reverse-api-engineer tool generates typed API clients from websites and works with Claude Code, Codex, Cursor and OpenCode. It gained about 460 stars today and has around 7,800 in total.",
+     "why": "Generating typed clients from websites can save integration time, but it also raises questions about terms of service and fragile dependencies on undocumented endpoints.",
+     "sources": [
+      {
+       "title": "kalil0321/reverse-api-engineer: Reverse engineer any website into a typed API client. Works with Claude Code, Codex, Cursor and OpenCode.",
+       "url": "https://github.com/kalil0321/reverse-api-engineer",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-23/kalil0321/reverse-api-engineer"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

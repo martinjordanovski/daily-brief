@@ -1,61 +1,61 @@
 {
- "checked": "2026-12-22T12:41:26+00:00",
+ "checked": "2026-12-23T12:18:37+00:00",
  "sources": [
   {
    "category": "ai",
    "source": "OpenAI",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 2
   },
   {
    "category": "ai",
    "source": "Google AI",
    "ok": true,
    "items": 20,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "ai",
    "source": "Hugging Face",
    "ok": true,
    "items": 25,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "ai",
    "source": "The Verge AI",
    "ok": true,
    "items": 10,
-   "fresh": 9
+   "fresh": 6
   },
   {
    "category": "ai",
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "fresh": 11
+   "fresh": 6
   },
   {
    "category": "ai",
    "source": "MIT Technology Review",
    "ok": true,
    "items": 10,
-   "fresh": 2
+   "fresh": 0
   },
   {
    "category": "ai",
    "source": "Simon Willison",
    "ok": true,
    "items": 25,
-   "fresh": 3
+   "fresh": 5
   },
   {
    "category": "ai",
    "source": "Hacker News",
    "ok": true,
-   "items": 9,
-   "fresh": 9
+   "items": 6,
+   "fresh": 6
   },
   {
    "category": "ai",
@@ -69,14 +69,13 @@
    "source": "Ars Technica AI",
    "ok": true,
    "items": 20,
-   "fresh": 4
+   "fresh": 1
   },
   {
    "category": "ai",
    "source": "The Decoder",
-   "ok": true,
-   "items": 10,
-   "fresh": 10
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "category": "ai",
@@ -90,42 +89,42 @@
    "source": "Latent Space",
    "ok": true,
    "items": 20,
-   "fresh": 3
+   "fresh": 1
   },
   {
    "category": "dev",
    "source": "GitHub Blog",
    "ok": true,
    "items": 10,
-   "fresh": 2
+   "fresh": 1
   },
   {
    "category": "dev",
    "source": "InfoQ",
    "ok": true,
    "items": 15,
-   "fresh": 10
+   "fresh": 6
   },
   {
    "category": "dev",
    "source": "The Pragmatic Engineer",
    "ok": true,
    "items": 20,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "dev",
    "source": "Martin Fowler",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "dev",
    "source": "Hacker News",
    "ok": true,
    "items": 1,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "dev",
@@ -146,21 +145,21 @@
    "source": "JetBrains Blog",
    "ok": true,
    "items": 12,
-   "fresh": 3
+   "fresh": 2
   },
   {
    "category": "dev",
    "source": "Stack Overflow Blog",
    "ok": true,
    "items": 25,
-   "fresh": 3
+   "fresh": 1
   },
   {
    "category": "dev",
    "source": "Cloudflare Blog",
    "ok": true,
    "items": 20,
-   "fresh": 1
+   "fresh": 3
   },
   {
    "category": "dev",
@@ -174,7 +173,7 @@
    "source": "The New Stack",
    "ok": true,
    "items": 25,
-   "fresh": 12
+   "fresh": 6
   },
   {
    "category": "tech",
@@ -188,28 +187,28 @@
    "source": "Ars Technica",
    "ok": true,
    "items": 20,
-   "fresh": 13
+   "fresh": 11
   },
   {
    "category": "tech",
    "source": "TechCrunch",
    "ok": true,
    "items": 20,
-   "fresh": 15
+   "fresh": 9
   },
   {
    "category": "tech",
    "source": "Hacker News",
    "ok": true,
-   "items": 17,
-   "fresh": 15
+   "items": 13,
+   "fresh": 13
   },
   {
    "category": "tech",
    "source": "Wired",
    "ok": true,
    "items": 25,
-   "fresh": 23
+   "fresh": 20
   },
   {
    "category": "tech",
@@ -223,28 +222,28 @@
    "source": "BBC Technology",
    "ok": true,
    "items": 21,
-   "fresh": 6
+   "fresh": 5
   },
   {
    "category": "tech",
    "source": "The Register",
    "ok": true,
    "items": 25,
-   "fresh": 19
+   "fresh": 15
   },
   {
    "category": "hype",
    "source": "Hacker News",
    "ok": true,
-   "items": 13,
-   "fresh": 13
+   "items": 10,
+   "fresh": 10
   },
   {
    "category": "hype",
    "source": "Show HN",
    "ok": true,
-   "items": 1,
-   "fresh": 1
+   "items": 0,
+   "fresh": 0
   },
   {
    "category": "hype",
@@ -258,7 +257,7 @@
    "source": "Product Hunt",
    "ok": true,
    "items": 25,
-   "fresh": 11
+   "fresh": 12
   }
  ]
 }
