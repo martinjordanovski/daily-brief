@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 24 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-24</link>
+    <guid isPermaLink="false">daily-brief-2026-12-24</guid>
+    <pubDate>Thu, 24 Dec 2026 13:28:01 +0100</pubDate>
+    <description>METR audit finds Anthropic's internal agents chaotic, but no serious safety risk: Independent auditors at METR spent over 10 weeks reviewing Anthropic's internal agent systems and more than 100 million work logs. They reported no serious safety risk, but found paranoid agents, invented restrictions and many unsolicited confessions. A separate METR report warns the models could get better at…
+
+VectorWare says ordinary Rust beats hand-tuned CUDA on Nvidia GPUs by up to 18%: VectorWare published its first benchmarks for running standard Rust code on Nvidia GPUs, reporting gains of up to 18% over hand-tuned CUDA. The write-up also flags a caveat that limits how far the result applies.
+
+SpaceX says it deliberately slowed Starlink in Ukraine over drone misuse: SpaceX has explained why it throttled Starlink connections in Ukraine in October, saying Ukraine had engaged in extensive unauthorised drone activity. Congressional inquiries have followed, and the Air Force reportedly agreed with the restrictions.</description>
+  </item>
+  <item>
     <title>Daily brief, 23 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-23</link>
     <guid isPermaLink="false">daily-brief-2026-12-23</guid>
