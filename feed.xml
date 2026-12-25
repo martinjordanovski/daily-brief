@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 25 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-25</link>
+    <guid isPermaLink="false">daily-brief-2026-12-25</guid>
+    <pubDate>Fri, 25 Dec 2026 13:13:18 +0100</pubDate>
+    <description>Jensen Huang says Nvidia will now be a frontier AI model company: Nvidia CEO Jensen Huang said the chipmaker will now operate as a frontier AI model developer, not only a hardware supplier. The announcement drew heavy discussion on Hacker News.
+
+ZeroTier reports a data security incident: ZeroTier, a networking service, has disclosed a data security incident. It drew strong discussion on Hacker News, though the item gives no further detail.
+
+Backdoor found in upstream anacron, present since December 2025: A backdoor has been reported in upstream anacron, the Linux job scheduler utility. The discussion says it has been present since December 2025.</description>
+  </item>
+  <item>
     <title>Daily brief, 24 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-24</link>
     <guid isPermaLink="false">daily-brief-2026-12-24</guid>
