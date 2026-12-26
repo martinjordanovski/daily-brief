@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 26 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-26</link>
+    <guid isPermaLink="false">daily-brief-2026-12-26</guid>
+    <pubDate>Sat, 26 Dec 2026 12:41:11 +0100</pubDate>
+    <description>Dutch court orders Meta to halt sales of its AI smart glasses: A Dutch court ordered Meta to stop selling its AI smart glasses immediately and barred it from using their recordings for AI training. The court found the discreet design makes covert filming easier and that Meta violates the GDPR, with fines of up to €10 million.
+
+AWS adds usage-based EBS volumes and Multi-AZ volume replication: AWS introduced Adaptive Volumes (gp3a and io2a), which bill for the data actually stored rather than provisioned capacity. It also added Multi-AZ volumes that synchronously replicate data across two Availability Zones.
+
+China warns US chip legislation could cause global economic disruption: China has warned that a US chip law could bring widespread economic chaos. President Trump has acknowledged the legislation would likely cause a large-scale trade war.</description>
+  </item>
+  <item>
     <title>Daily brief, 25 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-25</link>
     <guid isPermaLink="false">daily-brief-2026-12-25</guid>
