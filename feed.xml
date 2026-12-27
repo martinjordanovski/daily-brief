@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 27 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-27</link>
+    <guid isPermaLink="false">daily-brief-2026-12-27</guid>
+    <pubDate>Sun, 27 Dec 2026 12:48:17 +0100</pubDate>
+    <description>OpenAI claims its AI proved a stronger Birch and Swinnerton-Dyer conjecture: OpenAI says its AI proved a stronger version of the Birch and Swinnerton-Dyer conjecture, one of the Millennium Prize Problems, in six days. Mathematician Abhishek Saha says the model developed two new theories and sees signs of recursive self-improvement at OpenAI.
+
+Claude Desktop on macOS stores about 23.6 GB locally, mostly a VM: An audit by Giorgio Natili found Claude Desktop on macOS keeps 23.6 GB of local data. About 19 GB is an Ubuntu virtual machine used by Cowork mode, while only about 318 MB is user work. Deleting the VM's root image just triggers a rebuild.
+
+Proxmox VE flaw lets container console users run commands as root on host: A reported flaw in Proxmox VE allows users with access to a container's console to run commands as root on the host system. Discussion on Hacker News drew a few hundred points.</description>
+  </item>
+  <item>
     <title>Daily brief, 26 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-26</link>
     <guid isPermaLink="false">daily-brief-2026-12-26</guid>
@@ -323,17 +334,6 @@ Meta's PyTorch lets an AI reviewer auto-approve maintainers' pull requests: PyTo
 .NET 11 makes CoreCLR the default MAUI runtime and adds incremental XAML hot reload: Microsoft's .NET 11 release includes a MAUI update focused on quality. CoreCLR is now the default runtime on all platforms, and XAML gets incremental hot reload and faster resource dictionaries.
 
 1Password says intruder reached its source code and customer data: An intruder planted malicious code in 1Password's backend services and obtained source code and customer data. The company says user passwords are safe.</description>
-  </item>
-  <item>
-    <title>Daily brief, 25 Nov 2026</title>
-    <link>https://martinjordanovski.com/daily-brief/#2026-11-25</link>
-    <guid isPermaLink="false">daily-brief-2026-11-25</guid>
-    <pubDate>Wed, 25 Nov 2026 14:48:30 +0100</pubDate>
-    <description>Tidal to ban AI-generated music from December 9 and remove millions of tracks: Tidal will stop allowing fully AI-generated music on December 9 and will delete roughly 29 million such songs. It expects to reject about 80,000 to 85,000 tracks a day, and it will still accept AI-assisted work.
-
-Java4Shell: Patch fix for HotSpot Base64 decoder memory corruption flaw (CVE-2026-114938): Oracle and the OpenJDK project released fixes on November 17 for CVE-2026-114938, a memory corruption bug in the HotSpot JVM's Base64 decoder, reported by researcher Calif. JetBrains is urging users to update its IDEs and related tools.
-
-Microsoft declares internal 'Code Red' after near-24-hour Outlook outage: Microsoft has declared an unusual internal 'Code Red' after an Exchange Online and Outlook outage that took down email for millions of customers for nearly a day. A bug on Microsoft 365 networking gateway servers triggered it.</description>
   </item>
 </channel>
 </rss>
