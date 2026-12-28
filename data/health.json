@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-27T11:47:40+00:00",
+ "checked": "2026-12-28T14:16:11+00:00",
  "sources": [
   {
    "category": "ai",
@@ -34,7 +34,7 @@
    "source": "TechCrunch AI",
    "ok": true,
    "items": 20,
-   "fresh": 2
+   "fresh": 3
   },
   {
    "category": "ai",
@@ -48,7 +48,7 @@
    "source": "Simon Willison",
    "ok": true,
    "items": 25,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "ai",
@@ -69,14 +69,13 @@
    "source": "Ars Technica AI",
    "ok": true,
    "items": 20,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "ai",
    "source": "The Decoder",
-   "ok": true,
-   "items": 10,
-   "fresh": 8
+   "ok": false,
+   "error": "URLError: <urlopen error timed out>"
   },
   {
    "category": "ai",
@@ -90,7 +89,7 @@
    "source": "Latent Space",
    "ok": true,
    "items": 20,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -104,7 +103,7 @@
    "source": "InfoQ",
    "ok": true,
    "items": 15,
-   "fresh": 5
+   "fresh": 6
   },
   {
    "category": "dev",
@@ -124,8 +123,8 @@
    "category": "dev",
    "source": "Hacker News",
    "ok": true,
-   "items": 2,
-   "fresh": 2
+   "items": 0,
+   "fresh": 0
   },
   {
    "category": "dev",
@@ -146,7 +145,7 @@
    "source": "JetBrains Blog",
    "ok": true,
    "items": 12,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "dev",
@@ -174,42 +173,42 @@
    "source": "The New Stack",
    "ok": true,
    "items": 25,
-   "fresh": 1
+   "fresh": 0
   },
   {
    "category": "tech",
    "source": "The Verge",
    "ok": true,
    "items": 10,
-   "fresh": 0
+   "fresh": 1
   },
   {
    "category": "tech",
    "source": "Ars Technica",
    "ok": true,
    "items": 20,
-   "fresh": 0
+   "fresh": 3
   },
   {
    "category": "tech",
    "source": "TechCrunch",
    "ok": true,
    "items": 20,
-   "fresh": 5
+   "fresh": 9
   },
   {
    "category": "tech",
    "source": "Hacker News",
    "ok": true,
-   "items": 11,
-   "fresh": 8
+   "items": 13,
+   "fresh": 12
   },
   {
    "category": "tech",
    "source": "Wired",
    "ok": true,
    "items": 25,
-   "fresh": 16
+   "fresh": 8
   },
   {
    "category": "tech",
@@ -223,21 +222,20 @@
    "source": "BBC Technology",
    "ok": true,
    "items": 21,
-   "fresh": 0
+   "fresh": 2
   },
   {
    "category": "tech",
    "source": "The Register",
-   "ok": true,
-   "items": 25,
-   "fresh": 1
+   "ok": false,
+   "error": "HTTPError: HTTP Error 403: Forbidden"
   },
   {
    "category": "hype",
    "source": "Hacker News",
    "ok": true,
-   "items": 5,
-   "fresh": 3
+   "items": 8,
+   "fresh": 7
   },
   {
    "category": "hype",
@@ -259,6 +257,105 @@
    "ok": true,
    "items": 25,
    "fresh": 5
+  },
+  {
+   "category": "leadership",
+   "source": "MIT Sloan Management Review",
+   "ok": true,
+   "items": 20,
+   "fresh": 0
+  },
+  {
+   "category": "leadership",
+   "source": "LeadDev",
+   "ok": true,
+   "items": 10,
+   "fresh": 2
+  },
+  {
+   "category": "leadership",
+   "source": "Lenny's Newsletter",
+   "ok": true,
+   "items": 20,
+   "fresh": 5
+  },
+  {
+   "category": "leadership",
+   "source": "Irrational Exuberance (Will Larson)",
+   "ok": true,
+   "items": 11,
+   "fresh": 0
+  },
+  {
+   "category": "leadership",
+   "source": "Rands in Repose",
+   "ok": true,
+   "items": 21,
+   "fresh": 3,
+   "off_site": 4
+  },
+  {
+   "category": "leadership",
+   "source": "Refactoring (Luca Rossi)",
+   "ok": true,
+   "items": 20,
+   "fresh": 2
+  },
+  {
+   "category": "psychology",
+   "source": "ScienceDaily: Mind & Brain",
+   "ok": true,
+   "items": 25,
+   "fresh": 6
+  },
+  {
+   "category": "psychology",
+   "source": "Greater Good (Berkeley)",
+   "ok": true,
+   "items": 25,
+   "fresh": 3
+  },
+  {
+   "category": "psychology",
+   "source": "Psychology Today",
+   "ok": true,
+   "items": 25,
+   "fresh": 25
+  },
+  {
+   "category": "psychology",
+   "source": "PsyPost",
+   "ok": true,
+   "items": 20,
+   "fresh": 20
+  },
+  {
+   "category": "psychology",
+   "source": "APS Psychological Science",
+   "ok": true,
+   "items": 10,
+   "fresh": 0
+  },
+  {
+   "category": "investing",
+   "source": "CNBC",
+   "ok": true,
+   "items": 25,
+   "fresh": 25
+  },
+  {
+   "category": "investing",
+   "source": "MarketWatch",
+   "ok": true,
+   "items": 10,
+   "fresh": 10
+  },
+  {
+   "category": "investing",
+   "source": "Seeking Alpha Market News",
+   "ok": true,
+   "items": 7,
+   "fresh": 7
   }
  ]
 }

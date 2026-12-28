@@ -1,0 +1,462 @@
+{
+ "date": "2026-12-28",
+ "generated": "2026-12-28T15:17:27+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": true,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic engineer confirms a trojan was placed in Claude Desktop",
+     "summary": "A widely discussed Hacker News thread reports that an Anthropic engineer confirmed a trojan was added to the Claude Desktop app. The thread drew over 1,800 points and more than 500 comments.",
+     "why": "If an AI vendor's desktop client ships malicious code, teams need to rethink how they vet and sandbox AI tools.",
+     "sources": [
+      {
+       "title": "Anthropic engineer confirms putting a trojan in Claude Desktop",
+       "url": "https://twitter.com/addyosmani/status/2137276318526148657",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Trump warns Republicans that chip export controls could push Taiwan attack",
+     "summary": "A message sent on behalf of President Trump reportedly told congressional Republicans that a proposed bill on chip export controls could lead to war over Taiwan. The warning frames the bill as a serious geopolitical risk.",
+     "why": "Changes to AI chip export rules could affect hardware availability, cloud capacity, and costs for teams planning AI workloads.",
+     "sources": [
+      {
+       "title": "Trump warns Republicans that chip export bill would make attack on Taiwan ‘inevitable’",
+       "url": "https://techcrunch.com/2026/12/27/trump-warns-republicans-that-chip-export-bill-would-make-attack-on-taiwan-inevitable/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2309447015.jpg?w=1024"
+      }
+     ]
+    },
+    {
+     "headline": "Asia-Pacific closes 2026 on high cyber alert",
+     "summary": "A suspected AI-assisted attack hit China's payment sector, and a series of data breaches exposed personal information of millions of people across the region.",
+     "why": "Reports of AI-assisted attacks on financial systems raise the bar for security monitoring, incident response, and data protection.",
+     "sources": [
+      {
+       "title": "Asia-Pacific ends 2026 on high cyber alert",
+       "url": "https://techcrunch.com/2026/12/27/asia-pacific-ends-2026-on-high-cyber-alert/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2023/10/GettyImages-1310129244.jpg?resize=1200,646"
+      }
+     ]
+    },
+    {
+     "headline": "Google adds guardrails to stop Gemini from weakening cryptography",
+     "summary": "Google says it is adding safeguards to prevent its Gemini models from weakening cryptography. The company acknowledges that restricting model capabilities for safety is a delicate trade-off.",
+     "why": "Model-level restrictions may limit what AI assistants will help engineers do with security and crypto code, so teams should expect and plan for them.",
+     "sources": [
+      {
+       "title": "Google says it’s adding guardrails to prevent Gemini from weakening cryptography",
+       "url": "https://techcrunch.com/2026/12/27/google-says-its-adding-guardrails-to-prevent-gemini-from-weakening-cryptography/",
+       "source": "TechCrunch AI",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/08/broken-lock.jpg?resize=1200,823"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Uber tests production failover continuously using live traffic",
+     "summary": "Uber has built a system that continuously checks whether its production services can survive regional failovers. It uses live traffic instead of relying only on large disaster recovery drills or simulated loads.",
+     "why": "Testing failover on real traffic gives engineering teams earlier evidence that resilience works, rather than assuming it from periodic drills.",
+     "sources": [
+      {
+       "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+       "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google expands Android CLI and skills for AI-assisted development",
+     "summary": "Google has extended its Android CLI and Android skills repository to cover the full development lifecycle. The tools support UI work, testing, debugging, performance analysis, security and Google Play compliance.",
+     "why": "AI-assisted tooling now reaches well beyond code generation, which affects how Android teams plan workflows and checks.",
+     "sources": [
+      {
+       "title": "Google Enhances AI-Assisted Android Development with Android CLI and Skills Updates",
+       "url": "https://www.infoq.com/news/2026/12/android-cli-skills-updates/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/android-cli-skills-updates/en/headerimage/google-agetn-distraction-1798396090425.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "InfoQ's Java Trends Report 2026 maps the state of Java and the JVM",
+     "summary": "InfoQ's Java editorial team and several Java Champions have published a 2026 report on adoption and emerging trends across Java, Kotlin, Scala, the JVM and related frameworks. A companion podcast covers Quarkus 4.0, AI's effect on software jobs and post-quantum cryptography.",
+     "why": "It gives Java teams aview of where the ecosystem is heading, including Quarkus 4.0 and the impact of AI on development work.",
+     "sources": [
+      {
+       "title": "Article: InfoQ Java Trends Report 2026",
+       "url": "https://www.infoq.com/articles/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/articles/java-trends-report-2026/en/headerimage/architecture-trends-2026-graph-1797929720938.jpg"
+      },
+      {
+       "title": "Podcast: Java Trends Report 2026 - Discussing Insights with Holly Cummins",
+       "url": "https://www.infoq.com/podcasts/java-trends-report-2026/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/podcasts/java-trends-report-2026/en/smallimage/trend-reports-thumbnail-1797341736568.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Claude used to produce a Lean-verified proof of Riemann Hypothesis",
+     "summary": "Levent Alpöge reports using Anthropic's Claude to produce a proof of the Riemann Hypothesis and a generalised form, checked in the Lean theorem prover. Only the machine-checkable formalisation has been released.",
+     "why": "It shows formal verification can check complex AI-generated work, a technique that also applies to security-critical software.",
+     "sources": [
+      {
+       "title": "Check the Unprovable: AI and the Lean Theorem Prover Are Transforming Critical Code Verification",
+       "url": "https://www.infoq.com/news/2026/12/lean-code-verification/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/lean-code-verification/en/headerimage/headerLean-1798420979896.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "ReSharper 2026.3.2.1 improves Visual Studio 2026 stability and AI agents",
+     "summary": "JetBrains has released ReSharper 2026.3.2.1, a maintenance update that improves stability in Visual Studio 2026. It also adds new ways to use AI coding agents.",
+     "why": "Teams on Visual Studio 2026 get stability fixes and new options for working with AI coding agents in .NET projects.",
+     "sources": [
+      {
+       "title": "ReSharper 2026.3.2.1 Is Here!",
+       "url": "https://blog.jetbrains.com/dotnet/2026/12/28/resharper-2026-3-2-1/",
+       "source": "JetBrains Blog",
+       "image": "https://blog.jetbrains.com/wp-content/uploads/2026/12/Screenshot-2026-12-22-163301.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Singapore charges Megaspeed in Nvidia chip smuggling scandal",
+     "summary": "Singapore has charged Megaspeed, a firm under scrutiny over alleged chip smuggling. The case also involves an ex-executive's affair with Nvidia CEO Jensen Huang.",
+     "why": "Enforcement against AI chip diversion can disrupt GPU supply chains and raises compliance questions for teams buying or reselling hardware.",
+     "sources": [
+      {
+       "title": "Singapore becomes first country to charge Megaspeed in Nvidia chip scandal",
+       "url": "https://www.bbc.co.uk/news/articles/c6wyy9080x2mo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/c1ff/live/6ce91760-026e-11f2-a70b-6d17543dc6e0.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Vodafone says cyberattack exposed some customer information",
+     "summary": "Vodafone said a cyberattack on December 22 compromised limited information about some customers. The company has not disclosed further details in the item.",
+     "why": "Telecom breaches show why teams need tested incident response and strict limits on the customer data they store.",
+     "sources": [
+      {
+       "title": "Vodafone says cyberattack affected ‘limited information about some customers’",
+       "url": "https://techcrunch.com/2026/12/27/vodafone-says-cyberattack-affected-limited-information-about-some-customers/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2019/01/GettyImages-960174266.jpg?resize=1200,800"
+      }
+     ]
+    },
+    {
+     "headline": "Ansible Galaxy outage passes 24 hours with no recovery estimate",
+     "summary": "The Ansible Galaxy hub has been down for more than 24 hours, and no estimated time for recovery has been given.",
+     "why": "Teams that pull Ansible collections from Galaxy may see blocked installs and CI pipelines, so mirroring dependencies is worth considering.",
+     "sources": [
+      {
+       "title": "Ansible Galaxy down over 24 hours, no ETA for recovery",
+       "url": "https://status.ansible.community",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "University of Arizona systems offline after cybersecurity incident",
+     "summary": "University of Arizona systems went down following a cybersecurity incident. The item does not give details on the cause or restoration timeline.",
+     "why": "Large public institutions going offline after an incident underlines the operational cost of ransomware and intrusions.",
+     "sources": [
+      {
+       "title": "University of Arizona Systems Down After Cybersecurity Incident",
+       "url": "https://it.arizona.edu/incident",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Social media firms are losing more court cases in 2026",
+     "summary": "Social media companies have faced a string of court losses during 2026, with one commentator saying the floodgates are open for further cases.",
+     "why": "Adverse rulings could force changes to platform features, age checks, and data practices that engineering teams would have to build.",
+     "sources": [
+      {
+       "title": "In 2026 social media companies really started losing in court",
+       "url": "https://www.engadget.com/2355696/in-2026-social-media-companies-really-started-losing-in-court/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/in-2026-social-media-companies-really-started-losing-in-court/l-intro-1798052121.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Agent-Reach gives AI agents one CLI to search and read major social and video sites",
+     "summary": "The open-source Agent-Reach project lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu through a single command-line tool. It gained about 1,900 GitHub stars in a day and has roughly 126,600 in total.",
+     "why": "It shows strong demand for tools that connect coding agents to live web data, but its reliance on scraping these platforms is a maintenance and terms-of-service risk.",
+     "sources": [
+      {
+       "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+       "url": "https://github.com/Panniantong/Agent-Reach",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-28/Panniantong/Agent-Reach"
+      }
+     ]
+    },
+    {
+     "headline": "HeyPuter's 'everything' project draws attention with a plan to rebuild software from scratch",
+     "summary": "The open-source HeyPuter/everything repository, which aims to rebuild and open-source widely used software from scratch, gained about 1,465 stars on GitHub Trending today. The project is at an early stage, so its ambition is not yet proven.",
+     "why": "Viral open-source rebuild projects reflect interest in reducing dependence on large proprietary software, though they are hype until they ship working results.",
+     "sources": [
+      {
+       "title": "HeyPuter/everything: We're rebuilding and open-sourcing the world’s software from scratch.",
+       "url": "https://github.com/HeyPuter/everything",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-28/HeyPuter/everything"
+      }
+     ]
+    },
+    {
+     "headline": "MinerU trends for turning PDFs and Office files into LLM-ready markdown and JSON",
+     "summary": "The MinerU project, which converts complex documents such as PDFs and Office files into markdown or JSON for agent workflows, gained about 960 stars today and has roughly 87,100 in total.",
+     "why": "Document ingestion is a common bottleneck in retrieval and agent pipelines, so a widely adopted converter can simplify data preparation for teams building LLM features.",
+     "sources": [
+      {
+       "title": "opendatalab/MinerU: Transforms complex documents like PDFs and Office docs into LLM-ready markdown/JSON for your Agentic workflows.",
+       "url": "https://github.com/opendatalab/MinerU",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-28/opendatalab/MinerU"
+      }
+     ]
+    },
+    {
+     "headline": "Horizon, an AI-powered news radar, climbs GitHub Trending with daily bilingual briefings",
+     "summary": "The Horizon repository generates daily news briefings in English and Chinese using AI. It gained about 1,580 stars today and has around 21,000 in total.",
+     "why": "Self-hosted AI digest tools are a popular pattern, and engineers may reuse the approach for internal monitoring or summarisation.",
+     "sources": [
+      {
+       "title": "Thysrael/Horizon: 📡 Your own AI-powered news radar. Generates daily briefings in English & Chinese. | 用 AI 构建你专属的新闻雷达",
+       "url": "https://github.com/Thysrael/Horizon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-28/Thysrael/Horizon"
+      }
+     ]
+    },
+    {
+     "headline": "Claude Cross-Project Messaging launches on Product Hunt to let Claude projects talk",
+     "summary": "A Product Hunt launch called Claude Cross-Project Messaging lets separate Claude projects send messages to each other. The listing shows early community interest, and no details about maturity or official support were given.",
+     "why": "Agent-to-agent coordination across projects could change how teams split up AI-assisted work, but it is an early launch and its reliability is unproven.",
+     "sources": [
+      {
+       "title": "Claude Cross-Project Messaging",
+       "url": "https://www.producthunt.com/products/claude",
+       "source": "Product Hunt"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "leadership",
+   "label": "Leadership & Management",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Loom rebuilt its Mac app from scratch with AI in six weeks using a small team",
+     "summary": "Loom's Zach Waugh and Rick Messer describe how the company rebuilt its Mac app in six weeks with AI coding tools, using a tiny team.",
+     "why": "It offers a concrete example of how small teams and AI tools can change the pace and staffing of a major app rebuild.",
+     "sources": [
+      {
+       "title": "Inside Loom’s AI playbook: Codex, Cursor, and tiny teams",
+       "url": "https://www.lennysnewsletter.com/p/inside-looms-ai-playbook-codex-cursor",
+       "source": "Lenny's Newsletter",
+       "image": "https://substackcdn.com/image/fetch/$s_!Xw83!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2Ff1cf1c85-159c-415b-8b40-f0140d257195_1600x114.png"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft's Copilot turnaround centred on context rather than smarter models",
+     "summary": "Microsoft's Jacob Andreou explains how his team turned around Copilot and argues that context matters more than model quality for useful AI at work.",
+     "why": "It suggests that leaders investing in AI tools may get more value from improving the context their systems receive than from chasing newer models.",
+     "sources": [
+      {
+       "title": "How Microsoft fixed Copilot, and why context beats smarter models | Jacob Andreou (Microsoft)",
+       "url": "https://www.lennysnewsletter.com/p/how-microsoft-fixed-copilot-and-why",
+       "source": "Lenny's Newsletter",
+       "image": "https://substackcdn.com/image/fetch/$s_!TDRb!,w_1456,c_limit,f_auto,q_auto:good,fl_progressive:steep/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F181151df-6209-4ed0-bbfb-87b288d06955_1600x114.png"
+      }
+     ]
+    },
+    {
+     "headline": "AI may make engineers appear more senior than they are, complicating assessment",
+     "summary": "LeadDev discusses how AI assistance can make engineers look more senior than they are, making seniority harder to assess.",
+     "why": "Managers who rely on output quality to judge seniority may need new ways to evaluate engineers' actual skills.",
+     "sources": [
+      {
+       "title": "AI makes engineers look more senior than they are",
+       "url": "https://leaddev.com/ai/ai-makes-engineers-look-more-senior-than-they-are?utm_source=leaddev&utm_medium=RSS",
+       "source": "LeadDev",
+       "image": "https://res.cloudinary.com/leaddev/image/upload/f_auto/q_auto/dpr_auto/c_limit,w_1920,h_1080/next/2025/01/introvert-highlight-04-1.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "psychology",
+   "label": "Psychology",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Employees who use AI are trusted less by their supervisors, even when bosses use it too",
+     "summary": "A study in The Leadership Quarterly found that managers trust employees far less when those employees use AI chatbots. The penalty held even when the managers used AI themselves, and only a policy encouraging AI use noticeably reduced it.",
+     "why": "Engineering leaders may need explicit AI-use policies to keep trust intact when their teams adopt AI tools.",
+     "sources": [
+      {
+       "title": "Supervisors trust employees far less when they use AI, even if the bosses use AI themselves",
+       "url": "https://www.psypost.org/supervisors-trust-employees-far-less-when-they-use-ai-even-if-the-bosses-use-ai-themselves/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2025/01/artificial-intelligence-2.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Five-minute chatbot conversation persuaded nearly one in three people to drop a false belief",
+     "summary": "In a study, a short conversation with an AI chatbot led nearly a third of participants to abandon a false belief. The chatbot was most persuasive when participants believed they were talking with a human expert.",
+     "why": "It shows how much perceived authority shapes trust in AI output, which matters for designing and presenting AI assistants.",
+     "sources": [
+      {
+       "title": "Just 5 minutes with AI changed nearly 1 in 3 people’s minds",
+       "url": "https://www.sciencedaily.com/releases/2026/12/261223070758.htm",
+       "source": "ScienceDaily: Mind & Brain",
+       "image": "https://www.sciencedaily.com/images/1920/ai-cyborg-robot-whispering-secret-to-man.webp"
+      }
+     ]
+    },
+    {
+     "headline": "Coached digital mental health program doubled care uptake across 26 US colleges",
+     "summary": "In a trial at 26 U.S. colleges, students offered a coached digital therapy program after screening were much more likely to start care. They also had lower rates of disorders up to two years later.",
+     "why": "Coached digital tools can raise real uptake of support, a useful reference for teams building wellbeing features.",
+     "sources": [
+      {
+       "title": "Coached mental health app doubles care uptake on U.S. college campuses",
+       "url": "https://www.psypost.org/coached-digital-therapy-boosts-college-mental-health-care-and-lowers-disorder-ra/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2023/04/black-college-woman.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Brain scans of sleeping toddlers with clinical tests may flag severe autism risk years earlier",
+     "summary": "A JAMA Network Open study suggests combining clinical tests with brain scans of sleeping toddlers could identify profound autism risk well before age 8, when current guidelines suggest the label is applied.",
+     "why": "Earlier, more accurate risk identification could change how clinicians and families plan support for young children.",
+     "sources": [
+      {
+       "title": "Brain scans and clinical tests may help identify profound autism risk years before age 8",
+       "url": "https://www.psypost.org/brain-scans-and-clinical-tests-may-help-identify-profound-autism-risk-years-before-age-8/",
+       "source": "PsyPost",
+       "image": "https://www.psypost.org/wp-content/uploads/2025/11/brain-scan.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "investing",
+   "label": "Investment",
+   "cadence": "weekly",
+   "stories": [
+    {
+     "headline": "Trump says Canadian vehicle and auto parts tariffs could reach 50% on Jan. 1",
+     "summary": "Trump announced in August a possible increase in tariffs on Canadian vehicles and auto parts to 50% from January 1, citing stalled trade talks. The deadline is now close.",
+     "why": "Higher auto tariffs could raise component costs and shift supply chains for manufacturers and the software teams that support them.",
+     "sources": [
+      {
+       "title": "Trump could hike tariffs on Canadian vehicles and auto parts to 50% on Jan. 1",
+       "url": "https://www.cnbc.com/2026/12/28/trump-canada-auto-tariffs-jan-1.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108111486-1741201315595-gettyimages-2202704152-c3a3523.jpeg?v=1797967181&w=1920&h=1080"
+      }
+     ]
+    },
+    {
+     "headline": "Estate of Warren Buffett becomes owner of about 30% of Berkshire voting power",
+     "summary": "The Estate of Warren E. Buffett is now the official holder of Berkshire Hathaway shares representing nearly 30% of shareholder voting power, leaving the company under family control for now.",
+     "why": "A major ownership change at a large conglomerate can affect its strategy and capital allocation, including its technology investments.",
+     "sources": [
+      {
+       "title": "Buffett's children remain in control at Berkshire... for now",
+       "url": "https://www.cnbc.com/2026/12/26/buffetts-children-remain-in-control-at-berkshire-for-now.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108140490-1746283733049-BUFFETT_3.jpg?v=1747341825&w=1920&h=1080"
+      }
+     ]
+    },
+    {
+     "headline": "UAE reportedly gives up 49% stake in Trump family's proposed crypto bank",
+     "summary": "According to a source, a UAE-linked investor is divesting a 49% stake in the proposed crypto bank tied to the Trump family's World Liberty Financial. Democrats plan to examine the UAE's investment and related US policy decisions.",
+     "why": "Scrutiny of crypto and fintech ownership and regulatory links may affect how banking and payments products are built and approved.",
+     "sources": [
+      {
+       "title": "UAE ‘Spy Sheikh’ gives up 49% stake in Trump family’s proposed crypto bank, source says",
+       "url": "https://www.cnbc.com/2026/12/24/uae-spy-sheikh-trump-world-liberty-crypto-bank.html",
+       "source": "CNBC",
+       "image": "https://image.cnbcfm.com/api/v1/image/108212599-1760553622050-2894ab029389ecfa.jpg?v=1787865132&w=1920&h=1080"
+      }
+     ]
+    },
+    {
+     "headline": "Strategy buys $243M of Stretch preferred and adds no bitcoin in past week",
+     "summary": "Bitcoin treasury company Strategy bought $243 million of its Stretch preferred stock and added no bitcoin in the past week. The filing marks a shift from its usual pattern of bitcoin purchases.",
+     "why": "Corporate bitcoin treasury moves signal how crypto-linked firms are funding themselves, which matters to fintech and crypto infrastructure builders.",
+     "sources": [
+      {
+       "title": "Strategy buys $243M of Stretch preferred, adds no bitcoin in past week",
+       "url": "https://seekingalpha.com/news/4686837-strategy-buys-buys-243m-of-stretch-preferred-adds-no-bitcoin-in-past-week?utm_source=feed_news_all&utm_medium=referral&feed_item_type=news",
+       "source": "Seeking Alpha Market News"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

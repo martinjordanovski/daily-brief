@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 28 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-28</link>
+    <guid isPermaLink="false">daily-brief-2026-12-28</guid>
+    <pubDate>Mon, 28 Dec 2026 15:17:27 +0100</pubDate>
+    <description>Anthropic engineer confirms a trojan was placed in Claude Desktop: A widely discussed Hacker News thread reports that an Anthropic engineer confirmed a trojan was added to the Claude Desktop app. The thread drew over 1,800 points and more than 500 comments.
+
+Uber tests production failover continuously using live traffic: Uber has built a system that continuously checks whether its production services can survive regional failovers. It uses live traffic instead of relying only on large disaster recovery drills or simulated loads.
+
+Singapore charges Megaspeed in Nvidia chip smuggling scandal: Singapore has charged Megaspeed, a firm under scrutiny over alleged chip smuggling. The case also involves an ex-executive's affair with Nvidia CEO Jensen Huang.</description>
+  </item>
+  <item>
     <title>Daily brief, 27 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-27</link>
     <guid isPermaLink="false">daily-brief-2026-12-27</guid>
@@ -323,17 +334,6 @@ OpenAI countersues Apple, alleging trade secret theft via a former employee: Ope
 Meta's PyTorch lets an AI reviewer auto-approve maintainers' pull requests: PyTorch now uses GreenLight, an open-source version of Meta's RADAR system, so an AI reviewer can approve low-risk pull requests from maintainers. It relies on a safety check, a risk score and an LLM review, while humans stay in the loop.
 
 1Password says it was hacked but customer vaults were not compromised: 1Password disclosed a recent breach and said customers' logins and other sensitive information were not compromised. Users are being told the vaults are safe.</description>
-  </item>
-  <item>
-    <title>Daily brief, 26 Nov 2026</title>
-    <link>https://martinjordanovski.com/daily-brief/#2026-11-26</link>
-    <guid isPermaLink="false">daily-brief-2026-11-26</guid>
-    <pubDate>Thu, 26 Nov 2026 16:15:31 +0100</pubDate>
-    <description>Nvidia halts server shipments to four Southeast Asian countries after US export rules: Nvidia has told partners such as Dell and Supermicro to stop shipping servers to Malaysia, Singapore, Thailand and Indonesia. The move follows new US export controls aimed at Chinese cloud access, and dealers are reportedly seeking buyers for thousands of B300 chips.
-
-.NET 11 makes CoreCLR the default MAUI runtime and adds incremental XAML hot reload: Microsoft's .NET 11 release includes a MAUI update focused on quality. CoreCLR is now the default runtime on all platforms, and XAML gets incremental hot reload and faster resource dictionaries.
-
-1Password says intruder reached its source code and customer data: An intruder planted malicious code in 1Password's backend services and obtained source code and customer data. The company says user passwords are safe.</description>
   </item>
 </channel>
 </rss>
