@@ -1,0 +1,340 @@
+{
+ "date": "2026-12-29",
+ "generated": "2026-12-29T14:32:05+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic shuts down hidden device check in Claude Desktop after privacy backlash",
+     "summary": "Anthropic removed a device verification test from Claude Desktop after a user reported that a module called Umber Finch ran 153 system queries and tracked keyboard and mouse activity. Anthropic says the module was meant to detect account farms without reading users' chats.",
+     "why": "Silent telemetry in a widely used developer tool raises trust and data-handling questions for teams that deploy it.",
+     "sources": [
+      {
+       "title": "Check if Claude Desktop's hidden device check ran on your computer",
+       "url": "https://github.com/LayoutXML/Umber-Finch-check",
+       "source": "Hacker News"
+      },
+      {
+       "title": "Removing a fraud prevention test from Claude",
+       "url": "https://support.claude.com/en/articles/19289096-removing-a-fraud-prevention-test-from-claude",
+       "source": "Hacker News"
+      },
+      {
+       "title": "Anthropic removes Claude feature that silently scanned your devices",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+       "source": "Hacker News"
+      },
+      {
+       "title": "Anthropic faces criticism over hidden data collection in Claude apps",
+       "url": "https://the-decoder.com/anthropic-faces-criticism-over-hidden-data-collection-in-claude-apps/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/07/anthropic_logoreihe.png"
+      }
+     ]
+    },
+    {
+     "headline": "Export control bill on AI chips to China becomes law without Trump's signature",
+     "summary": "Trump says he won't sign a bill that limits China's access to advanced AI chips but will let it become law. He called the legislation misguided and said it will seriously damage relations with China.",
+     "why": "New chip export limits can affect hardware supply, cloud capacity costs, and the models teams can build or access.",
+     "sources": [
+      {
+       "title": "Trump refuses to sign tougher AI export control bill — but will let it become law",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1062867/trump-export-controls-modernization-act",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2310719563.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI tells staff to prioritize revenue and efficiency ahead of a 2027 IPO",
+     "summary": "According to the Financial Times, OpenAI is asking employees to put revenue ahead of user growth as it targets an IPO in the first half of 2027. Greg Brockman is urging staff to use computing power more efficiently, and most investors are balking at the $1.25 trillion target valuation.",
+     "why": "A shift toward monetization and compute efficiency may change pricing, rate limits, and product direction for teams that depend on OpenAI.",
+     "sources": [
+      {
+       "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+       "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png"
+      }
+     ]
+    },
+    {
+     "headline": "Google will require permission for AI agents to access Ad Manager from January 2027",
+     "summary": "Starting in January 2027, AI agents and autonomous browsers will need Google's permission to access Ad Manager. Google says this is not a blanket ban on AI agents, and Google Ads already has similar restrictions.",
+     "why": "Teams building agents that automate ad operations will need to secure access approval before the new rule takes effect.",
+     "sources": [
+      {
+       "title": "Google will ban AI agents from accessing its ad manager platforms starting in January 2027",
+       "url": "https://the-decoder.com/google-will-ban-ai-agents-from-accessing-its-ad-platforms-starting-in-january-2027/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/05/google_logo_wall.png"
+      }
+     ]
+    },
+    {
+     "headline": "Microsoft study finds flexible agent teams beat fixed teams on coding tests",
+     "summary": "Microsoft researchers tested SMAT, an approach in which coding agents recruit a teammate when they spot a gap. Using GPT-6.2 Sol, the flexible teams passed an average of 73 percent of tests versus 64 percent for fixed teams, at a cost just over 40 percent lower.",
+     "why": "Dynamic agent team designs could improve pass rates and lower costs in multi-agent coding pipelines.",
+     "sources": [
+      {
+       "title": "AI coding agents work better and cheaper when you fire their boss, Microsoft tests suggest",
+       "url": "https://the-decoder.com/ai-coding-agents-work-better-and-cheaper-when-you-fire-their-boss-microsoft-tests-suggest/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/smat-01-hero.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "New Senior SWE-bench shows vague prompts limit AI coding agents",
+     "summary": "The new Senior SWE-bench benchmark gives 18 leading AI models brief instructions instead of detailed hints. The top performer, Claude Fable 5, scores 34.6 percent when both correctness and code quality count, and more precise instructions raise the share of correct solutions.",
+     "why": "The results suggest that prompt specificity matters as much as model choice for getting reliable code from agents.",
+     "sources": [
+      {
+       "title": "Vague prompts are holding your AI coding agent back, new benchmark shows",
+       "url": "https://the-decoder.com/vague-prompts-are-holding-your-ai-coding-agent-back-new-benchmark-shows/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/llm_coding.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Lightpanda 1.0 headless browser for AI agents exits beta",
+     "summary": "Lightpanda, a headless browser engine written in Zig, has reached version 1.0 after two years of beta. It runs JavaScript against an in-memory DOM and works with Puppeteer, Playwright and Selenium. Vendor benchmarks show faster crawls and lower memory use than headless Chrome, though protocol support is incomplete.",
+     "why": "Teams running browser automation or AI agent crawling could cut infrastructure costs, but should test protocol coverage before switching.",
+     "sources": [
+      {
+       "title": "Lightpanda 1.0: Zig-Based Headless Browser Targets AI Agents and Scalable Automation",
+       "url": "https://www.infoq.com/news/2026/12/lightpanda-1-zig-browser/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/lightpanda-1-zig-browser/en/headerimage/generatedHeaderImage-1798034716585.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Uber tests regional failover continuously on live production traffic",
+     "summary": "Uber has built a system that keeps checking whether its production services can survive regional failovers. It uses live traffic instead of relying only on large disaster recovery drills or simulated loads.",
+     "why": "Continuous failover testing on real traffic shows whether recovery works before an outage, a practice other large platforms may adopt.",
+     "sources": [
+      {
+       "title": "Uber Automates Production Failover Testing to Strengthen Service Resilience",
+       "url": "https://www.infoq.com/news/2026/12/uber-failover-testing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/uber-failover-testing/en/headerimage/generatedHeaderImage-1797945964383.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Grab redesigns shared merchant data service to stop cascading failures",
+     "summary": "Grab rebuilt its Merchant Data Service to contain cache failures. The changes include admission control, workload isolation, circuit breakers, traffic controls and client-side caching, which protect critical reads.",
+     "why": "The patterns show how shared data services can stop a single cache fault from taking down many dependent systems.",
+     "sources": [
+      {
+       "title": "Grab Redesigns Shared Merchant Data Service to Contain Cascading Failures",
+       "url": "https://www.infoq.com/news/2026/12/grab-merchant-data-resilience/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "GitHub re-architects its DNS stack to simplify failure diagnosis",
+     "summary": "GitHub has rebuilt its internal DNS infrastructure into a simpler, more resilient stack. The work followed failed internal lookups, where finding whether the fault lay in the resolver, the authoritative server or record synchronization was hard.",
+     "why": "Simpler DNS layers make incidents faster to diagnose, a lesson for any team running its own internal name resolution.",
+     "sources": [
+      {
+       "title": "Re-architecting GitHub’s DNS: Building a simpler, more resilient stack",
+       "url": "https://blog.github.com/engineering/architecture-optimization/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/",
+       "source": "GitHub Blog",
+       "image": "https://blog.github.com/media/blog/re-architecting-githubs-dns-building-a-simpler-more-resilient-stack/legacy-dns.png"
+      }
+     ]
+    },
+    {
+     "headline": "OpenSSH ships a year's worth of changes in ten weeks, with AI help",
+     "summary": "Since OpenSSH 10.6 was released about three months ago, the maintainers say they have committed more changes than in a typical year. They credit AI tools with helping them move faster.",
+     "why": "It is a concrete example of AI assistance speeding up maintenance of widely used, security-sensitive open-source software.",
+     "sources": [
+      {
+       "title": "OpenSSH packed more than a year’s worth of changes into 10 weeks — with help from AI",
+       "url": "https://thenewstack.io/openssh-ai-vulnerability-scanner/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/9e53026f-allison-saeng-p41rhm6ivjo-unsplash-1-1024x576.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Major breach hits Ansible's official registry",
+     "summary": "Ansible's official registry was breached, drawing wide attention from the developer community. The report does not give a full account of the scope of the intrusion.",
+     "why": "Teams that pull Ansible collections from the registry should review what they install and check for tampering.",
+     "sources": [
+      {
+       "title": "Major breach of Ansible's official registry",
+       "url": "https://lava.security/blog/ansible-galaxy-compromise",
+       "source": "Hacker News",
+       "image": "https://www.datocms-assets.com/235501/1798470377-lava-blog-brand_gemini-3-nano-banana-pro-2026-12-28_15-06-06.png?w=1200&h=630&fit=crop&auto=format"
+      }
+     ]
+    },
+    {
+     "headline": "Google pledges to stop Gemini from breaking widely used cryptography",
+     "summary": "Google said it will prevent its Gemini AI models from breaking widely used cryptographic methods. The commitment is a response to government warnings about AI and cybersecurity.",
+     "why": "Engineers building on AI models may face tighter safety limits around security-related tasks and crypto code.",
+     "sources": [
+      {
+       "title": "Google finally pledges to stop Gemini breaking widely used cryptography",
+       "url": "https://www.engadget.com/2358596/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/google-finally-pledges-to-stop-gemini-breaking-widely-used-cryptography/l-intro-1798538492.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Springer Nature sites offline for days after cyberattack",
+     "summary": "Springer Nature detected a cyberattack on December 24 and suspended some systems. Its websites, including Nature and BioMed Central, have been unavailable for several days.",
+     "why": "The outage is a reminder that publishers and content platforms need tested incident response and recovery plans.",
+     "sources": [
+      {
+       "title": "Springer Nature’s websites have been offline for days after a cyberattack",
+       "url": "https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/23318433/akrales_220309_4977_0182.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Big scientific publisher down for five days due to cybersecurity incident",
+       "url": "https://arstechnica.com/science/2026/12/big-scientific-publisher-down-for-five-days-due-to-cybersecurity-incident/",
+       "source": "Ars Technica",
+       "image": "https://cdn.arstechnica.net/wp-content/uploads/2026/12/GettyImages-2248538911-1152x648.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Singapore charges Megaspeed over alleged transfer of Nvidia server chips",
+     "summary": "Singapore has filed criminal charges against Megaspeed over the alleged illegal transfer of about $162 million in servers containing Nvidia chips. The case is separate from a US export investigation.",
+     "why": "It highlights enforcement risks around AI hardware exports, which affect companies that buy or resell GPU infrastructure.",
+     "sources": [
+      {
+       "title": "Megaspeed now faces criminal charges in Singapore",
+       "url": "https://techcrunch.com/2026/12/28/megaspeed-now-faces-criminal-charges-in-singapore/",
+       "source": "TechCrunch",
+       "image": "https://techcrunch.com/wp-content/uploads/2026/12/GettyImages-2303987004.jpg?w=1024"
+      }
+     ]
+    },
+    {
+     "headline": "Linux man-pages project stops maintenance due to lack of funding",
+     "summary": "The Linux man-pages project is no longer being maintained because it lacks funding. The documentation is widely used by developers and system administrators.",
+     "why": "Developers and sysadmins may need to rely on other sources for documentation or consider supporting maintenance.",
+     "sources": [
+      {
+       "title": "Linux man-pages are no longer maintained due to lack of funding",
+       "url": "https://lwn.net/ml/all/ay2sbs7hA4yy04_x@devuan/",
+       "source": "Hacker News"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "NVIDIA launches Open Computer Agent, an open-source agent for computer automation",
+     "summary": "NVIDIA's Open Computer Agent (NOCA) appeared on Product Hunt as an open-source AI agent for secure computer automation. It is a fresh launch, and its security and performance claims are not yet independently tested.",
+     "why": "Open-source agents that control desktops could change how teams automate internal tools, but security claims need checking before use.",
+     "sources": [
+      {
+       "title": "NVIDIA Open Computer Agent (NOCA)",
+       "url": "https://www.producthunt.com/products/nvidia",
+       "source": "Product Hunt"
+      }
+     ]
+    },
+    {
+     "headline": "Agent-Reach gives AI agents read and search access to major platforms",
+     "summary": "The open-source Agent-Reach project lets AI agents read and search Twitter, Reddit, YouTube, GitHub, Bilibili and XiaoHongShu through one CLI, and it is claimed to have no API fees. It reached about 2,200 stars today on GitHub Trending.",
+     "why": "It shows strong demand for agents that reach web platforms directly, which raises questions about platform terms of service and access limits.",
+     "sources": [
+      {
+       "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+       "url": "https://github.com/Panniantong/Agent-Reach",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-29/Panniantong/Agent-Reach"
+      }
+     ]
+    },
+    {
+     "headline": "Decepticon, an autonomous hacking agent for red teams, trends on GitHub",
+     "summary": "Decepticon, an open-source autonomous hacking agent aimed at red-team work, gained about 1,500 stars today on GitHub Trending. Its effectiveness in real engagements is not established by the listing.",
+     "why": "Autonomous offensive tools are gaining attention, which matters for security teams assessing both defensive use and misuse risk.",
+     "sources": [
+      {
+       "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-29/BitterSecurity/Decepticon"
+      }
+     ]
+    },
+    {
+     "headline": "Telegram releases TinyASR for offline speech-to-text in 75 languages",
+     "summary": "Telegram's TinyASR is listed on Product Hunt as an offline speech-to-text tool covering 75 languages, with models of about 35 MB each. Accuracy and speed have not been independently verified.",
+     "why": "Small on-device speech models could let teams add voice input without sending audio to a server, reducing cost and privacy concerns.",
+     "sources": [
+      {
+       "title": "TinyASR by Telegram",
+       "url": "https://www.producthunt.com/products/telegram-messenger",
+       "source": "Product Hunt"
+      }
+     ]
+    },
+    {
+     "headline": "StepFun unveils Step Code, a coding agent for long-running tasks",
+     "summary": "StepFun's Step Code was launched on Product Hunt as a coding agent built for long-running tasks. This is early-stage hype, and its real-world reliability on large projects is not yet proven.",
+     "why": "Agents that work on tasks for long periods are a growing category, and teams will want evidence of reliability before relying on them.",
+     "sources": [
+      {
+       "title": "Step Code",
+       "url": "https://www.producthunt.com/products/step-3-5-flash",
+       "source": "Product Hunt"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
