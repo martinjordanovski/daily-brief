@@ -1,0 +1,337 @@
+{
+ "date": "2026-12-30",
+ "generated": "2026-12-30T13:51:00+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Google confirms Gemini code theft, won't say if model weights were taken",
+     "summary": "Google says an attacker used an employee's credentials to break into a testing environment on December 24 and 25 and steal code from two unreleased Gemini models. It found no sign that user data was accessed, but has not ruled out theft of model weights, which former OpenAI safety researcher Helen Toner says it…",
+     "why": "A breach of a frontier lab's model code and possibly weights raises the bar for credential security and access controls in AI development environments.",
+     "sources": [
+      {
+       "title": "Alphabet calls the Gemini code theft \"material\" but won't say whether model weights were stolen too",
+       "url": "https://the-decoder.com/alphabet-calls-the-gemini-code-theft-material-but-wont-say-whether-model-weights-were-stolen-too/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/gemini_agents.jpg"
+      },
+      {
+       "title": "Quoting Helen Toner",
+       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+       "source": "Simon Willison"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic keeps Claude Opus 5.6 data 30 days even for Zero Data Retention customers",
+     "summary": "Anthropic now retains prompts and responses for Claude Opus 5.6 for 30 days by default, including for businesses with Zero Data Retention agreements. The company says the data is needed to defend against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+     "why": "Teams that relied on ZDR terms for compliance or sensitive data will need to review their contracts and data-handling assumptions.",
+     "sources": [
+      {
+       "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+       "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic apologises and deletes data from hidden 'Umber Finch' Claude Desktop module",
+     "summary": "Anthropic removed an undisclosed module from Claude Desktop after a developer found it silently gathering device information from some users. The company says it affected fewer than 10 percent of personal accounts, is deleting the collected data, and plans stricter internal reviews.",
+     "why": "Shipping undisclosed telemetry or testing code in a desktop app damages trust, and it is a cautionary case for release review and consent processes.",
+     "sources": [
+      {
+       "title": "Anthropic apologizes for secretly collecting Claude users' device data and says it's deleting it",
+       "url": "https://the-decoder.com/anthropic-apologizes-for-secretly-collecting-claude-users-device-data-and-says-its-deleting-it/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_kraken_2.jpeg"
+      },
+      {
+       "title": "Anthropic removes Claude feature that silently scanned your devices",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063167/anthropic-claude-umber-finch-module-device-scanner",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKB364_CLAUDE_2_C_96d15c-3.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "AI-assisted proof of part of the Langlands program posted anonymously on GitHub",
+     "summary": "An anonymous author has posted a proposed AI-assisted proof covering part of the Langlands program, a major area of modern mathematics, on GitHub. The submission spans about 18 million lines of code and nearly 100 GB of data, and some suspect an Anthropic mathematician is behind it.",
+     "why": "It is an unverified but large-scale example of AI-generated formal work, and its verification will test how reliable such code-heavy proofs can be.",
+     "sources": [
+      {
+       "title": "Someone may have proved part of the \"grand unified theory of mathematics\" with AI",
+       "url": "https://the-decoder.com/someone-may-have-proved-part-of-the-grand-unified-theory-of-mathematics-with-ai/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/claude_math.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Marlin-4B: 2.6 GB model claims to beat 12B and 24B rivals at 115 tokens per second",
+     "summary": "A Hacker News post describes Marlin-4B, a 2.6 GB model that reportedly outperforms Mistral 24B and Gemma 12B while running at 115 tokens per second. The post drew significant discussion, but the item provides no independent benchmark details.",
+     "why": "If the claims hold, a small, fast model could make local or low-cost inference more practical for product teams.",
+     "sources": [
+      {
+       "title": "Marlin-4B, 2.6 GB model beating Mistral 24B and Gemma 12B at 115T/s",
+       "url": "https://github.com/simeronAI/marlin",
+       "source": "Hacker News",
+       "image": "https://opengraph.githubassets.com/9205795cfa13a48aa3b1d000197891e630c5777f8913c756ae40a3da792d1e88/simeronAI/marlin"
+      }
+     ]
+    },
+    {
+     "headline": "OpenAI tells staff to prioritise revenue over user growth ahead of 2027 IPO",
+     "summary": "According to the Financial Times, OpenAI is asking employees to focus on revenue rather than user growth as it targets an IPO in the first half of 2027. President Greg Brockman has urged staff to use computing more efficiently, and investors are reportedly hesitant about the company's $1.25 trillion target valuation.",
+     "why": "A shift toward monetisation and compute efficiency may change API pricing, free-tier limits, and the platforms developers depend on.",
+     "sources": [
+      {
+       "title": "OpenAI prioritizes revenue and efficiency over user growth ahead of its planned IPO",
+       "url": "https://the-decoder.com/openai-prioritizes-revenue-and-efficiency-over-user-growth-ahead-of-its-planned-ipo/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/07/openai_logo_large_right.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Parcel 3 alpha rewrites the JavaScript bundler in Rust as a native binary",
+     "summary": "The Parcel 3 alpha, released in November 2026, replaces the bundler with a Rust-based single native binary that runs without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2, and adds native plugins and a QuickJS runtime for JavaScript plugins.",
+     "why": "Teams on Parcel 2 should weigh the faster builds against removed or missing features before planning a migration.",
+     "sources": [
+      {
+       "title": "Parcel 3 Alpha: Full Rust Rewrite, Native Plugins, and 100x Cold Build Speedup",
+       "url": "https://www.infoq.com/news/2026/12/parcel-3-alpha-rust/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/parcel-3-alpha-rust/en/headerimage/generatedHeaderImage-1798044942573.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Vercel patches AI SDK bug that stalled Node.js health checks for 8 seconds",
+     "summary": "Vercel fixed a bug in its open source AI SDK in which, under certain conditions, a single chat request could stall a Node.js health check for about 8 seconds. The delay happened before the AI model was called.",
+     "why": "Any service using this SDK in a Node.js backend may see health checks fail or time out, so upgrading and reviewing health-check behaviour is worth doing.",
+     "sources": [
+      {
+       "title": "A single chat request stalled a Node.js health check for 8 seconds — before the AI model was even called",
+       "url": "https://thenewstack.io/vercel-sdk-event-loop/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/3bd0c9a4-getty-images-5sjdqfx79oc-unsplash-1024x682.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "OpenCode 2.7 adds a permission mechanism for AI agents with shell access blocked",
+     "summary": "Anomaly released OpenCode 2.7, an open source AI coding agent, with a new permission system. The update changes what the agent can still do when shell access is blocked.",
+     "why": "Permission models for coding agents determine how much control teams keep over what automated tools can run and change.",
+     "sources": [
+      {
+       "title": "OpenCode 2.7 changes what AI agents can do even when shell access is blocked",
+       "url": "https://thenewstack.io/opencode-code-mode-api/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/19c33d22-milhad-67peepejqic-unsplash-1024x724.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Stack Overflow publishes results of its 2026 Developer Survey",
+     "summary": "Stack Overflow released the results of its 2026 Developer Survey, covering developers' working lives, the technologies they use, and their use of AI.",
+     "why": "The survey gives engineering leaders a broad industry benchmark for AI adoption and developer tooling choices.",
+     "sources": [
+      {
+       "title": "The results of the 2026 Developer Survey are here!",
+       "url": "https://stackoverflow.blog/2026/12/29/the-results-of-the-2026-developer-survey-are-here/",
+       "source": "Stack Overflow Blog",
+       "image": "https://cdn.stackoverflow.co/images/jo7n4k8s/production/38cc717508afa8cc3a85ac3a849aea2e8baf53e2-1200x627.png?rect=3,0,1194,627&w=1200&h=630&auto=format"
+      }
+     ]
+    },
+    {
+     "headline": "Anomaly releases Blood, a new programming language with an experimental web framework",
+     "summary": "Anomaly, the company behind OpenCode, has released Blood, a new programming language. It now includes an experimental web framework that compiles to WebAssembly.",
+     "why": "A new language with a WebAssembly-targeting web framework is an early signal to watch, though its adoption is still uncertain.",
+     "sources": [
+      {
+       "title": "Meet Blood, the new programming language from the company behind OpenCode",
+       "url": "https://thenewstack.io/opencode-blood-web-framework/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/41e83a37-screenshot-tool-20261229205148-1024x576.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Linux kernel flaw allows remote memory corruption under default settings",
+     "summary": "A flaw dubbed ConfusedTCP reportedly allows remote kernel memory corruption on Linux systems using default configuration. It drew strong attention on Hacker News.",
+     "why": "A remote kernel bug on default installs means server and fleet operators may need to check exposure and patch quickly.",
+     "sources": [
+      {
+       "title": "ConfusedTCP: Linux remote kernel memory corruption on default configuration",
+       "url": "https://www.openwall.com/lists/oss-security/2026/12/29/9",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Decades-old glibc bug reportedly grants root without a password",
+     "summary": "A 26-year-old bug in glibc, the GNU C library, reportedly lets an attacker gain root access without a password. The report was widely discussed on Hacker News.",
+     "why": "glibc is in nearly every Linux system, so teams should watch for patches and review privilege-escalation exposure.",
+     "sources": [
+      {
+       "title": "A 26-year-old glibc bug that gives you root without a password",
+       "url": "https://wakefield.co/research/glibc-local-privilege-escalation",
+       "source": "Hacker News",
+       "image": "https://wakefield.co/og/research-glibc-lpe.png"
+      }
+     ]
+    },
+    {
+     "headline": "Apple to scan public iCloud links for harmful content from iOS 27.3",
+     "summary": "Apple plans to check public iCloud links for harmful content starting with iOS 27.3. The change raises questions about how user privacy is affected.",
+     "why": "Scanning shared links changes the privacy model for anyone building on or integrating with iCloud sharing.",
+     "sources": [
+      {
+       "title": "What Apple's iCloud link checks could mean for your security",
+       "url": "https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/what-apples-icloud-link-checks-could-mean-for-your-security/l-intro-1797612019.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Musk, Zuckerberg and Altman to testify before Congress on AI safety",
+     "summary": "Elon Musk, Mark Zuckerberg and Sam Altman are scheduled to testify in Congress about AI safety. Anthropic's Dario Amodei and Google's Sundar Pichai will also attend the February 9 hearing.",
+     "why": "Hearings like this often shape the rules for AI systems that engineering teams deploy and govern.",
+     "sources": [
+      {
+       "title": "Elon Musk, Mark Zuckerberg and Sam Altman will testify in Congress about AI safety",
+       "url": "https://www.engadget.com/2359174/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/elon-musk-mark-zuckerberg-and-sam-altman-will-testify-in-congress-about-ai-safety/l-intro-1798568561.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "MariaDB accepts AI-assisted contributions but requires human accountability",
+     "summary": "The MariaDB project now welcomes AI-assisted contributions, but it wants human contributors to remain accountable for their code. The approach follows PostgreSQL's lead.",
+     "why": "Open source projects are setting contribution policies for AI-generated code that maintainers and teams may need to mirror.",
+     "sources": [
+      {
+       "title": "MariaDB welcomes AI-assisted contributions, but wants humans accountable",
+       "url": "https://www.theregister.com/databases/2026/12/30/mariadb-welcomes-ai-assisted-contributions-but-wants-humans-accountable/5317036",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5317053&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Decepticon, an autonomous red-team hacking agent, trends on GitHub",
+     "summary": "The open-source Python project Decepticon, which describes itself as an autonomous hacking agent for red-team work, gained about 2,500 stars today and has roughly 30,400 in total. Its capabilities are claimed by the project, not independently verified.",
+     "why": "Autonomous offensive tools raise questions for teams about misuse, scope control, and how to vet agent-run security tests.",
+     "sources": [
+      {
+       "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-30/BitterSecurity/Decepticon"
+      }
+     ]
+    },
+    {
+     "headline": "Open-source WeChat client built for AI agents gains fast traction",
+     "summary": "agent-wechat, a Rust project offering a desktop WeChat client alternative with a CLI and API for AI agents, gained about 1,900 stars today. It is trending on hype and interest rather than any proven adoption.",
+     "why": "Wiring agents into chat platforms raises access and terms-of-service questions that engineering leads should review before building on them.",
+     "sources": [
+      {
+       "title": "thisnick/agent-wechat: Open source WeChat client alternative for desktop, CLI, API & AI agents (OpenClaw) · 开源微信客户端",
+       "url": "https://github.com/thisnick/agent-wechat",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-30/thisnick/agent-wechat"
+      }
+     ]
+    },
+    {
+     "headline": "Agent-Reach gives AI agents search and read access across major sites",
+     "summary": "Agent-Reach is a CLI that lets AI agents read and search Twitter, Reddit, YouTube, GitHub and other sites without paid API fees. It gained about 1,700 stars today, a popularity signal rather than proof of reliability.",
+     "why": "Cheap access to many platforms makes agent data pipelines easy to build, but it also brings scraping, rate-limit and compliance risks.",
+     "sources": [
+      {
+       "title": "Panniantong/Agent-Reach: Give your AI agent eyes to see the entire internet. Read & search Twitter, Reddit, YouTube, GitHub, Bilibili, XiaoHongShu — one CLI, zero API fees.",
+       "url": "https://github.com/Panniantong/Agent-Reach",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-30/Panniantong/Agent-Reach"
+      }
+     ]
+    },
+    {
+     "headline": "agent-sprite-forge turns agent requests into 2D game art and playable games",
+     "summary": "agent-sprite-forge provides agent skills that generate 2D characters, moves, maps and full browser-playable games from a request. It gained about 2,100 stars today.",
+     "why": "It shows coding agents being packaged as reusable skills for creative pipelines, a pattern teams may copy for other content work.",
+     "sources": [
+      {
+       "title": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+       "url": "https://github.com/0x0funky/agent-sprite-forge",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-30/0x0funky/agent-sprite-forge"
+      }
+     ]
+    },
+    {
+     "headline": "New launches offer per-agent cloud machines and agent cost tracking",
+     "summary": "Tesser launched a cloud machine for each coding agent and worktree, and Left on README offers a way to see how coding agents are used and what they cost. Both are new product launches with unproven claims.",
+     "why": "Isolating each agent and tracking its spend are becoming practical concerns for teams running many coding agents at once.",
+     "sources": [
+      {
+       "title": "Tesser",
+       "url": "https://www.producthunt.com/products/tesser-2",
+       "source": "Product Hunt"
+      },
+      {
+       "title": "Left on README",
+       "url": "https://www.producthunt.com/products/left-on-readme",
+       "source": "Product Hunt"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

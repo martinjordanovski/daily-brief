@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 30 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-30</link>
+    <guid isPermaLink="false">daily-brief-2026-12-30</guid>
+    <pubDate>Wed, 30 Dec 2026 13:51:00 +0100</pubDate>
+    <description>Google confirms Gemini code theft, won't say if model weights were taken: Google says an attacker used an employee's credentials to break into a testing environment on December 24 and 25 and steal code from two unreleased Gemini models. It found no sign that user data was accessed, but has not ruled out theft of model weights, which former OpenAI safety researcher Helen Toner says it…
+
+Parcel 3 alpha rewrites the JavaScript bundler in Rust as a native binary: The Parcel 3 alpha, released in November 2026, replaces the bundler with a Rust-based single native binary that runs without Node.js. The project reports much faster cold builds and lower memory use than Parcel 2, and adds native plugins and a QuickJS runtime for JavaScript plugins.
+
+Linux kernel flaw allows remote memory corruption under default settings: A flaw dubbed ConfusedTCP reportedly allows remote kernel memory corruption on Linux systems using default configuration. It drew strong attention on Hacker News.</description>
+  </item>
+  <item>
     <title>Daily brief, 29 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-29</link>
     <guid isPermaLink="false">daily-brief-2026-12-29</guid>
@@ -323,17 +334,6 @@ UK DWP benefits systems offline after cyber attack, possibly AI-assisted: Online
 Pinecone releases open source vector search extension for PostgreSQL: Pinecone has released pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without needing a Pinecone account. It applies filters during search rather than after candidate retrieval.
 
 PocketBase moves its project off GitHub: The PocketBase developers have moved the project's hosting away from GitHub. The discussion drew strong interest on Hacker News.</description>
-  </item>
-  <item>
-    <title>Daily brief, 28 Nov 2026</title>
-    <link>https://martinjordanovski.com/daily-brief/#2026-11-28</link>
-    <guid isPermaLink="false">daily-brief-2026-11-28</guid>
-    <pubDate>Sat, 28 Nov 2026 15:12:31 +0100</pubDate>
-    <description>Google unveils DeepCrossAttention, matching model quality at up to 3x speed: Google's DeepCrossAttention reportedly reaches model quality comparable to existing approaches while running up to three times faster. It drew strong interest on Hacker News.
-
-Anthropic's Claude Ship agents can review, fix and approve pull requests: Anthropic has launched Claude Ship, a set of agents that review GitHub pull requests, push fixes, and approve changes that fit a team's policy. It is available on Claude Team and Enterprise plans.
-
-OpenAI countersues Apple, alleging trade secret theft via a former employee: OpenAI has filed a counterclaim against Apple, accusing it of stealing trade secrets through a former employee. The suit says Apple is trying to compete unfairly by any means available.</description>
   </item>
 </channel>
 </rss>
