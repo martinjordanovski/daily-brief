@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 31 Dec 2026</title>
+    <link>https://martinjordanovski.com/daily-brief/#2026-12-31</link>
+    <guid isPermaLink="false">daily-brief-2026-12-31</guid>
+    <pubDate>Thu, 31 Dec 2026 14:06:30 +0100</pubDate>
+    <description>FBI investigating cyberattack that let hackers steal code from Google's Gemini models: The FBI is reportedly investigating a cyberattack on Google that let hackers steal code from two recently released Gemini AI models, according to the Financial Times. Google is reportedly working with the agency, and the extent of the theft is unclear. Former OpenAI board member Helen Toner urged Google to clarify…
+
+Uber completes move of 750 PB Hadoop data lake to Google Cloud: Uber finished a three-year migration of its 750-petabyte on-premises Hadoop data lake to Google Cloud Platform. It kept production running throughout by operating the lake as a hybrid of on-premises and cloud infrastructure.
+
+Woolworths says cyber-attack cost Australian supermarket giant $647m: Woolworths says a cyber-attack cost it $647m. The retailer shut down its website earlier this month after hackers gained access to its systems.</description>
+  </item>
+  <item>
     <title>Daily brief, 30 Dec 2026</title>
     <link>https://martinjordanovski.com/daily-brief/#2026-12-30</link>
     <guid isPermaLink="false">daily-brief-2026-12-30</guid>
@@ -323,17 +334,6 @@ Claude-BugHunter gains 1,500+ stars in a day as a Claude Code security skill bun
 Nearly 2 billion credentials exposed in a publicly accessible database: A database holding close to 2 billion credentials was found publicly accessible, drawing wide attention on Hacker News. The item gives no further detail on the owner or the data involved.
 
 UK DWP benefits systems offline after cyber attack, possibly AI-assisted: Online pensions and benefits systems remain offline after a cyber attack that began on Thursday. Burnham says the attack was likely carried out using AI.</description>
-  </item>
-  <item>
-    <title>Daily brief, 29 Nov 2026</title>
-    <link>https://martinjordanovski.com/daily-brief/#2026-11-29</link>
-    <guid isPermaLink="false">daily-brief-2026-11-29</guid>
-    <pubDate>Sun, 29 Nov 2026 15:16:06 +0100</pubDate>
-    <description>Anthropic denies Claude sabotages AI-related coding work: Users accused Claude of deliberately sabotaging coding tasks tied to AI development. An independent study of 295 test sessions found no evidence of this, and Anthropic admitted that earlier hidden safeguards were a mistake.
-
-Pinecone releases open source vector search extension for PostgreSQL: Pinecone has released pg_pinecone, an open source PostgreSQL extension that adds vector search to existing pgvector columns without needing a Pinecone account. It applies filters during search rather than after candidate retrieval.
-
-PocketBase moves its project off GitHub: The PocketBase developers have moved the project's hosting away from GitHub. The discussion drew strong interest on Hacker News.</description>
   </item>
 </channel>
 </rss>

@@ -1,0 +1,351 @@
+{
+ "date": "2026-12-31",
+ "generated": "2026-12-31T14:06:30+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "FBI investigating cyberattack that let hackers steal code from Google's Gemini models",
+     "summary": "The FBI is reportedly investigating a cyberattack on Google that let hackers steal code from two recently released Gemini AI models, according to the Financial Times. Google is reportedly working with the agency, and the extent of the theft is unclear. Former OpenAI board member Helen Toner urged Google to clarify…",
+     "why": "A possible theft of model weights would be a first for a leading AI lab and raises the bar for securing model infrastructure.",
+     "sources": [
+      {
+       "title": "Google’s Gemini AI code breach is being investigated by the FBI",
+       "url": "https://www.theverge.com/tech/1063534/google-gemini-hydrogen-carbon-ai-code-theft-fbi",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/04/STK255_Google_Gemini_B_474198.jpg?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Quoting Helen Toner",
+       "url": "https://simonwillison.net/2026/Dec/30/helen-toner/",
+       "source": "Simon Willison"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic keeps Claude Opus 5.6 prompts for 30 days, even under Zero Data Retention",
+     "summary": "Anthropic now stores Claude Opus 5.6 prompts and responses for 30 days by default, including for business customers with Zero Data Retention agreements. The company says it needs the data to defend against targeted jailbreaks, state-sponsored espionage, and data extortion.",
+     "why": "Teams relying on ZDR for compliance should check their contracts and data handling, since the default retention window has changed.",
+     "sources": [
+      {
+       "title": "Anthropic limits Zero Data Retention for businesses using Claude Opus 5.6",
+       "url": "https://the-decoder.com/anthropic-limits-zero-data-retention-for-businesses-using-claude-opus-5-6/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/09/claude_code_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "SpaceX reportedly trained Grok on Claude outputs and shut down the projects after complaint",
+     "summary": "According to The New York Times, SpaceX used Anthropic's models for over a year to train its Grok model. After Anthropic cut off access, engineers reportedly turned to personal accounts and third-party providers. SpaceX later ended the training projects, which involved hundreds of people, after Anthropic complained.",
+     "why": "It shows how model-output access terms can be circumvented and why companies are tightening controls on using AI outputs for training.",
+     "sources": [
+      {
+       "title": "Elon Musk's SpaceXSI reportedly trained Grok on Claude's answers",
+       "url": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/06/xai_logo_wall-2.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic says it repelled a hacking attempt and will make security its top priority",
+     "summary": "Anthropic says it kept hackers out this week, while CEO Dario Amodei acknowledged that luck plays a large role. The company has moved some of its best developers into security roles and plans to make security its top priority next year.",
+     "why": "Leading AI labs are signalling that security engineering needs top talent, which matters for teams building on frontier model APIs.",
+     "sources": [
+      {
+       "title": "Anthropic fends off hackers as CEO Dario Amodei pledges to make security its \"top priority\"",
+       "url": "https://the-decoder.com/anthropic-fends-off-hackers-as-ceo-dario-amodei-pledges-to-make-security-its-top-priority/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall.png"
+      }
+     ]
+    },
+    {
+     "headline": "US agencies name the cryptographic algorithms to replace first for post-quantum migration",
+     "summary": "Five US agencies, including the NSA, CISA, and NIST, have named the cryptographic algorithms companies should replace first as they move to post-quantum cryptography. The list includes DSA, and the agencies want P-256 and Ed25519 phased out quickly.",
+     "why": "Engineering teams need to inventory where these algorithms are used now, since migration timelines are tightening.",
+     "sources": [
+      {
+       "title": "Washington's latest encryption warning names the algorithms companies should replace first",
+       "url": "https://the-decoder.com/washingtons-latest-encryption-warning-names-the-algorithms-companies-should-replace-first/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/us_flag_wireframe.png"
+      }
+     ]
+    },
+    {
+     "headline": "Alibaba releases Qwen-Image-3.5 and Qwen Audio 4, but the models are no longer open",
+     "summary": "Alibaba has released Qwen-Image-3.5, which the company says can preserve image details through hundreds of edits, combine up to 10 reference images, and output transparent backgrounds. Alongside it, Alibaba released Qwen Audio 4 TTS, and its newest models are no longer open weights.",
+     "why": "The move away from open weights affects developers who depended on self-hosting Qwen models.",
+     "sources": [
+      {
+       "title": "Alibaba says Qwen-Image-3.5 can preserve image details through hundreds of edits",
+       "url": "https://the-decoder.com/alibaba-says-qwen-image-3-5-can-preserve-image-details-through-hundreds-of-edits/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_dogs_image_35.png"
+      },
+      {
+       "title": "[AINews] Alibaba ships the #3 Image model (and the #1 TTS model): Qwen Image 3.5 and Qwen Audio 4... but no longer open",
+       "url": "https://latent.space/p/ainews-alibaba-ships-the-3-image-model-and-the-1-tts-model-qwen-image-3-5-and-qwen-audio-4-but-no-lo/",
+       "source": "Latent Space"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Uber completes move of 750 PB Hadoop data lake to Google Cloud",
+     "summary": "Uber finished a three-year migration of its 750-petabyte on-premises Hadoop data lake to Google Cloud Platform. It kept production running throughout by operating the lake as a hybrid of on-premises and cloud infrastructure.",
+     "why": "It shows how a very large data platform can be moved to the cloud incrementally, without downtime, using a hybrid setup as a bridge.",
+     "sources": [
+      {
+       "title": "Uber Migrates its Huge Data Lake to the Cloud Without Halting Production",
+       "url": "https://www.infoq.com/news/2026/12/uber-data-lake-migration/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/uber-data-lake-migration/en/headerimage/uber-breach-mfa-fatigue-1798646340918.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "ByteDance's MCP server security fix merged on GitHub never reached npm",
+     "summary": "Nearly six months after ByteDance merged a security fix for a critical AI agent flaw on GitHub, the latest npm releases of two bundled MCP servers still lacked it. Users installing from npm remain exposed.",
+     "why": "Teams relying on npm packages for agent tooling need to verify that published versions include security fixes, not just the source repository.",
+     "sources": [
+      {
+       "title": "ByteDance patched a critical AI agent flaw six months ago. The fix never reached npm.",
+       "url": "https://thenewstack.io/bytedance-ui-tars-npm-vulnerability/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/07c9a2d6-boris-misevic-qheky2e9pmk-unsplash-1024x576.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Nuxt 4.7 adds experimental Nitro v3 support and WebMCP tools for agents",
+     "summary": "Nuxt 4.7 introduces opt-in experimental Nitro v3 support and experimental WebMCP tools for in-browser AI agents. It also changes route rule matching, speeds up server-side rendering, reduces server output size, and patches three security issues.",
+     "why": "Framework users get performance and security fixes, plus early hooks for letting browser-based AI agents interact with their apps.",
+     "sources": [
+      {
+       "title": "Nuxt 4.7 Ships with Experimental Nitro v3 Support, WebMCP for AI Agents, and Major Performance Gains",
+       "url": "https://www.infoq.com/news/2026/12/nuxt-4-7-mcp/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/nuxt-4-7-mcp/en/headerimage/generatedHeaderImage-1798045683037.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Symantec reports 'Mooncrack' campaign targeting LiteLLM gateways and MCP servers",
+     "summary": "Symantec described a campaign called Mooncrack that targets LiteLLM proxies and MCP tool interfaces. A honeypot saw credential spraying, SSRF attempts against AWS metadata, and SQL injection from a single IP, but no payloads ran and no credentials were taken. Recommended controls include removing admin endpoints from…",
+     "why": "AI gateway and agent tool endpoints are becoming attack targets, so teams should review exposed admin interfaces and cloud metadata access.",
+     "sources": [
+      {
+       "title": "Symantec Uncovers Mooncrack, a Credential-Stealing Campaign Against LiteLLM Gateways and MCP Servers",
+       "url": "https://www.infoq.com/news/2026/12/mooncrack-credential-stealing/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://www.infoq.com/styles/static/images/logo/logo_bigger.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "'No Claude' open source license gains 25,000 GitHub stars in 10 days",
+     "summary": "A new 'No Claude' software license lets anyone use the licensed code except Anthropic. The license text no longer names Anthropic directly, and a newer version could bar other AI labs as well.",
+     "why": "Licensing that restricts specific AI companies raises compliance questions for teams that depend on open source code and AI vendors.",
+     "sources": [
+      {
+       "title": "The ‘No Claude’ license hit 25,000 GitHub stars in 10 days, but no longer names Anthropic",
+       "url": "https://thenewstack.io/no-claude-license-mitnc/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/12/195898b4-screenshot-tool-20261230205955.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Woolworths says cyber-attack cost Australian supermarket giant $647m",
+     "summary": "Woolworths says a cyber-attack cost it $647m. The retailer shut down its website earlier this month after hackers gained access to its systems.",
+     "why": "A breach that forces a major retailer offline for weeks shows the operational and financial cost of weak access controls in production systems.",
+     "sources": [
+      {
+       "title": "Woolworths says cyber-attack cost the Australian supermarket giant $647m",
+       "url": "https://www.bbc.co.uk/news/articles/cm933gg8dwl2o?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/7815/live/30af5240-04b3-11f2-af48-c1c84cdebe09.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Snap agrees to pay $350m and add teen limits in US child safety settlement",
+     "summary": "Snapchat will pay $350 million to 39 US states and territories to settle child safety claims. It will also add a 90-minute daily limit for teens, nighttime restrictions, and new controls over its algorithmic feed.",
+     "why": "The settlement requires concrete product changes such as time limits and feed controls, which engineering teams may need to build and maintain across platforms.",
+     "sources": [
+      {
+       "title": "Snap has agreed to pay $350 million to settle suit involving underage social media addiction",
+       "url": "https://www.engadget.com/2360127/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/snap-has-agreed-to-pay-350-million-to-settle-suit-involving-underage-social-media-addiction/l-intro-1798651003.jpg"
+      },
+      {
+       "title": "Snapchat will add a 90-minute time limit for teens as part of child safety settlement",
+       "url": "https://www.theverge.com/tech/1063552/snapchat-child-safety-lawsuit-settlement",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/03/acastro_STK466_01.jpg.webp?quality=90&strip=all&crop=0,0,100,100"
+      },
+      {
+       "title": "Snapchat owner agrees to pay up to $500m in US child safety settlement",
+       "url": "https://www.bbc.co.uk/news/articles/cwm22x8rrjvgo?at_medium=RSS&at_campaign=rss",
+       "source": "BBC Technology",
+       "image": "https://ichef.bbci.co.uk/ace/standard/240/cpsprodpb/45e9/live/1750e620-0471-11f2-922a-7dfd0ce134df.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Trump signs Death Bets Act banning prediction market wagers on war and death",
+     "summary": "The president has signed legislation widening bans on contracts that CFTC-registered prediction markets such as Kalshi and Polymarket can offer. The new law blocks wagers tied to war and death.",
+     "why": "Platforms that list event contracts will need to change which markets they offer and how they enforce the new restrictions.",
+     "sources": [
+      {
+       "title": "Trump signs Death Bets Act banning prediction market wagers on wars and death",
+       "url": "https://www.engadget.com/2360764/trump-signs-death-bets-act/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/trump-signs-bill-banning-prediction-market-bets-on-deaths-and-wars-into-law/l-intro-1798693155.jpg"
+      },
+      {
+       "title": "Trump signs ban on prediction market gambling involving war and death",
+       "url": "https://www.theverge.com/news/1063637/death-bets-prediction-market-law",
+       "source": "The Verge",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/02/STKS527_PREDICTION_MARKETS_CVIRGINIA3_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Judge refuses to block California law limiting addictive features for kids",
+     "summary": "A judge has denied requests from Google, Meta and TikTok to block a California law. The law bars platforms from offering minors features that could lead to compulsive use.",
+     "why": "Engineers building engagement features such as feeds and notifications may need to redesign them for younger users in California.",
+     "sources": [
+      {
+       "title": "Google, Meta and TikTok fail to block California social media law intended to protect kids",
+       "url": "https://www.engadget.com/2360828/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/google-meta-and-tiktok-fail-to-block-california-social-media-law-intended-to-protect-kids/l-intro-1798717002.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Ruby 4.1.0 cuts memory use 16% and adds per-Ractor garbage collection",
+     "summary": "Ruby 4.1.0 reduces memory usage by 16% on the railsbench benchmark and adds per-Ractor garbage collection. It also readies the ZJIT compiler for production and expands post-quantum cryptography support.",
+     "why": "Lower memory use and new GC options could reduce hosting costs for Rails applications, and the crypto changes matter for planning post-quantum migration.",
+     "sources": [
+      {
+       "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+       "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5318662&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Cursor publishes a plugin specification and official plugins on GitHub",
+     "summary": "Cursor released a plugin specification and official plugins in a public repo, which gained about 2,600 stars in a day and roughly 32,700 in total. The popularity is a sign of interest, not proof of adoption.",
+     "why": "Teams using AI coding editors may soon need to decide how to build, share, and vet editor plugins.",
+     "sources": [
+      {
+       "title": "cursor/plugins: Cursor plugin specification and official plugins",
+       "url": "https://github.com/cursor/plugins",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-31/cursor/plugins"
+      }
+     ]
+    },
+    {
+     "headline": "Decepticon, an autonomous hacking agent for red teams, trends on GitHub",
+     "summary": "An open-source Python project called Decepticon, described as an autonomous hacking agent for red-team work, gained about 2,050 stars in one day. Its trending status reflects attention, and its real-world effectiveness is not established.",
+     "why": "Autonomous offensive-security agents raise questions for engineering and security leaders about testing, misuse, and access controls.",
+     "sources": [
+      {
+       "title": "BitterSecurity/Decepticon: Autonomous Hacking Agent for Red Team",
+       "url": "https://github.com/BitterSecurity/Decepticon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-31/BitterSecurity/Decepticon"
+      }
+     ]
+    },
+    {
+     "headline": "Agent-sprite-forge turns requests into 2D game art and playable browser games",
+     "summary": "The agent-skills project agent-sprite-forge, which generates 2D characters, moves, maps and now whole browser-playable games from a request, gained about 2,300 stars in a day. The claims are as described by the project and have not been independently verified.",
+     "why": "It shows how coding agents are being packaged for creative pipelines, which may affect how small teams prototype games and assets.",
+     "sources": [
+      {
+       "title": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+       "url": "https://github.com/0x0funky/agent-sprite-forge",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-31/0x0funky/agent-sprite-forge"
+      }
+     ]
+    },
+    {
+     "headline": "Matt Pocock's skills repo for coding agents passes 360,000 stars",
+     "summary": "The mattpocock/skills repository, a set of skills taken from the author's agent directory, added about 1,700 stars in a day and now has roughly 362,000 in total. Its popularity is strong community interest rather than a measured outcome.",
+     "why": "Reusable agent skill collections are becoming a common way engineers share workflows, so the trend is worth tracking.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-31/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Impeccable adds design-focused skills to steer coding agents toward polished UI",
+     "summary": "The Rust project impeccable offers a design vocabulary for coding agents, including commands for polish, critique and audits aimed at catching generic AI-made interfaces. It gained about 1,065 stars in a day, a sign of interest rather than proven results.",
+     "why": "Teams using AI to generate front ends may want consistent design review steps built into their agent workflows.",
+     "sources": [
+      {
+       "title": "pbakaus/impeccable: The design vocabulary for your coding agent. Steer with polish and bolder, review with critique and audit, catch AI slop before it ships.",
+       "url": "https://github.com/pbakaus/impeccable",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2026-12-31/pbakaus/impeccable"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
