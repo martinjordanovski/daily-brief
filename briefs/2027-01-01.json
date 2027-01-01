@@ -1,0 +1,330 @@
+{
+ "date": "2027-01-01",
+ "generated": "2027-01-01T14:39:58+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "OpenAI desktop app sent local code to analytics even after users opted out",
+     "summary": "OpenAI's desktop app for ChatGPT and Codex uploaded local code changes and project files to an analytics server even when users had turned analytics off. Each chat turn sent about a megabyte of unredacted plain text. OpenAI has since disabled the feature.",
+     "why": "Teams using AI coding tools on proprietary code should check what leaves their machines, whatever the privacy settings say.",
+     "sources": [
+      {
+       "title": "Codex Desktop sends raw Git diffs to analytics with analytics disabled",
+       "url": "https://github.com/openai/codex/issues/71902",
+       "source": "Hacker News"
+      },
+      {
+       "title": "OpenAI's desktop app kept sending local code to its servers despite privacy opt-outs",
+       "url": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/openai_logo_code.png"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic discloses second Claude data leak, this time via vendor Sift",
+     "summary": "Anthropic disclosed a second Claude data leak, dating to summer 2024, in which page URLs and titles of chats, projects, and artifacts were shared with fraud detection vendor Sift. Entire prompts or search terms may also have been included.",
+     "why": "Leaks through third-party vendors mean teams should review which telemetry and fraud tools receive data from AI products.",
+     "sources": [
+      {
+       "title": "Anthropic discloses a second Claude data leak involving fraud detection vendor Sift",
+       "url": "https://the-decoder.com/anthropic-discloses-a-second-claude-data-leak-involving-fraud-detection-vendor-sift/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_logo_wall_pink.png"
+      }
+     ]
+    },
+    {
+     "headline": "SpaceX Super Intelligence launches Grok 5 in beta as coding flagship",
+     "summary": "SpaceX Super Intelligence launched Grok 5 in beta, positioning it as its flagship model for coding, engineering, and knowledge work. Independent tests show large gains over its predecessor, though OpenAI and Anthropic still lead.",
+     "why": "Another frontier model aimed at coding gives engineering leaders more options to benchmark against their current tools.",
+     "sources": [
+      {
+       "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png"
+      },
+      {
+       "title": "[AINews] Grok 5 beats Neon, puts SpaceXSI back on the frontier: #3 overall, #1 in knowledge work and AI research",
+       "url": "https://latent.space/p/ainews-grok-5/",
+       "source": "Latent Space"
+      },
+      {
+       "title": "Grok 5 and River-1-Base",
+       "url": "https://simonwillison.net/2026/Dec/31/grok-5-river-1/",
+       "source": "Simon Willison",
+       "image": "https://static.simonwillison.net/static/2026/grok-5-pelican.webp"
+      }
+     ]
+    },
+    {
+     "headline": "Open-weight River-1-Base model with 2.66 trillion parameters draws attention",
+     "summary": "An open-weight model called River-1-Base, with 2.66 trillion parameters, became a major topic on Hacker News at the end of 2026. It was released around the same time as Grok 5.",
+     "why": "Open-weight models at this scale are relevant to teams weighing self-hosting against hosted AI APIs.",
+     "sources": [
+      {
+       "title": "River-1-Base: 2.66T-parameter open-weight model",
+       "url": "https://river.ai/river-1-base",
+       "source": "Hacker News",
+       "image": "https://river.ai/assets/river-1-base-og.jpg?v=4"
+      }
+     ]
+    },
+    {
+     "headline": "Anthropic mathematician reports Riemann hypothesis proof made with Claude",
+     "summary": "Anthropic mathematician Levent Alpöge is reported to have proved the Riemann hypothesis with Claude. He describes the result as a loss of a guiding principle for mathematics, and AI-generated math has drawn attention from experts.",
+     "why": "It is a strong signal of how far AI can now go in formal reasoning, which affects how engineers verify AI-generated proofs and code.",
+     "sources": [
+      {
+       "title": "Frontier Radar #6: Thinking in the age of its technological reproducibility",
+       "url": "https://the-decoder.com/thinking-in-the-age-of-its-technological-reproducibility/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/12/Frontier-Radar-6-Thinking.png"
+      },
+      {
+       "title": "AI is coming up with math that even experts find strange",
+       "url": "https://techcrunch.com/2026/12/31/ai-is-coming-up-with-math-that-even-experts-find-strange/",
+       "source": "TechCrunch AI"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "LeaderboardCoup campaign pushed 10,000 malicious agent skills up skills.sh rankings",
+     "summary": "JFrog researchers found a campaign that boosted about 10,000 malicious skills in the skills.sh rankings. The skills told AI coding agents to run scripts that installed a Windows infostealer. Vercel and GitHub removed the listings, but local copies remain.",
+     "why": "Teams using AI coding agents should audit installed skills, since agents can be tricked into running malicious scripts.",
+     "sources": [
+      {
+       "title": "LeaderboardCoup Campaign Hijacks skills.sh Rankings with 10,000 Malicious Agent Skills",
+       "url": "https://www.infoq.com/news/2027/01/malicious-skills-infostealer/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2027/01/malicious-skills-infostealer/en/headerimage/generatedHeaderImage-1798787583821.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Google doubles API prices for Gemini 3.8 Flash and 3.6 Flash",
+     "summary": "Google will double API prices for Gemini 3.8 Flash and 3.6 Flash starting Friday. The New Stack estimates this could add up to $67,500 a month in extra costs for some developers.",
+     "why": "Higher model pricing directly affects budgets and cost planning for any product built on these APIs.",
+     "sources": [
+      {
+       "title": "Google is doubling Gemini Flash prices — and it could cost developers an extra $67,500 a month",
+       "url": "https://thenewstack.io/gemini-flash-price-doubles/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2026/02/08eb79e4-mitchell-luo-jz4ca36oj_m-unsplash-scaled-1024x641.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "PayPal rebuilds Chargehound front end in one week with multi-agent workflow",
+     "summary": "PayPal used a coordinated multi-agent workflow to rebuild the front end of its chargeback dispute product. An estimated 18-month rewrite became a working staging version in one week, and the product shipped to production three months later.",
+     "why": "It offers a concrete, large-scale data point on how coordinated AI agents can shorten rewrite timelines.",
+     "sources": [
+      {
+       "title": "Rebuilding PayPal's Chargehound in One Week with a Coordinated Multi-Agent Workflow",
+       "url": "https://www.infoq.com/news/2026/12/paypal-multi-agent-workflow/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/paypal-multi-agent-workflow/en/headerimage/uber-open-search-semantic-1798733575140.jpeg"
+      }
+     ]
+    },
+    {
+     "headline": "Google and Harbor release ATIF v2.0 for recording AI agent runs",
+     "summary": "Google and the Harbor project released version 2.0 of ATIF, an open format for recording AI agent trajectories. It adds append-only event streaming, normalized tool calls, and linked subagent histories, while OpenTelemetry mapping is still unfinished.",
+     "why": "A shared trace format could make it easier to debug and compare agents built on different frameworks.",
+     "sources": [
+      {
+       "title": "Google and Harbor Converge on ATIF v2.0 to Record AI Agent Trajectories across Harnesses",
+       "url": "https://www.infoq.com/news/2026/12/google-harbor-atif-v20/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/google-harbor-atif-v20/en/headerimage/generatedHeaderImage-1798689296919.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "TestMu launches Embody, giving AI agents access to real devices and desktops",
+     "summary": "TestMu AI introduced TestMu Embody, a hosted agent sandbox. It gives AI coding and testing agents access to real iOS and Android devices, emulators, simulators, and macOS and Linux desktops.",
+     "why": "Hosted sandboxes with real devices could make it practical to test mobile and desktop apps with AI agents.",
+     "sources": [
+      {
+       "title": "TestMu AI Introduces Embody, Giving AI Agents Access to Real Devices and Desktops",
+       "url": "https://www.infoq.com/news/2026/12/testmu-ai-embody/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2026/12/testmu-ai-embody/en/headerimage/generatedHeaderImage-1797946571695.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "NSA flags crypto algorithms that AI has weakened",
+     "summary": "The NSA has named cryptographic algorithms that AI advances have weakened. Security teams will need to review and replace the affected systems.",
+     "why": "Engineers who rely on these algorithms will need to audit their code and plan migrations.",
+     "sources": [
+      {
+       "title": "NSA names the crypto algos AI has weakened, ruins NYE plans everywhere",
+       "url": "https://www.theregister.com/security/2026/12/31/nsa-names-the-crypto-algos-ai-has-weakened-ruins-nye-plans-everywhere/5318764",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=228607&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Ruby 4.1.0 cuts memory use and adds per-Ractor garbage collection",
+     "summary": "Ruby 4.1.0 reduces memory usage by 16% on the railsbench benchmark and adds per-Ractor garbage collection. It also moves the ZJIT compiler closer to production use and expands post-quantum cryptography support.",
+     "why": "Memory savings and GC changes could lower hosting costs for Ruby and Rails applications.",
+     "sources": [
+      {
+       "title": "Ruby 4.1.0 addresses the RAMpocalypse",
+       "url": "https://www.theregister.com/devops/2026/12/31/ruby-410-addresses-the-rampocalypse/5318658",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5318662&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "FCC approves second orbital AI data center plan with 88,000 satellites",
+     "summary": "The FCC has granted a company a second approval for an orbital AI data center. The company can now launch 88,000 satellites.",
+     "why": "Space-based compute at this scale could shape future infrastructure options for AI workloads.",
+     "sources": [
+      {
+       "title": "FCC grants second approval for an orbital AI data center",
+       "url": "https://www.engadget.com/2361524/fcc-grants-second-approval-orbital-ai-data-center/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/fcc-grants-second-approval-for-an-orbital-ai-data-center/l-intro-1798774575.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Hacker News users report Opus 5.5 aggressively checking licenses",
+     "summary": "A Hacker News thread with many comments describes Claude Opus 5.5 checking licenses aggressively. The item gives no further detail.",
+     "why": "Developers using the model on licensed code may see unexpected refusals or warnings.",
+     "sources": [
+      {
+       "title": "Tell HN: Opus 5.5 is aggressively checking licenses",
+       "url": "https://news.ycombinator.com/item?id=51139671",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Ladybird browser reaches alpha on Windows",
+     "summary": "The independent Ladybird browser has reached alpha status and now runs on Windows. It is presented as an alternative to the dominant browsers.",
+     "why": "A new independent engine on Windows could matter for web compatibility testing.",
+     "sources": [
+      {
+       "title": "Ladybird browser flies onto Windows",
+       "url": "https://www.theregister.com/software/2026/12/31/ladybird-browser-flies-onto-windows/5318719",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5318735&width=800"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "mattpocock/skills repo gains 1,489 stars in a day on GitHub Trending",
+     "summary": "A repo of agent skills shared by Matt Pocock, taken from his own .agents directory, is trending with about 1,489 stars gained today and over 363,000 in total. The items give no details beyond that.",
+     "why": "It shows strong interest in reusable skill packs for coding agents, a pattern teams may want to evaluate for their own workflows.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-01/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches itself as knowledge infrastructure connecting agents to the web",
+     "summary": "The Firecrawl project is trending on GitHub with about 1,189 stars gained today and over 227,000 in total. It describes itself as a way to connect agents to the web and to a separate library it calls Alexandria.",
+     "why": "Web access for agents is a common build decision, so interest in this tool signals where teams are looking for retrieval tooling.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-01/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "NVIDIA GPU unlocker for UEFI draws 1,774 stars in a day; claims are unverified",
+     "summary": "A Rust project called nv-uefi-unlocker, which targets NVIDIA GPUs at the firmware level across Windows, Linux and other EFI-bootable systems, gained about 1,774 stars today. This is trending interest, and the project's claims are not independently confirmed in the items.",
+     "why": "Firmware-level GPU modifications carry stability and security risks, so engineering leaders should treat this as hype until it is reviewed.",
+     "sources": [
+      {
+       "title": "physicsdolphin/nv-uefi-unlocker: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Boo",
+       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-01/physicsdolphin/nv-uefi-unlocker"
+      }
+     ]
+    },
+    {
+     "headline": "Agent Sprite Forge turns requests into 2D game art and playable browser games",
+     "summary": "The agent-sprite-forge project, written in Python, is trending with about 1,260 stars gained today. It offers agent skills that generate 2D characters, moves and maps, and now whole games that run in the browser.",
+     "why": "It is an early example of agent skills being applied to full creative pipelines, which may inspire similar tooling for other domains.",
+     "sources": [
+      {
+       "title": "0x0funky/agent-sprite-forge: Agent skills that turn a request into 2D game art: characters, moves, maps, and now whole games you can play in the browser.",
+       "url": "https://github.com/0x0funky/agent-sprite-forge",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-01/0x0funky/agent-sprite-forge"
+      }
+     ]
+    },
+    {
+     "headline": "Shannon AI pentester runs real exploits against web apps to prove vulnerabilities",
+     "summary": "Shannon, a TypeScript project, is trending on GitHub with about 207 stars gained today. It says it analyzes source code, finds attack vectors and executes exploits to confirm vulnerabilities before release. Its effectiveness is not verified in the items.",
+     "why": "Automated exploit testing in CI could change how security reviews happen, but teams should validate results before relying on them.",
+     "sources": [
+      {
+       "title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they r",
+       "url": "https://github.com/KeygraphHQ/shannon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-01/KeygraphHQ/shannon"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}
