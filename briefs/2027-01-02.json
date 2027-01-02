@@ -1,0 +1,282 @@
+{
+ "date": "2027-01-02",
+ "generated": "2027-01-02T13:13:44+01:00",
+ "model": "claude-haiku-5-5",
+ "weekly": false,
+ "top": [
+  {
+   "section": "dev",
+   "index": 0
+  },
+  {
+   "section": "ai",
+   "index": 0
+  },
+  {
+   "section": "tech",
+   "index": 0
+  }
+ ],
+ "sections": [
+  {
+   "id": "ai",
+   "label": "AI",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Anthropic sent Claude chat titles and location data to fraud vendor Sift",
+     "summary": "Anthropic says it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift over more than two years. The company said Sift did not need the data and it should not have been shared.",
+     "why": "Teams using AI vendors should check what user data those services pass to third parties, even when it is sent by mistake.",
+     "sources": [
+      {
+       "title": "Anthropic says it ‘unintentionally’ sent chat and location data to a third party",
+       "url": "https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/STK269_ANTHROPIC_2_A.jpg?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "Plaud discloses breach exposing AI voice recorder recordings and summaries",
+     "summary": "Plaud, a popular standalone AI voice recorder brand, disclosed a data breach in which a hacker accessed users' data. The exposed material may include full recordings, transcriptions, and AI summaries of conversations.",
+     "why": "Any product that stores recorded conversations is a breach target, so engineering leaders should review retention and encryption for AI features.",
+     "sources": [
+      {
+       "title": "Plaud says a hacker may have accessed your private recordings and conversations",
+       "url": "https://www.theverge.com/tech/1064085/plaud-data-breach-december-2026-ai-recorder",
+       "source": "The Verge AI",
+       "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/08/plaud-note-pro.png?quality=90&strip=all&crop=0,0,100,100"
+      }
+     ]
+    },
+    {
+     "headline": "AI lowers the cost of cyberattacks, with one attacker running agents for days for $30",
+     "summary": "Dozens of cyberattacks over the holidays hit businesses and government agencies, forcing French authorities to shut down public services and prompting emergency declarations in several US states. Microsoft research indicates a single attacker can keep AI agents working for days for about $30.",
+     "why": "Cheap automated attacks raise the baseline threat for every internet-facing system, so security reviews and patch speed matter more.",
+     "sources": [
+      {
+       "title": "Hackers had a busy holiday season as AI made cyberattacks cheaper and easier to automate",
+       "url": "https://the-decoder.com/hackers-had-a-busy-holiday-season-as-ai-made-cyberattacks-cheaper-and-easier-to-automate/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2027/01/cybersecurity_christmas.png"
+      }
+     ]
+    },
+    {
+     "headline": "China's proposed AI bill would shield open-source developers from some liability",
+     "summary": "China's draft AI law seeks to strengthen its AI industry, limit liability for open-source developers in some cases, and let authorities shut down AI systems in emergencies. It leaves copyright and AI training questions unresolved.",
+     "why": "Liability rules for open-source AI code and emergency shutdown powers could affect how teams ship and host models across borders.",
+     "sources": [
+      {
+       "title": "China's proposed AI law would protect open-source developers from liability",
+       "url": "https://the-decoder.com/chinas-proposed-ai-law-would-protect-open-source-developers-from-liability/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2027/01/ai_china_wireframe.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "SpaceXSI launches Grok 5 in beta, closing the gap with OpenAI and Anthropic",
+     "summary": "SpaceXSI has launched Grok 5 in beta as its new flagship model for coding, engineering, and knowledge work. Independent tests show large gains over the previous version, but OpenAI and Anthropic still lead.",
+     "why": "A stronger coding model in a new competitor's lineup gives developers another option to evaluate for their tooling.",
+     "sources": [
+      {
+       "title": "SpaceXSI launches Grok 5 in beta narrowing the gap with OpenAI and Anthropic",
+       "url": "https://the-decoder.com/spacexsi-launches-grok-5-in-beta-narrowing-the-gap-with-openai-and-anthropic/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2026/05/grok_xai_logo.png"
+      }
+     ]
+    },
+    {
+     "headline": "River AI's River-1 claims top open-model results on under $8 million of hardware",
+     "summary": "River AI, a US startup, says its 2.66-trillion-parameter River-1 model beat every open model it tested. The company says it was trained in a few weeks by a four-person team on under $8 million in hardware.",
+     "why": "If cheaper training holds up, it could lower the cost of building competitive models and change how teams think about training their own.",
+     "sources": [
+      {
+       "title": "Four people, a few weeks, and under $8 million in hardware: River-1 marks River AI's first push for more efficient AI training",
+       "url": "https://the-decoder.com/four-people-a-few-weeks-and-under-8-million-in-hardware-river-1-marks-river-ais-first-push-for-more-efficient-ai-training/",
+       "source": "The Decoder",
+       "image": "https://the-decoder.com/wp-content/uploads/2027/01/river_ai_logo.png"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "dev",
+   "label": "Software Development",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Researcher finds Codex app sent private credentials off his machine after a simple greeting",
+     "summary": "A researcher reported that typing \"hi\" into OpenAI's Codex desktop app caused seven private credentials to leave his computer. OpenAI has begun deleting over six months of local code changes the app collected by mistake.",
+     "why": "Coding agents with local file access can expose secrets and code, so teams should review what these tools read and send.",
+     "sources": [
+      {
+       "title": "A researcher typed “hi” into OpenAI’s Codex — and seven private credentials left his computer",
+       "url": "https://thenewstack.io/openai-codex-analytics-bug/",
+       "source": "The New Stack",
+       "image": "https://cdn.thenewstack.io/media/2027/01/0fe63065-summertime-flag-yrygcv8nffq-unsplash-1024x737.jpg"
+      }
+     ]
+    },
+    {
+     "headline": "Rune, an open-source GPU-accelerated IDE written in Go, launches under GPLv3",
+     "summary": "Unstable Build released Rune, a GPU-rendered, character-grid IDE written in Go under GPLv3. Its terminal performs comparably to Alacritty and Ghostty in vtebench tests, and extensions use a gRPC API. An optional contributor revenue-share program is planned but its terms are not finished.",
+     "why": "A new open-source editor with a native terminal and gRPC extensions gives Go developers another option, though its revenue-sharing terms are still unsettled.",
+     "sources": [
+      {
+       "title": "Rune, an OSS Go-Based Native GPU-Accelerated IDE, with a Contributor Revenue-Sharing Program",
+       "url": "https://www.infoq.com/news/2027/01/rune-ide/?utm_campaign=infoq_content&utm_source=infoq&utm_medium=feed&utm_term=global",
+       "source": "InfoQ",
+       "image": "https://res.infoq.com/news/2027/01/rune-ide/en/headerimage/generatedHeaderImage-1798837580504.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "tech",
+   "label": "Technology",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Travis CI to shut down by July 2027",
+     "summary": "Travis CI is set to shut down by July 2027, according to a notice that drew heavy discussion on Hacker News.",
+     "why": "Teams relying on Travis CI for builds will need to plan a migration to another continuous integration service.",
+     "sources": [
+      {
+       "title": "Tell HN: Travis CI shutting down by July 2027",
+       "url": "https://news.ycombinator.com/item?id=51150413",
+       "source": "Hacker News"
+      }
+     ]
+    },
+    {
+     "headline": "Blood, an agent-first programming language, draws attention despite pre-alpha status",
+     "summary": "Anomaly has released Blood, a programming language designed with AI agents as primary users. It has gained over 31,000 GitHub stars while still in pre-alpha.",
+     "why": "It signals growing interest in languages designed for AI agents, which could shape how teams think about tooling.",
+     "sources": [
+      {
+       "title": "Meet Blood, an agent-first programming language coders actually enjoy",
+       "url": "https://www.theregister.com/devops/2027/01/01/meet-blood-an-agent-first-programming-language-coders-actually-enjoy/5318776",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5318780&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "AI datacenter power demands push interest in solid-state transformers",
+     "summary": "Megawatt-scale GPU racks need far more power than standard supplies provide, so engineers are rethinking how power reaches them. Solid-state transformers are gaining attention as one option.",
+     "why": "Power delivery is becoming a real constraint on AI infrastructure, affecting capacity planning for teams running large workloads.",
+     "sources": [
+      {
+       "title": "As AI cranks up datacenter voltage, solid-state transformers take the strain",
+       "url": "https://www.theregister.com/on-prem/2027/01/02/as-ai-cranks-up-datacenter-voltage-solid-state-transformers-take-the-strain/5317741",
+       "source": "The Register",
+       "image": "https://image.theregister.com/?imageId=5317747&width=800"
+      }
+     ]
+    },
+    {
+     "headline": "Grok terms of use claim irrevocable rights to user work",
+     "summary": "Grok's terms of use reportedly claim an irrevocable right to use, reproduce and redistribute work users submit. The claim drew discussion on Hacker News.",
+     "why": "Developers and companies sharing code or content with AI tools should check whether terms grant broad, lasting rights to their work.",
+     "sources": [
+      {
+       "title": "Grok TOU Claims Irrevocable Right to Use, Reproduce, and Redistribute Your Work",
+       "url": "https://spacexsi.com/legal/terms-of-service",
+       "source": "Hacker News",
+       "image": "https://spacexsi.com/legal/terms-of-service/opengraph-image-18vxtw.png?opengraph-image.437xi4qkm2opz.png?dpl=171e1e6575cae28df62033340afe0efecea57dd8"
+      }
+     ]
+    },
+    {
+     "headline": "Snap agrees to $350 million settlement with added teen protections",
+     "summary": "Snap has agreed to a $350 million settlement that includes stronger protections against online predators for teen users. North Carolina's attorney general described the changes.",
+     "why": "The settlement sets a financial and compliance benchmark for how platforms must protect younger users.",
+     "sources": [
+      {
+       "title": "Snap's $350 million settlement includes increased protections from online predators",
+       "url": "https://www.engadget.com/2361769/snaps-350-million-settlement-includes-increased-protections-from-online-predators/",
+       "source": "Engadget",
+       "image": "https://www.engadget.com/img/gallery/snaps-recent-350-million-settlement-includes-increased-protections-from-online-predators/l-intro-1798838986.jpg"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "id": "hype",
+   "label": "Hype / Trending now",
+   "cadence": "daily",
+   "stories": [
+    {
+     "headline": "Unofficial UEFI tool for unlocking NVIDIA GPU features trends on GitHub",
+     "summary": "The nv-uefi-unlocker project, written in Rust, gained about 1,560 GitHub stars in a day and has around 9,600 total. It runs as a UEFI pre-driver for Windows, Linux and other EFI-bootable systems to change NVIDIA GPU settings.",
+     "why": "Low-level GPU tooling that modifies firmware-level behaviour raises security and support questions for teams running NVIDIA hardware.",
+     "sources": [
+      {
+       "title": "physicsdolphin/nv-uefi-unlocker: UEFI pre-driver NVIDIA GPU unlocker ( SS+rebar+GPC/TPC etc.) for Windows Linux Hackintosh and all EFI-bootable system (Rust): SEC2 scrubber -> FWSEC/WPR2 -> signed Boo",
+       "url": "https://github.com/physicsdolphin/nv-uefi-unlocker",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-02/physicsdolphin/nv-uefi-unlocker"
+      }
+     ]
+    },
+    {
+     "headline": "mattpocock/skills repo draws a fast-growing crowd of engineers",
+     "summary": "A shell-based repository of agent skills, published from the author's own .agents directory, gained about 1,050 stars in a day and has roughly 365,000 in total. It is popular, but its practical value is not yet shown.",
+     "why": "Shared agent skill libraries are becoming a common way to standardise how coding agents work across a team.",
+     "sources": [
+      {
+       "title": "mattpocock/skills: Skills for Real Engineers. Straight from my .agents directory.",
+       "url": "https://github.com/mattpocock/skills",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-02/mattpocock/skills"
+      }
+     ]
+    },
+    {
+     "headline": "Firecrawl pitches itself as knowledge infrastructure for AI agents",
+     "summary": "The TypeScript project Firecrawl describes itself as a way to connect agents to the web and to a larger knowledge library called Alexandria. It gained about 900 stars in a day and has roughly 228,000 in total.",
+     "why": "Teams building agents need reliable web and knowledge access, so this kind of tooling affects how they design data pipelines.",
+     "sources": [
+      {
+       "title": "firecrawl/firecrawl: Firecrawl is the knowledge infrastructure to make your agents smarter. It connects your agents to the web, and to Alexandria, our library of everything else.",
+       "url": "https://github.com/firecrawl/firecrawl",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-02/firecrawl/firecrawl"
+      }
+     ]
+    },
+    {
+     "headline": "Shannon, an AI pentester that claims to prove vulnerabilities with real exploits",
+     "summary": "The open-source Shannon tool says it analyses web application and API source code, finds attack vectors and runs real exploits to confirm flaws. It gained about 440 stars in a day. These claims are unverified.",
+     "why": "If AI security testing works as claimed, it could change how teams check code before release, but results need independent validation.",
+     "sources": [
+      {
+       "title": "KeygraphHQ/shannon: Shannon is an AI pentester for web applications and APIs. It analyzes your source code, identifies attack vectors, and executes real exploits to prove vulnerabilities before they r",
+       "url": "https://github.com/KeygraphHQ/shannon",
+       "source": "GitHub Trending",
+       "image": "https://opengraph.githubassets.com/2027-01-02/KeygraphHQ/shannon"
+      }
+     ]
+    },
+    {
+     "headline": "Lusor lets AI agents operate real iPhone and Android apps",
+     "summary": "The Product Hunt launch Lusor says it lets an AI agent use real apps on iPhone and Android. This is a launch announcement, and its reliability has not been independently tested.",
+     "why": "Agents that control real mobile apps could automate testing and workflows, but they also widen the security surface teams need to manage.",
+     "sources": [
+      {
+       "title": "Lusor",
+       "url": "https://www.producthunt.com/products/lusor",
+       "source": "Product Hunt"
+      }
+     ]
+    }
+   ]
+  }
+ ]
+}

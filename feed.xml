@@ -6,6 +6,17 @@
   <description>AI, technology and software development news, summarised every morning. Leadership, psychology and investing on Mondays.</description>
   <language>en</language>
   <item>
+    <title>Daily brief, 2 Jan 2027</title>
+    <link>https://martinjordanovski.com/daily-brief/#2027-01-02</link>
+    <guid isPermaLink="false">daily-brief-2027-01-02</guid>
+    <pubDate>Sat, 02 Jan 2027 13:13:44 +0100</pubDate>
+    <description>Researcher finds Codex app sent private credentials off his machine after a simple greeting: A researcher reported that typing "hi" into OpenAI's Codex desktop app caused seven private credentials to leave his computer. OpenAI has begun deleting over six months of local code changes the app collected by mistake.
+
+Anthropic sent Claude chat titles and location data to fraud vendor Sift: Anthropic says it unintentionally sent Claude chat titles and location data to the third-party fraud prevention platform Sift over more than two years. The company said Sift did not need the data and it should not have been shared.
+
+Travis CI to shut down by July 2027: Travis CI is set to shut down by July 2027, according to a notice that drew heavy discussion on Hacker News.</description>
+  </item>
+  <item>
     <title>Daily brief, 1 Jan 2027</title>
     <link>https://martinjordanovski.com/daily-brief/#2027-01-01</link>
     <guid isPermaLink="false">daily-brief-2027-01-01</guid>
@@ -323,17 +334,6 @@ Claude-BugHunter skill bundle trends on GitHub with 1,418 stars in a day: A Pyth
 Critical TeamCity On-Premises flaw lets attackers impersonate build agents: JetBrains warned of a critical vulnerability in TeamCity On-Premises that lets an unauthenticated attacker reachable over HTTP(S) impersonate an authorized build agent. The attacker could reach build secrets and tamper with results and artifacts. Fixed builds are 2026.1.7, 2026.2.3 and 2026.3, and JetBrains urges…
 
 NSA urges immediate move to post-quantum cryptography: The NSA has advised organisations to start moving to post-quantum cryptography now. Coverage notes that the push is not driven by quantum computers already being built, and that AI-assisted cryptanalysis is an added reason for concern.</description>
-  </item>
-  <item>
-    <title>Daily brief, 2 Dec 2026</title>
-    <link>https://martinjordanovski.com/daily-brief/#2026-12-02</link>
-    <guid isPermaLink="false">daily-brief-2026-12-02</guid>
-    <pubDate>Wed, 02 Dec 2026 00:53:34 +0100</pubDate>
-    <description>Optimizely JavaScript compromise spreads malware to major brands' websites: Attackers compromised JavaScript delivered through Optimizely's Web Experimentation platform, and large organisations unknowingly served malware to their website visitors.
-
-AI-enabled attackers hit government systems in Canada, UK, EU and US: Canada disclosed a breach of its import/export permit system for military goods and tech, and warned that some public websites may go offline. The UK, the European Commission and US CISA have issued similar warnings about AI-enabled attacks on government and critical infrastructure.
-
-Claude-BugHunter gains 1,500+ stars in a day as a Claude Code security skill bundle: A Claude Code skill bundle for bug hunting and external red-team work topped GitHub Trending with about 1,516 stars added today. It includes 85 skills, 16 slash commands, and 681 disclosed-report patterns across 24 vulnerability areas.</description>
   </item>
 </channel>
 </rss>
